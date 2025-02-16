@@ -1,4 +1,4 @@
-Welcome to the Zendure-Stuff wiki!
+Welcome to the Zendure-wiki!
 
 Auf dieser Seite teile ich mein [Wissen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000) rund um LifePO4 und das Verhalten der Zendure-Akkus (aus meinen Erfahrungen). Versteht das als Anregung zum Wissensaufbau und Nachdenken 🤔.
 
