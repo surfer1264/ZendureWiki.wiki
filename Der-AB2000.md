@@ -4,7 +4,7 @@
 
 Das wichtige vorweg: **Das BMS im AB1000/2000/2000S ermittelt nicht zuverlässig den State of Charge (SOC).**
 
-Das ist die [grösste Schwäche](https://github.com/surfer1264/Zendure-Stuff/wiki/Der-AB2000#gr%C3%B6%C3%9Fte-schw%C3%A4che-des-ab2000).
+Das ist die [grösste Schwäche](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000#gr%C3%B6%C3%9Fte-schw%C3%A4che-des-ab2000).
 
 Warum das so ist, versuche ich in diesem Beitrag zu erläutern.
 
@@ -19,13 +19,13 @@ Je höher die Nennspannung der Batterie, desto vollständiger ist die Batterie g
 
 **Fakt1:** LiFePo Akkus haben aber eine extrem flache Lade und Entladekurve. Im Wiki findet man genau folgendes Bild:
 
-![Ladekurve](https://github.com/surfer1264/Zendure-Stuff/blob/main/LIFePO4_charge_discharge_diagram.svg.png)
+![Ladekurve](https://github.com/surfer1264/ZendureWiki/blob/main/LIFePO4_charge_discharge_diagram.svg.png)
 
 Die Kurve kann stundenlang (je nach Belastung) auf dem gleichen Spannungslevel verweilen. Das bedeutet, der Spannungslevel allein reicht nicht, um den Ladezustand zu bestimmen.
 
 Das folgende Bild (mein Akku) ist ein vollständiger Ladezyklus und zeigt das eindrücklich. Von 100% auf 20%, da fällt die Spannung gerade um 0,1V  
 
-![Delta](https://github.com/surfer1264/Zendure-Stuff/blob/main/delta_soc1.jpeg)
+![Delta](https://github.com/surfer1264/ZendureWiki/blob/main/delta_soc1.jpeg)
 
 **Fakt2:** Die Zellchemie
 
@@ -37,11 +37,11 @@ Aktive Balancer verteilen die Energie von gut geladenen Zellen auf die noch schw
 
 **Fakt3:** LiFePO-Zellen sind temperaturfühlig. Die Zellspannungen sind bei unterschiedlichen Temperaturen und gleichem Ladezustand eben nicht gleich. Den SoC nur aus der Spannung abzuleiten, reicht also auch hier nicht. Bei tiefen Temperaturen kann es zu stärkeren Spannungsabfällen kommen. Dies wirkt sich offensichtlich auch im BMS zu einer Neubewertung des SoC aus.
 
-![Temp](https://github.com/surfer1264/Zendure-Stuff/blob/main/temp.jpeg)
+![Temp](https://github.com/surfer1264/ZendureWiki/blob/main/temp.jpeg)
 
 **Fakt4:** Der Spannungslevel ist Lastabhängig. Grosse Entnahmen, großer Spannungsabfall. Kleine Entnahmen, kleiner Spannungsabfall. Beides im folgenden Bild gut ablesbar. Nutzt man den CT-Modus mit wechselnden Lasten, würde man auch dieses JoJo des Spannungslevel sehen. Normales Verhalten.
 
-![Spannungsabfall](https://github.com/surfer1264/Zendure-Stuff/blob/main/Spannungsabfall.JPEG)
+![Spannungsabfall](https://github.com/surfer1264/ZendureWiki/blob/main/Spannungsabfall.JPEG)
 
 
 **Fazit:**
@@ -82,7 +82,7 @@ Der SoC wird messtechnisch/ rechnerisch ermittelt. **Dies leider nicht sehr gena
 * Der SoC fällt von 30% auf 0%
 * Der SoC steigt von 80% auf 100%
 
-Diese Sprünge werden oft von Nutzern beobachtet. (siehe auch [Lademanagement und Kalibrierung](https://github.com/surfer1264/Zendure-Stuff/wiki/Lademanagement-und-Kalibrierung))
+Diese Sprünge werden oft von Nutzern beobachtet. (siehe auch [Lademanagement und Kalibrierung](https://github.com/surfer1264/ZendureWiki/wiki/Lademanagement-und-Kalibrierung))
 
 Hier wird ganz offensichtlich, dass sich das BMS beim SoC „verrechnet“ oder keine gute Messtechnik implementiert hat.
 
@@ -119,7 +119,7 @@ Um den SoC wieder genau zu machen, braucht es den Zellausgleich und das Herstell
 
 Viele User setzen die Ladegrenze auf 90% oder 95% oder 98%. Dies ist zwar positiv für die Lebensdauer, aber erfüllt **NICHT** den Zweck des Zellabgleichs. Denn wie real sind 90% nach wenigen Tagen eines Hin und Her‘s? 
 
-Einen Blick in die Kalibrierung und Ladekurve findet Ihr unter folgendem Link: [Lademanagement und Kalibrierung](https://github.com/surfer1264/Zendure-Stuff/wiki/Lademanagement-und-Kalibrierung)
+Einen Blick in die Kalibrierung und Ladekurve findet Ihr unter folgendem Link: [Lademanagement und Kalibrierung](https://github.com/surfer1264/ZendureWiki/wiki/Lademanagement-und-Kalibrierung)
 
 ### Empfehlungen 
 Aus diesem Verhalten heraus ergeben sich Empfehlungen, insbesondere für die kalte und dunkle Jahreszeit.
@@ -130,7 +130,7 @@ Aus diesem Verhalten heraus ergeben sich Empfehlungen, insbesondere für die kal
 * den Akku im Winter **verpacken (Thermobox)** ist hilfreich aber nicht notwendig für das interne Temperaturmanagement ([Link](https://amzn.eu/d/94CFyX5) )
 * die AB1000 (im Gegensatz zu AB1000S) im Winter reinholen, wenn mit viel Minusgraden zu rechnen ist.
 * Hub Abschalten nachts, statt Entladung nur beenden.
-* hier für mehr Details vorbei schauen [Winterbetrieb](https://github.com/surfer1264/Zendure-Stuff/wiki/Winterbetrieb)
+* hier für mehr Details vorbei schauen [Winterbetrieb](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb)
 
 ### Alternative Empfehlungen
 All diese Empfehlungen verhindern nicht, dass der SoC ungenau ist und bleibt. Es verbleibt viel Unsicherheit. 
@@ -139,7 +139,7 @@ Wer hierfür Zeit hat, sollte sich die Zellspannungen organisieren, die standard
 
 Mit HomeAssistent überwache ich die relevanten Parameter der Solaranlage und greife im Notfall automatisiert ein.
 
-![Bild1](https://github.com/surfer1264/Zendure-Stuff/blob/main/Bild1_HA.jpeg)
+![Bild1](https://github.com/surfer1264/ZendureWiki/blob/main/Bild1_HA.jpeg)
 
 
 Der Blick auf die untere Zellspannung hilft sehr zu verstehen, wie der Akku bei den eigenen Lastszenarien tickt, was geht und was nicht geht, wie er sich bei Kälte verhält, usw. 
@@ -147,4 +147,4 @@ Im Winter halte ich den Akku über 3,2V. (Komfortzone).
 
 Folgendes Bild zeigt den Verlauf der unteren Zellspannung über einen Zeitraum von knapp 4 Wochen. Der Akku wurde über 20 Tage nicht auf 100% gebracht und war trotzdem jederzeit erreichbar, ansprechbar und einsatzbereit.
 
-![Min_Vol](https://github.com/surfer1264/Zendure-Stuff/blob/main/minVol.jpeg)
+![Min_Vol](https://github.com/surfer1264/ZendureWiki/blob/main/minVol.jpeg)
