@@ -18,7 +18,7 @@ Die Heizung wird **nicht** mit Akkuenergie betrieben, sondern nur mit Energie vo
 
 ## Wie betreibt man den Akku im Winter?
 
-**Wiederholung**: Das BMS ermittelt nicht zuverlässig den State of Charge (SOC)! [Grundlagenwissen](https://github.com/surfer1264/Zendure-Stuff/wiki/Der-AB2000)
+**Wiederholung**: Das BMS ermittelt nicht zuverlässig den State of Charge (SOC)! [Grundlagenwissen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000)
 
 **Damit funktioniert auch die eingestellte Entladegrenze nicht immer korrekt.** Ein schneller Spannungsabfall führt offensichtlich im BMS zu einer Neubewertung des SoC, der eben mal schnell von 30% auf Null fallen kann, wie oft geschrieben wird von Usern.
 
@@ -34,7 +34,7 @@ Ich gebe hier nur meine Erfahrungen wieder, die für mich so gut funktionieren:
 * Ich entlade den Akku mit max. 400 W.
 * der Akku steht in einer Thermobox ([Link](https://amzn.eu/d/94CFyX5) ) auf dem Balkon. Das kann 5 bis 15 Grad Unterschied ausmachen. Ist der Akku aktiv, erzeugen die Ströme Wärme. Die Box hält die Wärme fest. (Siehe Bild unten)
 * Die Entladegrenze hoch gesetzt auf mindestens 30%. Damit spiele ich allerdings, z.B. Dezember 50%, Januar 35%, Februar 25%
-* Hin und wieder kalibrieren lassen ([Kalibrieren](https://github.com/surfer1264/Zendure-Stuff/wiki/Lademanagement-und-Kalibrierung)), auch wenn ich das noch nicht einmal erzwungen habe (für mich ist die untere Zellspannung ausschlaggebend), es liefert aber mehr Sicherheit.
+* Hin und wieder kalibrieren lassen ([Kalibrieren](https://github.com/surfer1264/ZendureWiki/wiki/Lademanagement-und-Kalibrierung)), auch wenn ich das noch nicht einmal erzwungen habe (für mich ist die untere Zellspannung ausschlaggebend), es liefert aber mehr Sicherheit.
 * Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur Entladung stoppen). “Entladen stoppen” bedeutet: keine Einspeisung mehr, ABER der Hub wird weiter versorgt, damit findet eine Entladung statt und hier spielt die eingestellte Entladegrenze keine Rolle mehr!!
 
 
@@ -58,7 +58,7 @@ Aus der Kurve lässt sich ableiten:
 * wie die Zellspannung sich am Morgen verhält (mein System ist nachts immer AUS, wenn Entladegrenze erreicht, was im Winter fast täglich der Fall ist.) Die untere Zellspannung lag keinen Tag unter 3,2V. Das ist Komfortzone! Genau da will ich den Akku haben. 
 
 
-![Akkustatus](https://github.com/surfer1264/Zendure-Stuff/blob/main/akkustatus.jpg)
+![Akkustatus](https://github.com/surfer1264/ZendureWiki/blob/main/akkustatus.jpg)
 
 ## Thermobox und Temperatur
 
@@ -66,4 +66,4 @@ Aus der Kurve lässt sich ableiten:
 
 Externe Heizmatte? Habe ich nicht vermisst, halte ich auch nicht für sinnvoll bei den AB2000/2000S/1000S. Die können das ohne fremde Hilfe.
 
-![Bild4](https://github.com/surfer1264/Zendure-Stuff/blob/main/Bild4_HA.jpeg)
+![Bild4](https://github.com/surfer1264/ZendureWiki/blob/main/Bild4_HA.jpeg)
