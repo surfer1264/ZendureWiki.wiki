@@ -21,7 +21,7 @@ Bis zum vollständigen Aufladen des Akkus erfolgt eine Einspeisung ins Hausnetz 
 
 Erst wenn die PV-Leistung unter ca. 20W fällt, wird der Bypassmodus automatisch beendet, der Akku wieder "angeklemmt" und an der Energieeinspeisung beteiligt. 
 
-![Ladekurve Bypass Automatik](https://github.com/surfer1264/Zendure-Stuff/blob/main/Ladekurve%20_%20Bypass%20AUTOMATIK.JPG)
+![Ladekurve Bypass Automatik](https://github.com/surfer1264/ZendureWiki/blob/main/Ladekurve%20_%20Bypass%20AUTOMATIK.JPG)
 
 ## Bypass immer AUS
 
@@ -29,7 +29,7 @@ Bis zum vollständigen Aufladen des Akkus erfolgt eine Einspeisung ins Hausnetz 
 
 Das Dauerladen der Zellen hat negativen Einfluss auf die Ladezyklenanzahl und damit die Lebensdauer der Zellen.
 
-![Ladekurve Bypass AUS](https://github.com/surfer1264/Zendure-Stuff/blob/main/Ladekurve%20_%20Bypass%20AUS.JPG)
+![Ladekurve Bypass AUS](https://github.com/surfer1264/ZendureWiki/blob/main/Ladekurve%20_%20Bypass%20AUS.JPG)
 
 
 ## Wirkung auf Lebensdauer
@@ -41,5 +41,5 @@ Wer Nulleinspeisung (also keine Abgabe von Überschuss ins öffentliche Netz) re
 
 Alles Gute ist nie beisammen. 
 
-Unter [Laden mit wenig Stress](https://github.com/surfer1264/Zendure-Stuff/wiki/Lademanagement-und-Kalibrierung) habe ich noch eine Alternative beleuchtet.
+Unter [Laden mit wenig Stress](https://github.com/surfer1264/ZendureWiki/wiki/Lademanagement-und-Kalibrierung) habe ich noch eine Alternative beleuchtet.
 
