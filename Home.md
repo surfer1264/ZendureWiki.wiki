@@ -10,3 +10,4 @@ Auf dieser Seite teile ich mein [Wissen](https://github.com/surfer1264/ZendureWi
 * [Wintertest AB2000 (extern)](https://www.smartzone.de/zendure-ab2000-akku-test/)
 * [Links & Datenblätter](https://github.com/surfer1264/ZendureWiki/wiki/Links)
 
+Wer mehr Wissen möchte zu meinem HomeAssistent-Projekt ist [hier]() richtig.
