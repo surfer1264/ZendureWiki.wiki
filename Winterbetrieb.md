@@ -80,3 +80,5 @@ Anbei eine Kurve, die zeigt, was das System macht, wenn die Frostgrenze untersch
 * Nach 20 Minuten sind 8 Grad im Akku erreicht , d.h. ca. 23Wh wurden aufgewendet.
 * 09:10 nimmt das System seine Arbeit wieder auf. Heizen beendet.
 * Die Einspeisung startet, das Laden des Akkus startet wieder.
+
+![Heizung](https://github.com/surfer1264/ZendureWiki/blob/main/Heizung.JPEG)
