@@ -67,3 +67,17 @@ Aus der Kurve lässt sich ableiten:
 Externe Heizmatte? Habe ich nicht vermisst, halte ich auch nicht für sinnvoll bei den AB2000/2000S/1000S. Die können das ohne fremde Hilfe.
 
 ![Bild4](https://github.com/surfer1264/ZendureWiki/blob/main/Bild4_HA.jpeg)
+
+## Heizung
+
+Anbei eine Kurve, die zeigt, was das System macht, wenn die Frostgrenze unterschritten werden.
+
+Panel 1 startet 08:20 mit fast 100W, Tendenz steigend,
+Der Akku hat da noch 2 Grad und wird geladen. (draußen minus 10 Grad)
+08:50 fällt dann die Akkutemperatur auf 0 Grad.
+Die Einspeisung wird gestoppt,
+Das Laden des Akkus wird gestoppt.
+Mit ca. 70W ( siehe Panel1 Kurve) wird nun die AB2000 Heizung angeworfen.
+Nach 20 Minuten sind 8 Grad im Akku erreicht , d.h. ca. 23 Wh wurden aufgewendet. ( mal vergleichen mit den häufig eingesetzten externen Heizmatten, die auch heizen wenns keiner braucht)
+09:10 nimmt das System seine Arbeit wieder auf. Heizen beendet.
+Die Einpeisung startet, das Laden des Akkus startet wieder.
