@@ -107,7 +107,7 @@ User schreiben: "Mein AB2000 meldet einen SoC von 50%, müsste also ca. 1,0kwh l
 
 Oder: “Der Akku meldete 50% und schaltete nach 0,5kwH Ladung in den Bypass. Hat der AB2000 jetzt Kapazität verloren?” Antwort: Nein!
 
-Ein inkorrekter SoC kann nicht als Referenzpunkt für derartige Berechnungen genutzt werden und führt deshalb immer wieder zu Verwirrung.
+Ein **inkorrekter SoC kann nicht als Referenzpunkt für derartige Berechnungen genutzt werden** und führt deshalb immer wieder zu Verwirrung.
 
 **Wiederholung: Das BMS ermittelt nicht zuverlässig den State of Charge (SOC).** 
 
