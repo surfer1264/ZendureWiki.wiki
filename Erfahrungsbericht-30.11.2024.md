@@ -25,7 +25,7 @@ Zwischen 09 und 12:30 steigt die Zellspannung um 0,1 V und der SOC Level steigt 
 
 **Siehe Bild3:** Entladekurve (bei konstant 60 W)
 
-![Bild3](https://github.com/surfer1264/Zendure-wiki/blob/main/Bild3_HA.jpeg)
+![Bild3](https://github.com/surfer1264/ZendureWiki/blob/main/Bild3_HA.jpeg)
 
 
 Zwischen 15:30 und 09:00 nächster Morgen fällt die Zellspannung von 3,33V auf 3,23V. Der SOC Level fällt in der Zeit um 65% (von 100 auf 35%), 0,01V machen hier einen Sprung von 6,5% aus
@@ -58,10 +58,10 @@ Noch nie war Überwachung so einfach.
 
 
 
-![Bild1](https://github.com/surfer1264/Zendure-wiki/blob/main/BIld1_HA.jpeg)
+![Bild1](https://github.com/surfer1264/ZendureWiki/blob/main/BIld1_HA.jpeg)
 
 
 **Bild 5 **zeigt nochmal in Gänze die Zellspannungskurve (min und max). Die Zelldrift ist absolut minimal. Nicht der Rede wert.
 
-![Bild5](https://github.com/surfer1264/Zendure-wiki/blob/main/Bild5_HA.jpeg)
+![Bild5](https://github.com/surfer1264/ZendureWiki/blob/main/Bild5_HA.jpeg)
 
