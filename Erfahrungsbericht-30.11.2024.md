@@ -56,10 +56,12 @@ Noch nie war Überwachung so einfach.
 
 **Bild 1** zeigt mein Überwachungs-Dashboard. Statistik inclusive.
 
-![Bild1](https://github.com/surfer1264/Zendure-Stuff/blob/main/BIld1_HA.jpeg)
+
+
+![Bild1](https://github.com/surfer1264/Zendure-wiki/blob/main/BIld1_HA.jpeg)
 
 
 **Bild 5 **zeigt nochmal in Gänze die Zellspannungskurve (min und max). Die Zelldrift ist absolut minimal. Nicht der Rede wert.
 
-![Bild5](https://github.com/surfer1264/Zendure-Stuff/blob/main/Bild5_HA.jpeg)
+![Bild5](https://github.com/surfer1264/Zendure-wiki/blob/main/Bild5_HA.jpeg)
 
