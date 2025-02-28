@@ -58,7 +58,7 @@ Noch nie war Überwachung so einfach.
 
 
 
-![Bild1](https://github.com/surfer1264/ZendureWiki/blob/main/BIld1_HA.jpeg)
+![Bild1](https://github.com/surfer1264/ZendureWiki/blob/main/Bild1_HA.jpeg)
 
 
 **Bild 5 **zeigt nochmal in Gänze die Zellspannungskurve (min und max). Die Zelldrift ist absolut minimal. Nicht der Rede wert.
