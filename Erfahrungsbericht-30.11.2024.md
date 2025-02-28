@@ -18,7 +18,7 @@ Der Ladezustand einer Zelle wird über Ihre Spannung ermittelt. Das ist allerdin
 
 **Siehe Bild2:** Ladekurve
 
-![Bild2](https://github.com/surfer1264/Zendure-wiki/blob/main/Bild2_HA.jpeg)
+![Bild2](https://github.com/surfer1264/ZendureWiki/blob/main/Bild2_HA.jpeg)
 
 
 Zwischen 09 und 12:30 steigt die Zellspannung um 0,1 V und der SOC Level steigt um 50% (von 40% auf 90%). Anders gesprochen…0,01 V machen hier 5% Anstieg SOC aus.
