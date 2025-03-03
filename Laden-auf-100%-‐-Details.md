@@ -16,13 +16,13 @@ Bei einer Gesamtkapazität von 2880Wh würden also 28,8Wh noch zu 100% fehlen. B
 
 Irgendwas stimmt auf dem Bild aber nicht. Die Zellspannung liegt bei 3,4V. Die Ladespannung ist ein Indiz für die Kapazität. **Und LiFePO4-Akkus sind voll bei einer Zellspannung von ca. 3,6V**
 
-Es braucht ca. 90 Minuten bis die Zellspannung durch weiters Laden in den Bereich der Zellspannung von 3,6 V kommt.
+Es braucht ca. 90 Minuten bis die Zellspannung durch weiters Laden in den Bereich von 3,6 V kommt.
 
 ![Laden3](https://github.com/surfer1264/ZendureWiki/blob/main/IMG_0699a.gif)
 
 ![Laden 4](https://github.com/surfer1264/ZendureWiki/blob/main/IMG_0699_a2.JPEG)
 
-Das tatsächlich auch Energie in die Akkus ging zeigt folgendes Bild:
+Dass tatsächlich auch Energie in die Akkus ging, zeigt folgendes Bild:
 
 ![Laden 5](https://github.com/surfer1264/ZendureWiki/blob/main/IMG_0700.jpg)
 
@@ -30,10 +30,11 @@ Das tatsächlich auch Energie in die Akkus ging zeigt folgendes Bild:
 Das bedeutet, dass der Akku beim Ladebeginn auch viel leerer war, als gedacht!!!
 
 Fazit:
-- 99% bedeutet im Zweifel nicht fast voll!
-- Wer seine Ladegrenze auf 98% oder 99% setzt, wird keinen vollen Akku bekommen, nie
+- 99% bedeutet im Zweifel nicht 99% oder fast voll!
+- Wer seine Ladegrenze auf 98% oder 99% setzt, wird keinen vollen Akku bekommen, niemals.
 - 3,4V sind eher 85...90% SoC-Level
 - Am Ende bedeutet das Geduld, Geduld und Geduld.
+- setzt Eure Ladegrenze auf 100%, wenn der SoC Euer einziges Überwachungsinstrument ist. 
 
 
 
