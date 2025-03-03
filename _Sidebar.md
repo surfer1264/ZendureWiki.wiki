@@ -8,3 +8,4 @@
 * [Winterbetrieb](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb)
 * [Wintertest AB2000 (extern)](https://www.smartzone.de/zendure-ab2000-akku-test/)
 * [Links & Datenblätter](https://github.com/surfer1264/ZendureWiki/wiki/Links)
+* [Laden auf 100% im Detail](https://github.com/surfer1264/ZendureWiki/wiki/Laden-auf-100%25-‐-Details)
