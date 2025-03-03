@@ -32,6 +32,7 @@ Ohne das Wissen um die Zellspannung ist das allerdings ein wenig wie Blindflug, 
 Ein SoC von 99% und einer Zellspannung _volMax_ von 3,4V ist eben nicht (fast) voll. Das sieht man allerdings nur, wenn man die Zellspannung auch kennt. 3,4V sind vielleicht erst 90% und das begründet dann auch das lange Warten auf 100%.
 
 **Übrigens** Um so mehr Akkus, um so länger kann der Sprung von 99% auf 100% dauern, beobachten User. Auch hier: WARTEN
+Schaut Euch hier die Details an: * [Laden auf 100% im Detail](https://github.com/surfer1264/ZendureWiki/wiki/Laden-auf-100%25-‐-Details)
 
 **Übrigens** das passiert auch:
 
