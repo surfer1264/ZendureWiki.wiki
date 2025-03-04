@@ -18,6 +18,8 @@ Irgendwas stimmt auf dem Bild aber nicht. Die Zellspannung liegt bei 3,4V. Die L
 
 Es braucht ca. 90 Minuten bis die Zellspannung durch weiters Laden in den Bereich von 3,6 V kommt.
 
+Völlig normal ist übrigens das Abfallen der Zellspannungen nach dem Ende des Ladevorgangs.
+
 ![Laden3](https://github.com/surfer1264/ZendureWiki/blob/main/IMG_0699a.gif)
 
 ![Laden 4](https://github.com/surfer1264/ZendureWiki/blob/main/IMG_0699_a2.JPEG)
