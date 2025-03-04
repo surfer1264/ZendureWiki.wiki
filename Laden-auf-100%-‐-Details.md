@@ -12,11 +12,11 @@ Wie schon oft wiederholt: Der SoC ist nicht zuverlässig.
 Schauen wir auf folgendes Bild. Beide Akkus melden 99% gegen 15:00
 ![Laden 2](https://github.com/surfer1264/ZendureWiki/blob/main/IMG_0696.JPEG)
 
-Bei einer Gesamtkapazität von 2880Wh würden also 28,8Wh noch zu 100% fehlen. Bei einer Ladeleistung von 300W sollte das in wenigen Minuten erledigt sein.
+Bei einer Gesamtkapazität von 2880Wh würden also 28,8Wh noch zu 100% fehlen. Bei einer Ladeleistung von 300W sollte das in wenigen Minuten erledigt sein, ist es aber nicht.
 
-Irgendwas stimmt auf dem Bild aber nicht. Die Zellspannung liegt bei 3,4V. Die Ladespannung ist ein Indiz für die Kapazität. **Und LiFePO4-Akkus sind voll bei einer Zellspannung von ca. 3,6V**
+Irgendwas stimmt auf dem Bild auch nicht. Die Zellspannung liegt bei 3,4V. Die Ladespannung ist ein Indiz für die Kapazität. **Und LiFePO4-Akkus sind voll bei einer Zellspannung von ca. 3,6V**
 
-Es braucht ca. 90 Minuten bis die Zellspannung durch weiters Laden in den Bereich von 3,6 V kommt.
+Es braucht ca. 90 Minuten bis die Zellspannung durch weiteres Laden in den Bereich von 3,6 V kommt.
 
 Völlig normal ist übrigens das Abfallen der Zellspannungen nach dem Ende des Ladevorgangs.
 
