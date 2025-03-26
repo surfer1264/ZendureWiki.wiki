@@ -23,9 +23,10 @@ Je höher die Nennspannung der Batterie, desto vollständiger ist die Batterie g
 
 Die Kurve kann stundenlang (je nach Belastung) auf dem gleichen Spannungslevel verweilen. Das bedeutet, der Spannungslevel allein reicht nicht, um den Ladezustand zu bestimmen.
 
-Das folgende Bild (mein Akku) ist ein vollständiger Ladezyklus und zeigt das eindrücklich. Von 100% auf 20%, da fällt die Spannung gerade um 0,1V  
+Das folgende Bild (mein Akku) ist ein vollständiger Ladezyklus und zeigt das eindrücklich.
 
-![Delta](https://github.com/surfer1264/ZendureWiki/blob/main/delta_soc1.jpeg)
+<img width="834" alt="image" src="https://github.com/user-attachments/assets/6459690f-f9e1-4f7b-9491-17c4ed965361" />
+
 
 **Fakt2:** Die Zellchemie
 
