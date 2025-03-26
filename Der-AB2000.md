@@ -23,7 +23,7 @@ Je höher die Nennspannung der Batterie, desto vollständiger ist die Batterie g
 
 Die Kurve kann stundenlang (je nach Belastung) auf dem gleichen Spannungslevel verweilen. Das bedeutet, der Spannungslevel allein reicht nicht, um den Ladezustand zu bestimmen.
 
-Das folgende Bild (mein Akku) ist ein vollständiger Ladezyklus und zeigt das eindrücklich.
+Das folgende Bild (mein Akku) zeigt das eindrücklich.
 
 <img width="834" alt="image" src="https://github.com/user-attachments/assets/6459690f-f9e1-4f7b-9491-17c4ed965361" />
 
