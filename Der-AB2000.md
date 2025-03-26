@@ -49,17 +49,13 @@ Aktive Balancer verteilen die Energie von gut geladenen Zellen auf die noch schw
 Der Ladezustand einer Batterie wird beeinflusst von:
 * Lade- und Entladeströmen, 
 * der spezifischen Belastung (schnelles versus langsames Laden/Entladen), die Belastung hat Einfluss auf die Zelldrift
-* der Intelligenz des BMS und der verbauten Messtechnik.
 * Temperatur
+* allgemeinen Umgebungsbedingungen und Zellchemie
 
-**Dies alles hat Einfluss auf die Zellspannung und taugt deshalb nicht für die Ermittlung des SoC bei LiFePO4.**
 
-**Fakt:** Alternativ kann der SoC über das Messen der Lade- und Entladeströme ermittelt werden. Hierfür braucht es **gute (teure?) Messtechnik** im Akku. 
+Alternativ kann der SoC über das Messen der Lade- und Entladeströme ermittelt werden. Hierfür braucht es **gute (teure?) Messtechnik** im Akku. 
 
 `Spannung (v) * Strom (A) = Leistung (W) * Zeit (h) = Arbeit gemessen in Wh`
-
-
-Das Verhalten ist wirklich sehr beeinflusst von Betriebs- und Umgebungsbedingungen.
 
 ## Der AB2000
 * Der AB2000 ist ein Akku mit (vermutlich 2 Lagen von) 15 klassischen 3,2V LiFePO4-Zellen (15*3,2V = 48V).
