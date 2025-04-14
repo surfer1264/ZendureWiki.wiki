@@ -59,6 +59,37 @@ Im folgenden sind die Daten der Originaldatenblätter abgebildet:
 * Abmessungen (LxBxH) 35×20×29,8cm (13,78×7,87×11,73 Zoll)
 * Nettogewicht 21,62KG (47,62 Pfd.)
 
+**AB2000X**
+
+* Modell ZDSF800P
+* PV-Eingang Max. Spannung: 55V d.c.
+* PV-Eingang Max. Strom: 18A d.c.
+* PV-Eingang Max. ISC 22,5A d.c.
+* PV-Eingang Max. Leistung 2640W (4*660W)
+* Betriebspannungsbereich 14-55V d.c.
+* Max. AC ständige Ausgangsleistung (Netzverbunden) 800W
+* Max. AC ständiger Ausgangsstrom (Netzverbunden) 3,5A a.c.
+* Max. AC ständige Ausgangsleistung (Nicht-netzverbunden) 1000W
+* Max. AC ständiger Ausgangsstrom (Nicht-netzverbunden) 4,35A a.c.
+* Max. AC ständige Eingangsleistung 1000W
+* Max. AC ständiger Eingangsstrom 4,35A a.c.
+* AC-Eingang/Ausgangsspannung/Frequenz 230V a.c., 50Hz
+* Leistungsbeiwert 0,8(trailing)-0,8(leading)
+* Batterieart LiFePO₄
+* Nennenergie der Batterie 1920Wh
+* Nominalspannung der Batterie 48V d.c.
+* Ladestrom/Austrom (ohne Zusatzbatterie) 1440W
+* Ladestrom/Austrom (ohne Zusatzbatterie) 30A d.c.
+* Lade-Temperaturbereich 0°C bis 55°C
+* Austrom-Temperaturbereich -20°C bis 55°C
+* Lade-/Austromspannungsbereich 37,5V d.c. bis 54,75V d.c.
+* Ladestrom/Austrom (mit Zusatzbatterie) 2000W
+* Ladestrom/Austrom (mit Zusatzbatterie) 40A d.c.
+* Klassifizierungsmethode/Norm Klasse I
+* Empfohlener Temperaturbereich -20°C bis 55°C
+* Gehäuse IP65 (Das Gerät behält bei Nutzung des Nicht-netzverbundenen Steckers oder wenn der Wasserdichte Schutzdeckel nicht ordnungsgemäß verschlossen ist keine IP65 Wasserdichtigkeit.)
+
+
 
 (*1) ein Aufladen bei negativen Temperaturen erfolgt nicht. Die Darstellung im Datenblatt des AB2000 ist nicht korrekt und wurde von Zendure für das Folgemodell AB2000S korrigiert. 
 
