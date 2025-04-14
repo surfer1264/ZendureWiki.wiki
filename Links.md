@@ -61,34 +61,25 @@ Im folgenden sind die Daten der Originaldatenblätter abgebildet:
 
 **AB2000X**
 
-* Modell ZDSF800P
-* PV-Eingang Max. Spannung: 55V d.c.
-* PV-Eingang Max. Strom: 18A d.c.
-* PV-Eingang Max. ISC 22,5A d.c.
-* PV-Eingang Max. Leistung 2640W (4*660W)
-* Betriebspannungsbereich 14-55V d.c.
-* Max. AC ständige Ausgangsleistung (Netzverbunden) 800W
-* Max. AC ständiger Ausgangsstrom (Netzverbunden) 3,5A a.c.
-* Max. AC ständige Ausgangsleistung (Nicht-netzverbunden) 1000W
-* Max. AC ständiger Ausgangsstrom (Nicht-netzverbunden) 4,35A a.c.
-* Max. AC ständige Eingangsleistung 1000W
-* Max. AC ständiger Eingangsstrom 4,35A a.c.
-* AC-Eingang/Ausgangsspannung/Frequenz 230V a.c., 50Hz
-* Leistungsbeiwert 0,8(trailing)-0,8(leading)
-* Batterieart LiFePO₄
-* Nennenergie der Batterie 1920Wh
-* Nominalspannung der Batterie 48V d.c.
-* Ladestrom/Austrom (ohne Zusatzbatterie) 1440W
-* Ladestrom/Austrom (ohne Zusatzbatterie) 30A d.c.
-* Lade-Temperaturbereich 0°C bis 55°C
-* Austrom-Temperaturbereich -20°C bis 55°C
-* Lade-/Austromspannungsbereich 37,5V d.c. bis 54,75V d.c.
-* Ladestrom/Austrom (mit Zusatzbatterie) 2000W
-* Ladestrom/Austrom (mit Zusatzbatterie) 40A d.c.
-* Klassifizierungsmethode/Norm Klasse I
-* Empfohlener Temperaturbereich -20°C bis 55°C
-* Gehäuse IP65 (Das Gerät behält bei Nutzung des Nicht-netzverbundenen Steckers oder wenn der Wasserdichte Schutzdeckel nicht ordnungsgemäß verschlossen ist keine IP65 Wasserdichtigkeit.)
-
+* Modell ZDAB2000X
+* Nennspannung der Batterie 48V d.c.
+* Batterielebenszyklus 6.000 Zyklen (DOD≥70%)
+* Nennkapazität 40Ah/1.920Wh
+* Batterietyp LiFePO₄
+* Maximale Eingangs-/Ausgangsleistung: Eine AB2000X-Batterie: 1.680W; Zwei oder mehr Batterien: 1.920W
+* Maximale erweiterbare Kapazität 1.920Wh × 6 = 11.520Wh
+* Ladetemperaturbereich `0°C ~ 55°C (32°F ~ 131°F)`
+* Austromtemperaturbereich `-20°C ~ 60°C (-4°F ~ 140°F)`
+* Selbstheizfunktion Ja
+* Automatische Selbstheizfunktion `-20°C ~ 0°C (-4°F ~ 32°F)`
+* Lagerungstemperatur `-30°C bis 45°C (-22°F bis 113°F)`: 1 Monat; -20°C bis 35°C (-4°F bis 95°F): 6 Monate
+* Brandensprühsystem Aerosol Brandextinguishing System
+* Aktivierungs-Temperatur 170°C ± 10°C (338°F ± 18°F)
+* Batterieschutz Überspannungsschutz, Überstromschutz, Kurzschlussschutz, Übertemperaturschutz
+* Kompatibilität Hub Series/Hyper 2000/Ace 1500/SolarFlow 800 Series, AB1000/AB2000 Series
+* Abmessungen 388×224×292mm
+* Gewicht 20,3kg
+* IP-Rating IP65
 
 
 (*1) ein Aufladen bei negativen Temperaturen erfolgt nicht. Die Darstellung im Datenblatt des AB2000 ist nicht korrekt und wurde von Zendure für das Folgemodell AB2000S korrigiert. 
