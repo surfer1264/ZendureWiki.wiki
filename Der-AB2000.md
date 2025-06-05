@@ -53,7 +53,7 @@ Der Ladezustand einer Batterie wird beeinflusst von:
 * allgemeinen Umgebungsbedingungen und Zellchemie
 
 
-Alternativ kann der SoC über das Messen der Lade- und Entladeströme ermittelt werden. Hierfür braucht es **gute (teure?) Messtechnik** im Akku. 
+Mit ziemlicher Sicherheit wird der SoC über das Messen der Lade- und Entladeströme ermittelt. Hierfür braucht es **gute (teure?) Messtechnik** im Akku. 10 Ah rein sind dann 25% Beladung (beim AB2000).
 
 `Spannung (v) * Strom (A) = Leistung (W) * Zeit (h) = Arbeit gemessen in Wh`
 
@@ -83,7 +83,7 @@ Diese Sprünge werden oft von Nutzern beobachtet. (siehe auch [Lademanagement un
 
 Hier wird ganz offensichtlich, dass sich das BMS beim SoC „verrechnet“ oder keine gute Messtechnik implementiert hat.
 
-Bestimmte Zellspannungslevel (Überschreitung/Unterschreitung) werden zur Neubewertung des SoC herangezogen. Genau hier kann man dann die Sprünge beobachten.
+Bestimmte Zellspannungslevel (Überschreitung/Unterschreitung) werden zur Neubewertung des SoC herangezogen. Genau hier kann man dann die Sprünge beobachten. Z.B. werden 3,5V nur beim Laden erreicht. Der SoC sollte da schon über 90% anzeigen.
 
 **Auswirkung 2:**
 
