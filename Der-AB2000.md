@@ -58,13 +58,13 @@ Alternativ kann der SoC über das Messen der Lade- und Entladeströme ermittelt 
 `Spannung (v) * Strom (A) = Leistung (W) * Zeit (h) = Arbeit gemessen in Wh`
 
 ## Der AB2000
-* Der AB2000 ist ein Akku mit (vermutlich 2 Lagen von) 15 klassischen 3,2V LiFePO4-Zellen (15*3,2V = 48V).
+* Der AB2000 ist ein Akku mit (2 Lagen von) 15 klassischen 3,2V LiFePO4-Zellen (15*3,2V = 48V).
 * Er hat eine Kapazität von 40Ah. (der AB1000 mit 20Ah)
 * Der Zellabgleich wird über einen passiven Balancer beim Ladevorgang hergestellt, Wichtig ist, dass der Zellabgleich nur erreicht wird **beim Aufladen** auf 100%.
 * Der Akku ist wintertauglich, hier geht es zum [Wintertest (externer Link)](https://www.smartzone.de/zendure-ab2000-akku-test/)
 
 Das BMS des Akkus ist durchschnittlich:
-* Es verhindert das Überladen. Die obere Zellspannung von 3,6 V ist so eine magische Grenze, die nicht überschritten werden sollte, obwohl einige User auch schon 3,65V (volMax) gesehen haben.
+* Es verhindert das Überladen. Die obere Zellspannung von 3,6 V ist so eine magische Grenze, einige User haben auch schon 3,65V (volMax) gesehen haben.
 * Es orchestriert den Zellabgleich. (Nicht besonders effizient, mglw. zu schwach ausgelegt)
 * Es verhindert (nach Erfahrung vieler Nutzer) nicht effektiv die Tiefentladung.
 
