@@ -121,7 +121,7 @@ Einen Blick in die Kalibrierung und Ladekurve findet Ihr unter folgendem Link: [
 ### Empfehlungen 
 Aus diesem Verhalten heraus ergeben sich Empfehlungen, insbesondere für die kalte und dunkle Jahreszeit.
 
-* Entladegrenze **mind. 30% (im Winter oder höher)**, ihr vergrößert damit die Reserve nach unten. Im Sommer kann dieser Wert gerne bei 15% stehen. Eigentlich geht es darum, die Zellspannung dauerhaft über 3,1V zu halten, diese wird aber in dercApp nicht zur Anzeige gebracht. 
+* Entladegrenze **mind. 30% (im Winter oder höher)**, ihr vergrößert damit die Reserve nach unten. Im Sommer kann dieser Wert gerne bei 15% stehen. Eigentlich geht es darum, die Zellspannung dauerhaft über 3,1V zu halten, diese wird aber in der App nicht zur Anzeige gebracht. 
 * Der Betriebsmodus spielt auch eine Rolle für die Genauigkeit des SoC. Konstantes Laden/Entladen ist besser als der Flippermodus. Ständige Micro Lade- und Entladezyklen (Smart CT forciert das) beschleunigen unausgewogene Zellspannungen und foppen das BMS schneller, als ein **kontinuierliches Laden und Entladen**,
 * **regelmäßiges Aufladen auf 100%** ermöglichen, (im Sommer kein Ding, im Winter muss man sich ggf. mal kümmern)
 * den Akku im Winter **verpacken (Thermobox)** ist hilfreich aber nicht notwendig für das interne Temperaturmanagement ([Link](https://amzn.eu/d/94CFyX5) )
