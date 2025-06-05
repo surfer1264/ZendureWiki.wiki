@@ -16,7 +16,7 @@ Bei einer Gesamtkapazität von 2880Wh würden also 28,8Wh noch zu 100% fehlen. B
 
 Irgendwas stimmt auf dem Bild auch nicht. Die Zellspannung liegt bei 3,4V. Die Ladespannung ist ein Indiz für die Kapazität. **Und LiFePO4-Akkus sind voll bei einer Zellspannung von ca. 3,6V**
 
-Es braucht ca. 90 Minuten bis die Zellspannung durch weiteres Laden in den Bereich von 3,6 V kommt.
+Es brauchte ca. 90 Minuten bis die Zellspannung durch weiteres Laden in den Bereich von 3,6V kommt. Die 99% waren also definitiv nur eine Fata Morgana.
 
 Völlig normal ist übrigens das Abfallen der Zellspannungen nach dem Ende des Ladevorgangs.
 
