@@ -15,34 +15,34 @@ Wenn man ein paar Dinge beachtet, dann sind die Zendure-Akkus super einsetzbar.
 ## Der Ladezustand (SoC)
 
 Üblicherweise wird der Ladezustand (SoC = State of Charge) von Akkus über die Batteriespannung ermittelt.
-Je höher die Nennspannung der Batterie, desto vollständiger ist die Batterie geladen und umgekehrt. Das funktioniert bei LiFePO4 nicht (gut).
+Je höher die Nennspannung der Batterie, desto vollständiger ist die Batterie geladen und umgekehrt. Das funktioniert bei LiFePO4 so nicht.
 
-**Fakt1:** LiFePo Akkus haben aber eine extrem flache Lade und Entladekurve. Im Wiki findet man genau folgendes Bild:
+**Fakt1:** LiFePo Akkus haben aber eine extrem flache Lade und Entladekurve.
 
 ![Ladekurve](https://github.com/surfer1264/ZendureWiki/blob/main/LIFePO4_charge_discharge_diagram.svg.png)
 
 Die Kurve kann stundenlang (je nach Belastung) auf dem gleichen Spannungslevel verweilen. Das bedeutet, der Spannungslevel allein reicht nicht, um den Ladezustand zu bestimmen.
 
-Das folgende Bild (mein Akku) zeigt das eindrücklich. Akkuspannung konstant, SoC fällt. 
+Das folgende Bild (mein Akku) zeigt das eindrücklich. Akkuspannung konstant, SoC fällt. Die Akkuspannung taugt nicht zur SoC Bestimmung.
 
 <img width="834" alt="image" src="https://github.com/user-attachments/assets/6459690f-f9e1-4f7b-9491-17c4ed965361" />
 
 
-**Fakt2:** Die Zellchemie
+**Fakt2:** LiFePO-Zellen sind temperaturfühlig. Die Zellspannungen sind bei unterschiedlichen Temperaturen und gleichem Ladezustand eben nicht gleich. Den SoC nur aus der Spannung abzuleiten, reicht also auch hier nicht. Bei tiefen Temperaturen kann es zu stärkeren Spannungsabfällen kommen. 
+
+![Temp](https://github.com/surfer1264/ZendureWiki/blob/main/temp.jpeg)
+
+**Fakt3:** Der Spannungslevel ist Lastabhängig. Große Entnahmen, großer Spannungsabfall. Kleine Entnahmen, kleiner Spannungsabfall. Beides im folgenden Bild gut ablesbar. Nutzt man den CT-Modus mit wechselnden Lasten, würde man auch dieses JoJo des Spannungslevel sehen. Normales Verhalten.
+
+![Spannungsabfall](https://github.com/surfer1264/ZendureWiki/blob/main/Spannungsabfall.JPEG)
+
+**Fakt4:** Die Zellchemie
 
 In einem Akku sind viele Akkuzellen verbaut. Die Zellen in einer Batterie sind nie zu 100 % gleich. Aus diesem Grund sind einige Zellen früher voll aufgeladen bzw. entladen, als andere. Hier greift das BMS (Batteriemanagementsystem) (nur) im Ladevorgang ein und versucht einen Ausgleich herzustellen. Man unterscheidet hier passive Balancer und aktive Balancer.
 
 Passive Balancer "verbrennen" über vorgeschaltete Widerstände an den Zellen Energie, die schon besonders gut geladen sind, bis die anderen Zellen aufgeholt haben. Das BMS misst dabei kontinuierlich die Zellspannungen.
 
 Aktive Balancer verteilen die Energie von gut geladenen Zellen auf die noch schwachen Zellen aktiv.
-
-**Fakt3:** LiFePO-Zellen sind temperaturfühlig. Die Zellspannungen sind bei unterschiedlichen Temperaturen und gleichem Ladezustand eben nicht gleich. Den SoC nur aus der Spannung abzuleiten, reicht also auch hier nicht. Bei tiefen Temperaturen kann es zu stärkeren Spannungsabfällen kommen. Dies wirkt sich offensichtlich auch im BMS zu einer Neubewertung des SoC aus.
-
-![Temp](https://github.com/surfer1264/ZendureWiki/blob/main/temp.jpeg)
-
-**Fakt4:** Der Spannungslevel ist Lastabhängig. Grosse Entnahmen, großer Spannungsabfall. Kleine Entnahmen, kleiner Spannungsabfall. Beides im folgenden Bild gut ablesbar. Nutzt man den CT-Modus mit wechselnden Lasten, würde man auch dieses JoJo des Spannungslevel sehen. Normales Verhalten.
-
-![Spannungsabfall](https://github.com/surfer1264/ZendureWiki/blob/main/Spannungsabfall.JPEG)
 
 
 **Fazit:**
@@ -53,14 +53,12 @@ Der Ladezustand einer Batterie wird beeinflusst von:
 * allgemeinen Umgebungsbedingungen und Zellchemie
 
 
-Mit ziemlicher Sicherheit wird der SoC über das Messen der Lade- und Entladeströme ermittelt. Hierfür braucht es **gute (teure?) Messtechnik** im Akku. 10 Ah rein sind dann 25% Beladung (beim AB2000).
-
-`Spannung (v) * Strom (A) = Leistung (W) * Zeit (h) = Arbeit gemessen in Wh`
+**Mit ziemlicher Sicherheit wird der SoC über das Messen der Lade- und Entladeströme ermittelt**. Hierfür braucht es **gute (teure?) Messtechnik** im Akku. Beispiel: 10 Ah rein entsprechen einer Beladung von 25% (beim AB2000).
 
 ## Der AB2000
 * Der AB2000 ist ein Akku mit (2 Lagen von) 15 klassischen 3,2V LiFePO4-Zellen (15*3,2V = 48V).
 * Er hat eine Kapazität von 40Ah. (der AB1000 mit 20Ah)
-* Der Zellabgleich wird über einen passiven Balancer beim Ladevorgang hergestellt, Wichtig ist, dass der Zellabgleich nur erreicht wird **beim Aufladen** auf 100%.
+* Der Zellabgleich wird über einen **passiven Balancer** beim Ladevorgang hergestellt, Wichtig ist, dass der Zellabgleich nur erreicht wird **beim Aufladen** auf 100%.
 * Der Akku ist wintertauglich, hier geht es zum [Wintertest (externer Link)](https://www.smartzone.de/zendure-ab2000-akku-test/)
 
 Das BMS des Akkus ist durchschnittlich:
@@ -70,9 +68,13 @@ Das BMS des Akkus ist durchschnittlich:
 
 ### Größte Schwäche des AB2000
 Das BMS ermittelt **nicht zuverlässig** den State of Charge (SOC).
-Der SoC wird messtechnisch/ rechnerisch ermittelt. **Dies leider nicht sehr genau**. Die Bewertung der Zellspannungen spielt scheinbar nur eine Rolle am oberen Ladepunkt und unteren Entladepunkt. 
+Der SoC wird messtechnisch/ rechnerisch ermittelt. **Dies leider nicht sehr genau**. 
+Insbesondere werden kleine Lade-/Entladeströme offensichtlich nicht erfasst (und gehen damit nicht in die SoC Bewertung ein)
+Zellspannungen werden nur an den oberen und unteren Ladepunkten bzw. Entladepunkten in die Bewertung des SoC einbezogen.
 
-**Fakt:** Insbesondere nach langen Dunkelphasen und sehr unterschiedlichen Lastphasen (Laden und Entladen) **verliert der SoC extrem an Genauigkeit**. Ein Problem, das explizit im Winter zu Tage tritt.
+**Fakt:** Das bedeutet insbesondere nach langen Dunkelphasen oder sehr unterschiedlichen Lastphasen (Laden und Entladen) **verliert der SoC extrem an Genauigkeit**. Ein Problem, das verstärkt im Winter zu Tage tritt.
+
+Wir wirkt sich das ganze aus? 
 
 **Auswirkung 1:**
 
@@ -81,22 +83,17 @@ Der SoC wird messtechnisch/ rechnerisch ermittelt. **Dies leider nicht sehr gena
 
 Diese Sprünge werden oft von Nutzern beobachtet. (siehe auch [Lademanagement und Kalibrierung](https://github.com/surfer1264/ZendureWiki/wiki/Lademanagement-und-Kalibrierung))
 
-Hier wird ganz offensichtlich, dass sich das BMS beim SoC „verrechnet“ oder keine gute Messtechnik implementiert hat.
-
 Bestimmte Zellspannungslevel (Überschreitung/Unterschreitung) werden zur Neubewertung des SoC herangezogen. Genau hier kann man dann die Sprünge beobachten. Z.B. werden 3,5V nur beim Laden erreicht. Der SoC sollte da schon über 90% anzeigen.
 
 **Auswirkung 2:**
 
-Bei Nutzung wechselnder Lasten (häufiger Wechsel von Laden und Entladen, z.B. Smart CT) scheint sich dieser **”Rechen-/Messfehler” sogar schnell zu potenzieren.**
+Ich kann öfters beobachten, dass **kleine Ladeströme (vermutlich auch Entladeströme) nicht registriert werden**. Der SoC fällt über Tage leicht, während die Zellspannungen steigen (leicht). Ein Widerspruch in sich. 
 
 Offensichtlich werden Lade-/Entladeströme nicht genau genug erfasst.
 
-Ich kann öfters beobachten, dass **kleine Ladeströme (vermutlich auch Entladeströme) nicht registriert werden**. Der SoC fällt über Tage leicht, während die Zellspannungen steigen (leicht). Ein Widerspruch in sich. 
-
-
 **Auswirkung 3:**
 
-Obwohl eine Ladegrenze eingestellt ist, wird diese plötzlich nach unten durchbrochen. Die **konfigurierte Entladegrenze** hilft wenig, wenn der Vergleichswert (SoC) nicht korrekt ermittelt werden kann.
+Obwohl eine Ladegrenze eingestellt ist, wird diese plötzlich nach unten durchbrochen. Eben steht der SoC noch bei 15%. Kurze Zeit später fällt er auf Null. Offensichtlich hat das BMS auf Grund der Unterschreitung der minimalen Zellspannung den SoC neu bewertet. Die **konfigurierte Entladegrenze** hilft wenig, wenn der Vergleichswert (SoC) nicht korrekt ermittelt werden kann.
 
 **Auswirkung 4:**
 
@@ -106,9 +103,7 @@ Oder: “Der Akku meldete 50% und schaltete nach 0,5kwH Ladung in den Bypass. Ha
 
 Ein **inkorrekter SoC kann nicht als Referenzpunkt für derartige Berechnungen genutzt werden** und führt deshalb immer wieder zu Verwirrung.
 
-**Wiederholung: Das BMS ermittelt nicht zuverlässig den State of Charge (SOC).** 
-
-Die konkreten Ursachen für diese Verhalten liegen zunächst in der LieFePO4-Technologie selbst begründet. Mit präziser und guter Technik und einem guten und ausgefeilten BMS kann man dem sicher Herr werden. Vermutlich steckt in den Zendure Akkus von beidem nicht ganz so viel drin. Es ist eine Massenware. Vermutlich ist das auch ein Kostenaspekt in der Herstellung. Vermutlich...vermutlich...(zu) günstige Messtechnik, langsame AD-Wandler, rudimentäres BMS, SW-Fehler….alles möglich. Darum soll es hier auch gar nicht gehen.
+**Wiederholung: Das BMS ermittelt nicht zuverlässig den State of Charge (SOC).** Die Messtechnik in den Zendure Akkus ist nicht auf Genauigkeit getrimmt.
 
 
 ### Kalibrierung, Laden auf 100%
