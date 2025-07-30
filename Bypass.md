@@ -39,6 +39,7 @@ Erhaltungs- oder Dauerladen (wie bei Bypass IMMER AUS) an der oberen Spannungsgr
 
 Wer Nulleinspeisung (also keine Abgabe von Überschuss ins öffentliche Netz) realisieren will oder muss, der muss den Bypass deaktivieren mit den obigen Folgen für den Akku.
 
+Zu der Auswirkung auf die Lebensdauer gibt es es sehr kontroverse Meinungen. LifePO Akkus sagt man eine lange Lebensdauer nach.
 Alles Gute ist nie beisammen. 
 
 Unter [Laden mit wenig Stress](https://github.com/surfer1264/ZendureWiki/wiki/Lademanagement-und-Kalibrierung) habe ich noch eine Alternative beleuchtet.
