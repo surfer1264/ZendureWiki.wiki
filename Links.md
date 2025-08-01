@@ -60,6 +60,8 @@ Im folgenden sind die Daten der Originaldatenblätter abgebildet:
 * Abmessungen (LxBxH) 35×20×29,8cm (13,78×7,87×11,73 Zoll)
 * Nettogewicht 21,62KG (47,62 Pfd.)
 
+(*1) ein Aufladen bei negativen Temperaturen erfolgt nicht. Die Darstellung im Datenblatt des AB2000 ist nicht korrekt und wurde von Zendure für das Folgemodell AB2000S korrigiert.
+
 **AB2000X**
 
 * Modell ZDAB2000X
@@ -129,8 +131,6 @@ Im folgenden sind die Daten der Originaldatenblätter abgebildet:
 * Abmessungen (BxTxH) 350×200×187mm
 * Nettogewicht ≈11,8kg
 
-
-(*1) ein Aufladen bei negativen Temperaturen erfolgt nicht. Die Darstellung im Datenblatt des AB2000 ist nicht korrekt und wurde von Zendure für das Folgemodell AB2000S korrigiert. 
 
 Die Selbserwärmungsfunktion bringt das Innere des Akkus in den Plusbereich. Dies erfolgt nur mit PV Leistung in Kombination mit SF1200 und SF2000. Der Ladevorgang startet bei beiden Akkus nur im Plusbereich. 
 Die Erwärmungsfunktion bringt das Innere auf +8 Grad. Erst danach startet die Ladefunktion. Erwärmen und Laden erfolgt nicht parallel.
