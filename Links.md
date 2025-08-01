@@ -82,6 +82,27 @@ Im folgenden sind die Daten der Originaldatenblätter abgebildet:
 * Gewicht 20,3kg
 * IP-Rating IP65
 
+**AB1000**
+
+* Maße: 350×200×186,5mm
+* Gewicht: ≈ 11,5 kg
+* Kapazität: 960Wh (20Ah 48V）
+* Batterietyp: LiFePO4
+* Zyklus: 3000
+* Eingang: Maximal 800 W
+* Ausgang: Maximal 1200 W
+* Zusätzliche Batteriemenge: 4
+* Maximale Erweiterungskapazität: 960*4=3840 Wh
+* Lade-Überspannungsschutz: Ja
+* Lade-Überstromschutz: Ja
+* Kurzschlussschutz: Ja
+* Entlade-Überspannungsschutz: Ja
+* Entlade-Überstromschutz: Ja
+* Temperaturschutz: Ja
+* Wasserdichtes Niveau: IP65
+* Ladetemperatur: 0 - 45℃
+* Entladungstemperatur-: 20-45℃
+
 
 (*1) ein Aufladen bei negativen Temperaturen erfolgt nicht. Die Darstellung im Datenblatt des AB2000 ist nicht korrekt und wurde von Zendure für das Folgemodell AB2000S korrigiert. 
 
