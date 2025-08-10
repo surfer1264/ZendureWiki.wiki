@@ -1,3 +1,7 @@
+**Disclaimer**
+
+Bei den neuen Geräten heißt die Bypass Funktion **Export überschüssiger Energie**. Findet ihr unter Strategie der Leistungsverteilung. Wenn man auf "Zulassen" geht, ist der Bypass quasi an, bei "Verbieten", ist der Bypass aus.
+
 # Bypass, or not
 
 In den Solarflows kann man festlegen, was mit Energieüberschüssen passieren soll. Dafür gibt es die _Bypass-Einstellungen_. (Ich beziehe mich hier insbesondere auf SF1200 und SF2000.)
