@@ -12,6 +12,8 @@ Im folgenden sind die Daten der Originaldatenblätter abgebildet:
 
 **AB2000S**
 
+[Rückrufaktion für einzelne Modelle der Serie](https://techgarage.blog/zendure-ruft-akkus-der-ab2000s-serie-zurueck-austausch-laeuft-bereits-an)
+
 * Modell ZDAB2000S
 * Kapazität 1920Wh(40Ah 48V)
 * Akku-Typ LiFePO₄
