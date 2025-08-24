@@ -7,5 +7,6 @@
 * [Bypass](https://github.com/surfer1264/ZendureWiki/wiki/ByPass)
 * [Erfahrungsbericht 30.11.2024](https://github.com/surfer1264/ZendureWiki/wiki/Erfahrungsbericht-30.11.2024)
 * [Winterbetrieb](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb)
+* [Wintebetrieb Reloaded](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb-Reloaded)
 * [Wintertest AB2000 (extern)](https://www.smartzone.de/zendure-ab2000-akku-test/)
 * [Links & Datenblätter](https://github.com/surfer1264/ZendureWiki/wiki/Links)
