@@ -13,7 +13,6 @@ Zwei Impulse möchte ich heute geben
 Was ist so besonders?
 
 LiFePo-Zellen haben eine Besonderheit….nämlich eine extrem flache Lade und Entladekurve.
-Der Ladezustand einer Zelle wird über Ihre Spannung ermittelt. Das ist allerdings nicht so einfach, wie folgende zwei Bilder zeigen
 
 
 **Siehe Bild2:** Ladekurve
