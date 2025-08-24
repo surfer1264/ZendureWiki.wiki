@@ -12,7 +12,7 @@ Was beeinflusst eine Antwort?
 - Ist genug PV Leistung vorhanden, um die Akkus im Winter voll zu bekommen oder nicht? 
 - Kann ich meine Akkus mit anderen Mitteln (ioBroker, HomeAssistent etc.) überwachen oder muss ich mich auf die Zendure App und den SoC Level verlassen?
 
-**Wichtig:** Der State of Charge (SoC, Ladezustand) der Akkus ist keine zuverlässige Größe. 25% können auch nur 5% sein, nach mehreren Tagen Dunkelflaute. Gerade die Akkus an Systemen ohne AC-Lademöglichkeit sind absturzgefährdet (Tiefentladung).
+**Wichtig:** Der State of Charge (SoC, Ladezustand) der Akkus ist keine zuverlässige Größe. 25% können auch nur 5% sein nach mehreren Tagen Dunkelflaute. Gerade die Akkus an Systemen ohne AC-Lademöglichkeit sind absturzgefährdet (Tiefentladung).
 
 ## Maßnahmen:
 
