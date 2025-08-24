@@ -32,7 +32,7 @@ der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die
 
 **Wichtig:** erst Akkus auf 100% bringen, leicht Entladen auf 80%, erst dann Einlagern. In diesem Modus sollten sie drei Monate gut verweilen können (Mitte November bis Mitte Februar). Der Februar kann manchmal schon ein Top-Monat sein (in 2025 war er es) für einen erneuten Anschluss.
 
-Beispiel: Von 4 Akkus zwei einzulagern und bei den verbleibenden die Entladegrenze auf 50% zu setzen, kann eine Kombination von Maßnahmen sein.
+**Beispiel**: Von 4 Akkus zwei einzulagern und bei den verbleibenden die Entladegrenze auf 50% zu setzen, kann eine gute Winterstrategie sein.
 
 ### AC-Laden
 Mit AC-Laden kann man das Laden auf 100% sicher regelmäßig erzwingen.
