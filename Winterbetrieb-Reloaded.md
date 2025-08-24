@@ -35,7 +35,7 @@ der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die
 **Beispiel**: Von 4 Akkus zwei einzulagern und bei den verbleibenden die Entladegrenze auf 50% zu setzen, kann eine gute Winterstrategie sein.
 
 ### AC-Laden
-Mit AC-Laden kann man das Laden auf 100% sicher regelmäßig erzwingen.
+Mit AC-Laden kann man das Laden auf 100% sicher regelmäßig (1x pro Woche) erzwingen. Die Kalibrierung hilft den SoC genauer zu halten und schützt vor Überraschungen. (Auch hier: die Entladegrenze würde ich hochsetzen, trotzdem.)
 
 ### Thermobox oder externe Heizung
 Wer seine Akkus draußen angeschlossen lässt (ich tue das), kann die Akkus in eine Thermobox verlagern (manche nehmen einen alten Kühlschrank). Bis zu 15 Grad Unterschied kann das ausmachen und die Akkus rutschen eher selten in den Negativ-Bereich.
