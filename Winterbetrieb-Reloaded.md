@@ -21,7 +21,7 @@ die Entladegrenze hochsetzen (z.B.: auf 50%), Sie schafft
 - die Reserve nach unten (weit weg von Tiefentladung)
 - erhöht die Chance an "guten" Tagen die 100 zu erreichen (Kalibrierung)
 
-Beispiel: Dezember 2024 war grauenhaft. Meine beiden 370Wp-Panels haben im Tagesdurchschnitt 300Wh geliefert. Die Akkus waren 2-mal bei 100%. Ich hätte für mein Akkupaket die Entladegrenze auf 80% setzen können...und sie wären nicht voll geworden.
+**Beispiel**: Dezember 2024 war grauenhaft. Meine beiden 370Wp-Panels haben im Tagesdurchschnitt 300Wh geliefert. Die Akkus waren 2-mal bei 100%. Ich hätte für mein Akkupaket die Entladegrenze auf 80% setzen können...und sie wären nicht voll geworden.
 
 Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur Entladung stoppen). Diese Funktion gibt es in den SF1200/2000.
 
