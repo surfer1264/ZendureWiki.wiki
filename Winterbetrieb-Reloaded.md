@@ -21,22 +21,28 @@ die Entladegrenze hochsetzen (z.B.: auf 50%), Sie schafft
 - die Reserve nach unten (weit weg von Tiefentladung)
 - erhöht die Chance an "guten" Tagen die 100 zu erreichen (Kalibrierung)
 
-Beispiel: Dezember 2024 war grauenhaft. Meine beiden 370Wp-Panels haben im Tagesdurchschnitt 300Wh geliefert. Die Akkus waren 2-mal bei 100%. 
+Beispiel: Dezember 2024 war grauenhaft. Meine beiden 370Wp-Panels haben im Tagesdurchschnitt 300Wh geliefert. Die Akkus waren 2-mal bei 100%. Ich hätte für mein Akkupaket die Entladegrenze auf 80% setzen können...und sie wären nicht voll geworden.
 
 ### Abbauen
-der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die großen Akkupacks voll zu bekommen ist unwahrscheinlich. Wenn auch das Hochsetzen der Entladegrenze keine vollen Akkus bringt, dann kann das Einlagern eine gute Idee sein.
+der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die großen Akkupacks voll zu bekommen ist unwahrscheinlich. Wenn auch das Hochsetzen der Entladegrenze keine vollen Akkus bringt, dann kann das Einlagern eine gute Idee sein. Hier müsst Ihr einfach mal in Eure vergangenen Statistiken schauen und ein wenig rechnen. 
 
-**Wichtig:** erst Akkus auf 100%, leicht Entladen auf 80%, erst dann Einlagern. In diesem Modus sollten sie drei Monate gut verweilen können. Der Februar kann manchmal schon ein Top-Monat sein (in 2025 war er es) für einen erneuten Anschluss.
+**Wichtig:** erst Akkus auf 100% bringen, leicht Entladen auf 80%, erst dann Einlagern. In diesem Modus sollten sie drei Monate gut verweilen können (Mitte November bis Mitte Februar). Der Februar kann manchmal schon ein Top-Monat sein (in 2025 war er es) für einen erneuten Anschluss.
 
 ### AC-Laden
-Mit AC-Laden kann man das Laden auf 100% sicher regelmäßig erzwingen
+Mit AC-Laden kann man das Laden auf 100% sicher regelmäßig erzwingen.
 
 ### Thermobox
 Wer seine Akkus draußen angeschlossen lässt (ich tue das), kann die Akkus in eine Thermobox verlagern (manche nehmen einen alten Kühlschrank). Bis zu 15 Grad Unterschied kann das ausmachen und die Akkus rutschen eher selten in den Negativ-Bereich
 
 **Wichtig:** Die Akkus ohne "S" oder "X" im Zusatz sollten reingeholt ("Abbauen" ) werden. Die AB1000 haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku).
 
+### externe Überwachung
+- iobroker (Felli - Sven fragen)
+- Home Assistent (surfer1264 -Jörg - fragen)
+- MQTT-Scripte im Shelly ([ZenUser10Ldv6SB](https://forum.zendure.com/u/f7e50a091fedb1f53a7cca42923a3247)
+[ZZenU](https://forum.zendure.com/u/f7e50a091fedb1f53a7cca42923a3247) fragen
 
+bietet die Möglichkeit die Zellspannungen der Akkus zu sehen.
 
 
 
