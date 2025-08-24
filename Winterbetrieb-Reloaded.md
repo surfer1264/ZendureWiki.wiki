@@ -37,13 +37,19 @@ Wer seine Akkus draußen angeschlossen lässt (ich tue das), kann die Akkus in e
 **Wichtig:** Die Akkus ohne "S" oder "X" im Zusatz sollten reingeholt ("Abbauen" ) werden. Die AB1000 haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku).
 
 ### externe Überwachung
-- iobroker (Felli - Sven fragen)
-- Home Assistent (surfer1264 -Jörg - fragen)
-- MQTT-Scripte im Shelly ([ZenUser10Ldv6SB](https://forum.zendure.com/u/f7e50a091fedb1f53a7cca42923a3247)
-[ZZenU](https://forum.zendure.com/u/f7e50a091fedb1f53a7cca42923a3247) fragen
+- iobroker: [Felli](https://forum.zendure.com/u/889c67f66244210bdf51315bf268e53c) fragen
+- Home Assistent: [surfer1264](https://forum.zendure.com/u/d8439c3ed88831cf59f01be00ec71c63) fragen
+- MQTT-Scripte im Shelly: [ZenUser10Ldv6SB](https://forum.zendure.com/u/f7e50a091fedb1f53a7cca42923a3247) fragen
 
 bietet die Möglichkeit die Zellspannungen der Akkus zu sehen.
 
+Zellspannungen im Winter unter 3,1V vermeiden.
+
+Wer sich in dem Heimautomatisierungsumfeld bewegt, kann scriptgesteuert 
+- die Entladung der Akkus stoppen
+- das Akkuprioriätsladen erzwingen
+- sich Warnmails zuschicken lassen in kritischen Situationen
+- etc. 
 
 
 
