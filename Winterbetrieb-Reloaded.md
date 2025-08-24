@@ -66,7 +66,11 @@ Für Interessierte habe ich hier ein [Linkliste](https://github.com/surfer1264/Z
 
 Wer etwas tiefer in die Details der Akkus einsteigen will, kann das hier in meinem [Wiki](https://github.com/surfer1264/ZendureWiki/wiki) tun
 
+## Eure Verantwortung
 
+Am Ende ist es Eure Verantwortung für einen guten Winterbetrieb zu sorgen. Ihr könnt diese Verantwortung nirgendwo hin schieben.
+
+Setzt Euch damit frühzeitig auseinander und trefft Eure Entscheidungen.
 
 
 
