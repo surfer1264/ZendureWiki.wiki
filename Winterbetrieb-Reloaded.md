@@ -51,7 +51,8 @@ Einer externen Heizung stehe ich zwar nicht aufgeschlossen gegenüber aber der V
 
 bietet die Möglichkeit die Zellspannungen der Akkus zu sehen.
 
-Zellspannungen im Winter unter 3,1V vermeiden.
+Die Zellspannungen sind ein besseres Überwachungsinstrument als der State of Charge (SoC).
+Zellspannungen sprechen die Wahrheit über den Zustand des Akkus. Werte unterhalb von 3,1V sollten vermieden werden.
 
 Wer sich in dem Heimautomatisierungsumfeld bewegt, kann scriptgesteuert 
 - die Entladung der Akkus stoppen
@@ -59,6 +60,11 @@ Wer sich in dem Heimautomatisierungsumfeld bewegt, kann scriptgesteuert
 - sich Warnmails zuschicken lassen in kritischen Situationen
 - etc. 
 
+Für Interessierte habe ich hier ein [Linkliste](https://github.com/surfer1264/Zendure-Stuff/wiki/Linksammlung) zusammengestellt:
+
+## Einblick in die Akkumaterie
+
+Wer etwas tiefer in die Details der Akkus einsteigen will, kann das hier in meinem [Wiki](https://github.com/surfer1264/ZendureWiki/wiki) tun
 
 
 
