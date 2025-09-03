@@ -12,6 +12,8 @@ Viele Hersteller setzen LiFePO4-Zellen ein. Die Grundprobleme sind identisch (al
 
 Wenn man ein paar Dinge beachtet, dann sind die Zendure-Akkus super einsetzbar.
 
+[Allgemeines zu Akkutechnologien](https://www.lion-care.com/ueberblick-ueber-wichtige-akku-typen-und-technologien)
+
 ## Der Ladezustand (SoC)
 
 Üblicherweise wird der Ladezustand (SoC = State of Charge) von Akkus über die Batteriespannung ermittelt.
