@@ -10,3 +10,5 @@
 * [Wintebetrieb Reloaded](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb-Reloaded)
 * [Wintertest AB2000 (extern)](https://www.smartzone.de/zendure-ab2000-akku-test/)
 * [Links & Datenblätter](https://github.com/surfer1264/ZendureWiki/wiki/Links)
+
+[zum HA Wiki](https://github.com/surfer1264/Zendure-Stuff/wiki)
