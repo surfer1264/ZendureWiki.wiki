@@ -13,4 +13,4 @@
 
 # [zum HA Wiki](https://github.com/surfer1264/Zendure-Stuff/wiki)
 
-# [Mein Projekt mit HA](https://github.com/surfer1264/Zendure-Stuff)
+# [Meine Projekte mit HA](https://github.com/surfer1264/Zendure-Stuff)
