@@ -91,7 +91,7 @@ Bestimmte Zellspannungslevel (Überschreitung/Unterschreitung) werden zur Neubew
 
 Ich kann öfters beobachten, dass **kleine Ladeströme (vermutlich auch Entladeströme) nicht registriert werden**. Der SoC fällt über Tage leicht, während die Zellspannungen steigen (leicht). Ein Widerspruch in sich. 
 
-Offensichtlich werden Lade-/Entladeströme nicht genau genug erfasst.
+Offensichtlich werden Lade-/Entladeströme nicht genau genug erfasst. [Warum man mit dem SoC nicht rechnen darf!](https://github.com/surfer1264/ZendureWiki/wiki/Warum-man-mit-dem-SoC-nicht-rechnen-darf)
 
 **Auswirkung 3:**
 
