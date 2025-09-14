@@ -32,4 +32,4 @@ Das zeigt nochmal eindrücklich, **kleine Lade- und Entladeleistungen** werden n
 
 Damit irgendwas ausrechnen zu wollen ...verbietet sich
 
-<img width="1434" height="1148" alt="image" src="https://github.com/user-attachments/assets/e258eb2c-3b98-441e-937a-82dc2aa817a0" />
+<img width="1434" alt="image" src="https://github.com/user-attachments/assets/e258eb2c-3b98-441e-937a-82dc2aa817a0" />
