@@ -21,9 +21,13 @@ Die senkrechte (grüne) Linie startet bei 06:40
 Sonnenaufgang heute in Berlin 6:40
 
 KEINE Ladeleistung (waagerechter roter Strich, Mitte)
+
 ABER
+
 Oh Wunder: Zellspannung schon um 40mV angestiegen (von 3,21V auf 3,25V) (ohne Ladeleistung? hmmm)
+
 PV Eingang übrigens auch NULL (ziemlich Grau hier draußen gerade)
+
 
 Das zeigt nochmal eindrücklich, kleine Lade- und Entladeleistungen werden nicht erfasst....und deshalb ist und bleibt der SoC einfach ungenau.
 
