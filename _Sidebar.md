@@ -2,6 +2,7 @@
 # [Home](https://github.com/surfer1264/ZendureWiki/wiki)
 
 * [Akku Grundlagenwissen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000)
+* [Warum man mit dem SoC nicht rechnen darf](https://github.com/surfer1264/ZendureWiki/wiki/Warum-man-mit-dem-SoC-nicht-rechnen-darf)
 * [Lademenagement und Kalibrierung](https://github.com/surfer1264/ZendureWiki/wiki/Lademanagement-und-Kalibrierung)
 * [Laden auf 100% im Detail](https://github.com/surfer1264/ZendureWiki/wiki/Laden-auf-100%25-‐-Details)
 * [Bypass](https://github.com/surfer1264/ZendureWiki/wiki/ByPass)
