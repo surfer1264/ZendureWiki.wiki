@@ -1,21 +1,21 @@
 Die unendliche Gechichte des StateOfCharge und dessen Interpretation
 
-"Warum springt der SoC von 80 auf 100?"
-"Warum hält mein Hub die Entladegrenze von 10 nicht ein?"
-"Die Effizienz stimmt nicht.. eigentlich hätte der Akku 1kwh laden müssen von 50 auf 100, hat aber nur 700Wh geladen?"
+* "Warum springt der SoC von 80 auf 100?"
+* "Warum hält mein Hub die Entladegrenze von 10 nicht ein?"
+* "Die Effizienz stimmt nicht.. eigentlich hätte der Akku 1kwh laden müssen von 50 auf 100, hat aber nur 700Wh geladen?"
 
 usw. usf.
 
 Die Antwort ist immer die Gleiche...Der SoC wird in den Akkus nicht zuverlässig ermittelt.
 
 Ursache:
-A) Der Spannungslevel als Messinstrument taugt bei LiefPO4 nicht (die Kurve ist einfach zu flach)
-B) Man könnte die Lade- und Entladeströme messen und daraus den SoC Level bestimmen, und genau das klappt bei den Akkus genau nicht (gut)
+* Der Spannungslevel als Messinstrument taugt bei LiefPO4 nicht (die Kurve ist einfach zu flach)
+* Man könnte die Lade- und Entladeströme messen und daraus den SoC Level bestimmen, und genau das klappt bei den Akkus genau nicht (gut)
 
 Ich hoffe Ihr könnt die Kurven erkennen
-Oben: eine meiner Zellspannungen
-Mitte: Ladeleistung in die Akkus
-Unten: StateOfCharge (15% meine Entladegrenze im September) ; Hub ist im Standby
+* Oben: eine meiner Zellspannungen
+* Mitte: Ladeleistung in die Akkus
+* Unten: StateOfCharge (15% meine Entladegrenze im September) ; Hub ist im Standby
 
 Die senkrechte (grüne) Linie startet bei 06:40
 Sonnenaufgang heute in Berlin 6:40
