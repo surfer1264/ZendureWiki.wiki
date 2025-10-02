@@ -25,7 +25,7 @@ die Entladegrenze hochsetzen (z.B.: auf 50%), Sie schafft
 
 Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur Entladung stoppen). Diese Funktion gibt es in den SF1200/2000.
 
-Die Hubs der neuen Generation haben AC-Ladefunktionen. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen die Entladegrenze hoch zu setzen. Wie am Beispiel gezeigt, man verschenkt defacto nichts in den Monaten der potentiellen Dunkelflauten.
+Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen die Entladegrenze hoch zu setzen. Wie am Beispiel gezeigt, man verschenkt defacto nichts in den Monaten der potentiellen Dunkelflauten.
 
 ### Abbauen
 der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die großen Akkupacks voll zu bekommen ist dann unwahrscheinlich. Wenn auch das Hochsetzen der Entladegrenze keine vollen Akkus bringt, dann kann das Einlagern eine gute Idee sein. Hier müsst Ihr einfach mal in Eure vergangenen Statistiken schauen und ein wenig rechnen. 
@@ -35,7 +35,7 @@ der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die
 **Beispiel**: Von 4 Akkus zwei einzulagern und bei den verbleibenden die Entladegrenze auf 50% zu setzen, kann eine gute Winterstrategie sein.
 
 ### AC-Laden
-Mit AC-Laden kann man das Laden auf 100% sicher regelmäßig (1x pro Woche) erzwingen. Die Kalibrierung hilft den SoC genauer zu halten und schützt vor Überraschungen. (Auch hier: die Entladegrenze würde ich hochsetzen, trotzdem.)
+Mit **AC-Laden** kann man das Laden auf 100% sicher regelmäßig (1x pro Woche) erzwingen. Die Kalibrierung hilft den SoC genauer zu halten und schützt vor Überraschungen. (Auch hier: die Entladegrenze würde ich hochsetzen, trotzdem.)
 
 ### Thermobox oder externe Heizung
 Wer seine Akkus draußen angeschlossen lässt (ich tue das), kann die Akkus in eine Thermobox verlagern (manche nehmen einen alten Kühlschrank). Bis zu 15 Grad Unterschied kann das ausmachen und die Akkus rutschen eher selten in den Negativ-Bereich.
