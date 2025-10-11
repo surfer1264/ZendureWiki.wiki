@@ -76,7 +76,9 @@ Für Interessierte habe ich hier ein [Linkliste](https://github.com/surfer1264/Z
 
 ## Einblick in die Akkumaterie
 
-Wer etwas tiefer in die Details der Akkus einsteigen will, kann das hier in meinem [Wiki](https://github.com/surfer1264/ZendureWiki/wiki) tun
+Wer etwas tiefer in die Details der Akkus einsteigen will, kann das hier in meinem [Wiki](https://github.com/surfer1264/ZendureWiki/wiki) tun.
+
+https://github.com/surfer1264/ZendureWiki/wiki
 
 ## Eure Verantwortung
 
