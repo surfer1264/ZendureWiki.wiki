@@ -27,6 +27,8 @@ Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht 
 
 Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen die Entladegrenze hoch zu setzen. Wie am Beispiel gezeigt, man verschenkt defacto nichts in den Monaten der potentiellen Dunkelflauten.
 
+Geeignet für alle Hubtypen 
+
 ### Abbauen
 der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die großen Akkupacks voll zu bekommen ist dann unwahrscheinlich. Wenn auch das Hochsetzen der Entladegrenze keine vollen Akkus bringt, dann kann das Einlagern eine gute Idee sein. Hier müsst Ihr einfach mal in Eure vergangenen Statistiken schauen und ein wenig rechnen. 
 
