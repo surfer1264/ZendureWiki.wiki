@@ -72,7 +72,7 @@ In Zusammenarbeit mit einem SF1200 oder SF2000 gibt es keine automatische Prozed
 
 Der Grund ist ganz einfach. Das schnelle Laden auf 100% kann im Winter nicht sichergestellt werden. In der genannten Kombi braucht es immer Sonne, also PV Leistung, die es im Winter im Zweifel über Wochen nicht gibt. 
 
-Im Zusammenspiel mit dem Hyper und AC Laden sieht das anders aus. Der Ladezyklus kann per AC Laden sichergestellt werden. So schützt der Hyper auch vor Tiefentladen. Bei Unterschreiten eines definierten Ladezustandes startet der Hyper AC Laden und bringt den Akku auf den Level der Entladegrenze. Ein Pluspunkt, wenn das so funktioniert.
+Im Zusammenspiel mit dem Hyper und AC Laden sieht das anders aus. Der Ladezyklus kann per AC Laden sichergestellt werden. So schützt der Hyper auch vor Tiefentladen. Bei Unterschreiten eines definierten Ladezustandes startet der Hyper AC Laden und bringt den Akku auf den Level der Entladegrenze. Ein Pluspunkt, wenn das so funktioniert. Nach Erfahrung vieler User greift der Hyper erst sehr spät ein (1%). Das muss man aushalten.
 
 # Manuelles Kalibrieren?
 
