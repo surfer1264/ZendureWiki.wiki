@@ -1,4 +1,10 @@
-# die Winterfrage
+## Disclaimer
+- es gibt Leute, die setzen auf perfekte Herstellerdokumentation und Garantie, weil sie glauben ein “Ich muss mich nicht kümmern Produkt” (besonders Akkus) gekauft zu haben, dann NICHT WEITERLESEN
+- es gibt Leute, die haben Interesse an lang anhaltendem Betrieb und setzen auf Erfahrung der Community und nicht auf GARANTIE, DANN UNBEDINGT WEITERLESEN.
+
+Das Thema der unvollständigen, oberflächlichen Doku des Herstellers soll hier nicht diskutiert werden.
+
+## die Winterfrage
 "Was mache ich mit meinen Akkus im Winter?" ist die immer wiederkehrende wichtige Frage jedes Jahr.
 
 Die Antwort ist nicht einfach und so vielfältig wie die Welt. Kein PV-System da draußen ist gleich und daher sind die Empfehlungen auch sehr unterschiedlich.
