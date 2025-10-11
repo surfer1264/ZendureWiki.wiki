@@ -27,7 +27,7 @@ Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht 
 
 Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen die Entladegrenze hoch zu setzen. Wie am Beispiel gezeigt, man verschenkt defacto nichts in den Monaten der potentiellen Dunkelflauten.
 
-Geeignet für alle Hubtypen 
+**Geeignet für:** alle Hubtypen 
 
 ### Abbauen
 der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die großen Akkupacks voll zu bekommen ist dann unwahrscheinlich. Wenn auch das Hochsetzen der Entladegrenze keine vollen Akkus bringt, dann kann das Einlagern eine gute Idee sein. Hier müsst Ihr einfach mal in Eure vergangenen Statistiken schauen und ein wenig rechnen. 
@@ -36,15 +36,22 @@ der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die
 
 **Beispiel**: Von 4 Akkus zwei einzulagern und bei den verbleibenden die Entladegrenze auf 50% zu setzen, kann eine gute Winterstrategie sein.
 
+**Geeignet für:** Vorfall die nicht AC-fähigen Hubtypen
+
 ### AC-Laden
 Mit **AC-Laden** kann man das Laden auf 100% sicher regelmäßig (1x pro Woche) erzwingen. Die Kalibrierung hilft den SoC genauer zu halten und schützt vor Überraschungen. (Auch hier: die Entladegrenze würde ich hochsetzen, trotzdem.)
+
+**Geeignet für:** alle mit AC-Ladefähigkeit (also nicht SF1200 und SF2000)
 
 ### Thermobox oder externe Heizung
 Wer seine Akkus draußen angeschlossen lässt (ich tue das), kann die Akkus in eine Thermobox verlagern (manche nehmen einen alten Kühlschrank). Bis zu 15 Grad Unterschied kann das ausmachen und die Akkus rutschen eher selten in den Negativ-Bereich.
 
-**Wichtig:** Die Akkus ohne "S" oder "X" im Zusatz sollten reingeholt ("Abbauen" ) werden. Die AB1000 haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku).
+**Wichtig:** Die Akkus ohne "S" oder "X" im Zusatz sollten reingeholt ("Abbauen" ) werden. Die **AB1000** haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku).
 
-Einer externen Heizung stehe ich zwar nicht aufgeschlossen gegenüber aber der Vollständigkeit halber kann das das Überwintern der Akkus (auch der AB1000) in der Kälte ermöglichen.
+Einer externen Heizung stehe ich zwar nicht aufgeschlossen gegenüber aber der Vollständigkeit halber kann das das Überwintern der Akkus (auch der AB1000) in der Kälte 
+
+
+**Geeignet für:** unabhängig vom Hubtyp, hier gehts nur um die Akkus.
 
 ### externe Überwachung
 - iobroker: [Felli](https://forum.zendure.com/u/889c67f66244210bdf51315bf268e53c) fragen
@@ -63,6 +70,9 @@ Wer sich in dem Heimautomatisierungsumfeld bewegt, kann scriptgesteuert
 - etc. 
 
 Für Interessierte habe ich hier ein [Linkliste](https://github.com/surfer1264/Zendure-Stuff/wiki/Linksammlung) zusammengestellt:
+
+**Geeignet für:** alle Hubtypen
+
 
 ## Einblick in die Akkumaterie
 
