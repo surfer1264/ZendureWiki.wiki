@@ -76,4 +76,4 @@ Im Zusammenspiel mit dem Hyper und AC Laden sieht das anders aus. Der Ladezyklus
 
 # Manuelles Kalibrieren?
 
-Zendure schlägt vor den Zyklus 100-0-100 zu machen. Wie das genau gehen soll? (Soll ich daneben sitzen?). Unterstützt wird das ja nicht wirklich vom System. Das Anfahren der 0% erschließt sich mir noch nicht und habe ich bei meinen beiden Akkus auch noch nicht gemacht.
+Zendure schlägt vor den Zyklus 100-0-100 zu machen. Wie das genau gehen soll? (Soll ich daneben sitzen?). Unterstützt wird das ja nicht wirklich vom System (SF1200 und SF2000). Das Anfahren der 0% erschließt sich mir noch nicht und habe ich bei meinen beiden Akkus auch noch nicht gemacht.
