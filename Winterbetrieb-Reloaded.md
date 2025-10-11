@@ -20,7 +20,9 @@ Was beeinflusst eine Antwort?
 
 **Wichtig:** Der State of Charge (SoC, Ladezustand) der Akkus ist keine zuverlässige Größe. 25% können auch nur 5% sein nach mehreren Tagen Dunkelflaute. Gerade die Akkus an Systemen ohne AC-Lademöglichkeit sind absturzgefährdet (Tiefentladung).
 
-## Maßnahmen:
+## Maßnahmen
+
+Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von den Einflussfaktoren und Hubtypen.
 
 ### Entladegrenze
 die Entladegrenze hochsetzen (z.B.: auf 50%), Sie schafft 
