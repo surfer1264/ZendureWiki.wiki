@@ -1,6 +1,6 @@
 Welcome to the Zendure-wiki!
 
-Auf dieser Seite teile ich mein [Wissen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000) rund um LifePO4 und das Verhalten der Zendure-Akkus (aus meinen Erfahrungen). Versteht das als Anregung zum Wissensaufbau und Nachdenken 🤔.
+Auf dieser Seite teile ich mein [Wissen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000) rund um LifePO4 und das Verhalten der Zendure-Akkus (aus meinen und anderen Erfahrungen). Versteht das als Anregung zum Wissensaufbau und Nachdenken 🤔.
 
 * [Akku Grundlagenwissen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000)
 * [Warum man mit dem SoC nicht rechnen darf](https://github.com/surfer1264/ZendureWiki/wiki/Warum-man-mit-dem-SoC-nicht-rechnen-darf)
