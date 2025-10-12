@@ -37,10 +37,10 @@ Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die A
 
 **Geeignet für:** alle Hubtypen 
 
-### Abbauen
+### Abbauen/Einlagern
 der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die großen Akkupacks voll zu bekommen ist dann unwahrscheinlich. Wenn auch das Hochsetzen der Entladegrenze keine vollen Akkus bringt, dann kann das Einlagern/ Abbauen eine gute Idee sein. Hier müsst Ihr einfach mal in Eure vergangenen Statistiken schauen und ein wenig rechnen. 
 
-**Wichtig:** erst Akkus auf 100% bringen, leicht Entladen auf 80%, erst dann Einlagern. In diesem Modus sollten sie drei Monate gut verweilen können (Mitte November bis Mitte Februar). Der Februar kann manchmal schon ein Top-Monat sein (in 2025 war er es) für einen erneuten Anschluss.
+**Wichtig:** erst Akkus auf 100% bringen, leicht Entladen auf 80% (andere Quellen sagen 60%), erst dann Einlagern (Trocken und frostfrei Lagern). In diesem Modus sollten sie drei Monate gut verweilen können (Mitte November bis Mitte Februar). Der Februar kann manchmal schon ein Top-Monat sein (in 2025 war er es) für einen erneuten Anschluss.
 
 **Beispiel**: Von 4 Akkus zwei einzulagern und bei den verbleibenden die Entladegrenze auf 50% zu setzen, kann eine gute Winterstrategie sein.
 
