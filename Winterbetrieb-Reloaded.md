@@ -27,11 +27,11 @@ Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von 
 ### Entladegrenze
 die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum), Sie schafft 
 - die Reserve nach unten (weit weg von Tiefentladung)
-- erhöht die Chance an "guten" Tagen die 100 zu erreichen (Kalibrierung)
+- erhöht die Chance an "guten" Tagen die 100% zu erreichen (Kalibrierung)
 
 **Beispiel**: Dezember 2024 war grauenhaft. Meine beiden 370Wp-Panels haben im Tagesdurchschnitt 300Wh geliefert. Die Akkus waren 2-mal bei 100%. Ich hätte für mein Akkupaket die Entladegrenze auf 80% setzen können...und sie wären nicht voll geworden.
 
-Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur Entladung stoppen). Diese Funktion gibt es in den SF1200/2000.
+Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur **Entladung stoppen**). Diese Funktion gibt es in den SF1200/2000.
 
 Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen die Entladegrenze hoch zu setzen. Wie am Beispiel gezeigt, man verschenkt defacto nichts in den Monaten der potentiellen Dunkelflauten.
 
@@ -50,6 +50,12 @@ der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die
 Mit **AC-Laden** kann man das Laden auf 100% sicher regelmäßig (1x pro Woche) erzwingen. Die Kalibrierung hilft den SoC genauer zu halten und schützt vor Überraschungen. (Auch hier: die Entladegrenze würde ich hochsetzen, trotzdem.)
 
 **Geeignet für:** alle mit AC-Ladefähigkeit (also nicht SF1200 und SF2000)
+
+#### Manuelles Kalibrieren
+- Hauseinspeisung stoppen und solange laden bis die 100% erreicht sind
+- Ladekabel verwenden (Zendure bietet eins an), dass man statt Panels an den Hub anschließt und damit den Akku auf 100% bringt.
+
+**Geeignet für:** SF1200 und SF2000
 
 ### Thermobox oder externe Heizung
 Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine Thermobox verlagern (manche nehmen einen alten Kühlschrank). Bis zu 15 Grad Unterschied kann das ausmachen und die Akkus rutschen eher selten in den Negativ-Bereich, sie sind dann einfach schneller ladebereit, denn das Laden beginnt erst bei Plustemperaturen (im Akku).
