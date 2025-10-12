@@ -33,3 +33,19 @@ Das zeigt nochmal eindrücklich, **kleine Lade- und Entladeleistungen** werden n
 Damit irgendwas ausrechnen zu wollen ...verbietet sich
 
 <img width="1434" alt="image" src="https://github.com/user-attachments/assets/e258eb2c-3b98-441e-937a-82dc2aa817a0" />
+
+
+Folgendes Beispiel zeigt das auch eindrucksvoll:
+
+- Zwei Akkus
+- wenig Ladeleistung im Oktober
+- Entladegrenze bei 20%
+- Akkus immer leer am Abend (mit Abschalten)
+- Aufzeichnung von minimalen Zellspannungen jeden Morgen (1h nach Sonnenaufgang)
+- identische Lichtsituation ("Einheitsgrau") jeden Morgen
+
+und trotzdem wandert die Zellspannung in kleinen Schritten nach oben. Definitiv wird der Akku geladen. Dies drückt sich nicht in der Bewertung des SoC aus.
+
+<img width="828" height="452" alt="image" src="https://github.com/user-attachments/assets/c880d254-8785-4754-810d-ebd8d916cd32" />
+
+
