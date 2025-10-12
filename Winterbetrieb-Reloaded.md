@@ -12,7 +12,7 @@ Die Antwort ist nicht einfach und so vielfältig wie die Welt. Kein PV-System da
 ## Einflussfaktoren
 Was beeinflusst eine Antwort? 
 
-- Werden die Akkus drinnen frostfrei gelagert? oder überwintern die Akkus draußen?
+- Werden die Akkus drinnen frostfrei betrieben? oder überwintern die Akkus draußen?
 - Werden die Akkus von einer übergeordneten großen PV Anlage regelmäßig versorgt? oder sind die Akkus Teil eines kleinen/einfachen BKWs.
 - Gibt es AC-Lademöglichkeit (Hyper, SF800.....) oder nicht (SF1200/2000)?
 - Ist genug PV Leistung vorhanden, um die Akkus im Winter voll zu bekommen oder nicht? 
