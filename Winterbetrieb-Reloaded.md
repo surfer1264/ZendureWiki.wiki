@@ -25,7 +25,7 @@ Was beeinflusst eine Antwort?
 Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von den Einflussfaktoren und Hubtypen.
 
 ### Entladegrenze
-die Entladegrenze hochsetzen (z.B.: auf 50%), Sie schafft 
+die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum), Sie schafft 
 - die Reserve nach unten (weit weg von Tiefentladung)
 - erhöht die Chance an "guten" Tagen die 100 zu erreichen (Kalibrierung)
 
