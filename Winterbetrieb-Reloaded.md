@@ -17,6 +17,7 @@ Was beeinflusst eine Antwort?
 - Gibt es AC-Lademöglichkeit (Hyper, SF800.....) oder nicht (SF1200/2000)?
 - Ist genug PV Leistung vorhanden, um die Akkus im Winter voll zu bekommen oder nicht? 
 - Kann ich meine Akkus mit anderen Mitteln (ioBroker, HomeAssistent etc.) überwachen oder muss ich mich auf die Zendure App und den SoC Level verlassen?
+- Betriebsmodus (kont. Laden tagsüber und Entladen nachts 🆚 mehrfache kurze Lade- und Entladezyklen auch tagsüber)
 
 **Wichtig:** Der State of Charge (SoC, Ladezustand) der Akkus ist keine zuverlässige Größe. 25% können auch nur 5% sein nach mehreren Tagen Dunkelflaute. Gerade die Akkus an Systemen ohne AC-Lademöglichkeit sind absturzgefährdet (Tiefentladung).
 
