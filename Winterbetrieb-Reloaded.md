@@ -9,6 +9,13 @@ Das Thema der ggf. unvollständigen, oberflächlichen Doku des Herstellers soll 
 
 Die Antwort ist nicht einfach und so vielfältig wie die Welt. Kein PV-System da draußen ist gleich und daher sind die Empfehlungen auch sehr unterschiedlich.
 
+## Gefahr
+Tiefentladung.
+Das BMS schützt nicht effektiv gegen Tiefentladung. Besonders betroffen sind SF1200 und SF2000. 
+Akkus werden bei einem bestimmten Entladezustand nicht mehr erkannt. GameOver.
+
+Weniger betroffen sind die Systeme mit Hyper, SF800 etc. mit AC Ladefunktion. Der Hub greift bei einem bestimmten (tiefen) Ladezustand ein und lädt die Akkus bis zur unteren Entladegrenze auf. Dieses Notfallladen startet erst bei einer bestimmten tiefen Zellspannung ( SoC ca. 1%). 100igen Schutz gibt es hier auch nicht vor Tiefentladen.
+
 ## Einflussfaktoren
 Was beeinflusst eine Antwort? 
 
