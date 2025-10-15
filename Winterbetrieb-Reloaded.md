@@ -68,7 +68,7 @@ Mit **AC-Laden** kann man das Laden auf 100% sicher regelmäßig (1x pro Woche) 
 ### Thermobox oder externe Heizung
 Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine Thermobox verlagern (manche nehmen einen alten Kühlschrank). Bis zu 15 Grad Unterschied kann das ausmachen und die Akkus rutschen eher selten in den Negativ-Bereich, sie sind dann einfach schneller ladebereit, denn das Laden beginnt erst bei Plustemperaturen (im Akku).
 
-**Wichtig:** Die **AB1000** haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku). die AB1000 daher im Winter reinholen oder gut schützen vor negativen Temperaturen.
+**Wichtig:** Die **AB1000** haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku). Die AB1000 daher im Winter reinholen oder gut schützen vor negativen Temperaturen.
 
 Einer externen Heizung stehe ich zwar nicht aufgeschlossen gegenüber aber der Vollständigkeit halber kann das das Überwintern der Akkus (auch der AB1000) in der Kälte ermöglichen.
 
@@ -80,10 +80,10 @@ Einer externen Heizung stehe ich zwar nicht aufgeschlossen gegenüber aber der V
 - Home Assistent: [surfer1264](https://forum.zendure.com/u/d8439c3ed88831cf59f01be00ec71c63) fragen
 - MQTT-Scripte im Shelly: [ZenUser10Ldv6SB](https://forum.zendure.com/u/f7e50a091fedb1f53a7cca42923a3247) fragen
 
-bietet die Möglichkeit die Zellspannungen der Akkus zu sehen.
+bietet die Möglichkeit die **Zellspannungen** der Akkus zu sehen. Man hat einfach mehr Kontrolle.
 
-Die Zellspannungen sind ein besseres Überwachungsinstrument als der State of Charge (SoC).
-Zellspannungen sprechen die Wahrheit über den Zustand des Akkus. Werte unterhalb von 3,1V sollten vermieden werden.
+Die **Zellspannungen** sind ein besseres **Überwachungsinstrument** als der State of Charge (SoC).
+Zellspannungen sprechen die Wahrheit über den Zustand des Akkus. Werte unterhalb von 3,1V sollten eher vermieden werden.
 
 Wer sich in dem Heimautomatisierungsumfeld bewegt, kann scriptgesteuert 
 - die Entladung der Akkus stoppen
@@ -93,7 +93,7 @@ Wer sich in dem Heimautomatisierungsumfeld bewegt, kann scriptgesteuert
 
 Für Interessierte habe ich hier ein [Linkliste](https://github.com/surfer1264/Zendure-Stuff/wiki/Linksammlung) zusammengestellt:
 
-**Geeignet für:** alle Hubtypen
+**Geeignet für:** alle Interessierten an Automatisierungsframeworks
 
 
 ## Einblick in die Akkumaterie
