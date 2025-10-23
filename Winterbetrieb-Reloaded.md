@@ -59,7 +59,7 @@ Mit **AC-Laden** kann man das Laden auf 100% sicher regelmäßig (1x pro Woche) 
 
 **Geeignet für:** alle mit AC-Ladefähigkeit (also nicht SF1200 und SF2000)
 
-#### Manuelles Kalibrieren
+### Manuelles Kalibrieren
 - Hauseinspeisung stoppen und solange laden bis die 100% erreicht sind
 - Ladekabel verwenden (Zendure bietet eins an), dass man statt Panels an den Hub anschließt und damit den Akku auf 100% bringt.
 
