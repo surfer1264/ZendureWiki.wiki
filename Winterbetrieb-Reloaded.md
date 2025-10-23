@@ -43,6 +43,8 @@ Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht 
 
 Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen die Entladegrenze hoch zu setzen. Wie am Beispiel gezeigt, man verschenkt defacto nichts in den Monaten der potentiellen Dunkelflauten.
 
+Eine Abschaltfunktion haben die neueren Generationen nicht. Die Entladegrenze stoppt NUR die Entladung. Der Hub braucht weiter Energie und holt diese aus dem Akku. Der SoC ist nach vielen Tagen “grauer Suppe” eine Nebelkerze. Wenn. 15% können auch nur 5% sein.
+
 **Geeignet für:** alle Hubtypen 
 
 ### Abbauen/Einlagern
