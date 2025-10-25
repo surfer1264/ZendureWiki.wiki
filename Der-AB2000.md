@@ -124,7 +124,7 @@ Aus diesem Verhalten heraus ergeben sich Empfehlungen, insbesondere für die kal
 * den Akku im Winter **verpacken (Thermobox)** ist hilfreich aber nicht notwendig für das interne Temperaturmanagement ([Link](https://amzn.eu/d/94CFyX5) )
 * die AB1000 (im Gegensatz zu AB1000S) im Winter reinholen, wenn mit viel Minusgraden zu rechnen ist.
 * Hub Abschalten nachts, statt Entladung nur beenden.
-* hier für mehr Details vorbei schauen [Winterbetrieb](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb)
+* hier für mehr Details vorbei schauen [Winterbetrieb](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb-Reloaded)
 
 ### Alternative Empfehlungen
 All diese Empfehlungen verhindern nicht, dass der SoC ungenau ist und bleibt. Es verbleibt viel Unsicherheit. 
