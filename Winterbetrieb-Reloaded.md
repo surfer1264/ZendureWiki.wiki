@@ -43,14 +43,14 @@ Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht 
 
 Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen die Entladegrenze hoch zu setzen. Wie am Beispiel gezeigt, man verschenkt defacto nichts in den Monaten der potentiellen Dunkelflauten.
 
-Eine Abschaltfunktion haben die neueren Generationen nicht. Die Entladegrenze stoppt NUR die Entladung. Der Hub braucht weiter Energie und holt diese aus dem Akku. Der SoC ist nach vielen Tagen “grauer Suppe” eine Nebelkerze. Wenn. 15% können auch nur 5% sein.
+Eine Abschaltfunktion haben die neueren Generationen nicht. Die Entladegrenze stoppt NUR die Entladung. Der Hub braucht weiter Energie und holt diese aus dem Akku. Der SoC ist nach vielen Tagen “grauer Suppe” eine Nebelkerze. 15% können auch nur 5% sein.
 
 **Geeignet für:** alle Hubtypen 
 
 ### Abbauen/Einlagern
 der PV-Ertrag zw. guten und schlechten Monaten kann den Faktor 10 erreichen. Die großen Akkupacks voll zu bekommen ist dann unwahrscheinlich. Wenn auch das Hochsetzen der Entladegrenze keine vollen Akkus bringt, dann kann das Einlagern/ Abbauen eine gute Idee sein. Hier müsst Ihr einfach mal in Eure vergangenen Statistiken schauen und ein wenig rechnen. 
 
-**Wichtig:** erst Akkus auf 100% bringen, leicht Entladen auf 80% (andere Quellen sagen 60%), erst dann Einlagern (Trocken und frostfrei Lagern). In diesem Modus sollten sie drei Monate gut verweilen können (Mitte November bis Mitte Februar). Der Februar kann manchmal schon ein Top-Monat sein (in 2025 war er es) für einen erneuten Anschluss.
+**Wichtig:** erst Akkus auf 100% bringen, leicht Entladen auf 80% (andere Quellen sagen 60%), erst dann Einlagern (Trocken und frostfrei Lagern). In diesem Modus sollten sie drei Monate gut verweilen können (Mitte November bis Mitte Februar). Der Februar kann manchmal schon ein Top-Monat sein (in 2025 war er es) für einen erneuten Anschluss. Im Schnitt geht man von 5% Verlust pro Monat aus während der Einlagerung sagen User.
 
 **Beispiel**: Von 4 Akkus zwei einzulagern und bei den verbleibenden die Entladegrenze auf 50% zu setzen, kann eine gute Winterstrategie sein.
 
