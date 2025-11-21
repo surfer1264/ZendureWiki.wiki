@@ -65,7 +65,7 @@ Der Ladezustand einer Batterie wird beeinflusst von:
 
 Das BMS des Akkus ist durchschnittlich:
 * Es verhindert das Überladen. Die obere Zellspannung von 3,6 V ist so eine magische Grenze, einige User haben auch schon 3,65V (volMax) gesehen haben.
-* Es orchestriert den Zellabgleich. (Nicht besonders effizient, mglw. zu schwach ausgelegt)
+* Es orchestriert den Zellabgleich. (Nicht besonders effizient, mglw. zu schwach ausgelegt, lässt sich an der Zelldrift erkennen.)
 * Es verhindert (nach Erfahrung vieler Nutzer) nicht effektiv die Tiefentladung.
 
 ### Größte Schwäche des AB2000
