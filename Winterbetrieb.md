@@ -34,8 +34,10 @@ siehe hier [Winterbetrieb Reloaded](https://github.com/surfer1264/ZendureWiki/wi
 Auf Grund der Unzuverlässigkeit des SoC überwache ich die minimale Zellspannung.
 
 Hierzu gibt es verschiedene Methoden:
-[Shelly Script]()
-[Home Assistent]()
+
+[Shelly Script](https://github.com/surfer1264/Zendure-Stuff/wiki/Shelly-Script-Akkudaten-auslesen)
+
+[Home Assistent](https://github.com/surfer1264/Zendure-Stuff/wiki/AB2000-Überwachung-mit-HA-und-NodeRed)
 
 Der wirkliche Mehrwert dieser Überwachung ist, dass man seinen Akku wirklich kennenlernt. Wie verhält sich der Akku in dem Umfeld bei den entsprechenden Betriebs- und Lastbedingungen. **Diese machen wirklich den Unterschied.** Das macht es kompliziert.
 
