@@ -27,7 +27,7 @@ Die Heizung wird **nicht** mit Akkuenergie betrieben, sondern nur mit Energie vo
 **Ein Tipp vorweg:** 
 Überflüssige Akkukapazität abbauen (vorher auf 100% Laden, auf 80% Entladen und ab in den warmen Keller), Warum sollten 3 oder 4 AB2000 im Winter draußen stehen, wenn sie nie voll werden. Aber der eine, der stehen bleibt, wird eben bestmöglich bedient.
 
-siehe hier [Winterbetrieb Reloaded](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb-Reloaded)
+siehe hier [Winterbetrieb Reloaded](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb-Reloaded#maßnahmen)
 
 ## Überwachung
 
