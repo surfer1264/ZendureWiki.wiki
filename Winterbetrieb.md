@@ -17,7 +17,7 @@ Die Betriebsbereiche sind wie folgt definiert:
 * Entladetemperatur `-20℃~60℃`
 * Automatische Selbsterhitzungsfunktion `-20℃~0℃`
 
-Die Heizung wird **nicht** mit Akkuenergie betrieben, sondern nur mit Energie von den Panels.
+Die Heizung wird **nicht** mit Akkuenergie betrieben, sondern nur mit Energie von den Panels ( oder von AC).
 
 
 ## Wie betreibt man den Akku im Winter?
