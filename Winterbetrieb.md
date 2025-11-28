@@ -1,7 +1,9 @@
 
 ## Was macht der Akku bei Minusgraden?
 
-Ein Aufladen der AB2000/2000S/2000X/1000S bei negativen Temperaturen erfolgt erst nach dem die interne Erwärmungsfunktion den Akku auf ca. 8 Grad gebracht hat. (Da gibt es übrigens einen Fehler in der Darstellung im Datenblatt des AB2000)
+Ein Aufladen der AB2000/2000S/2000X/1000S bei negativen Temperaturen erfolgt erst, nachdem die interne Erwärmungsfunktion den Akku auf ca. 8 Grad gebracht hat.
+
+Bei den AC-fähigen Geräten wird die Akkuheizung über die PV-Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC-Netz zugegriffen.
 
 **Achtung:** Die AB1000 haben keine Heizungsfunktion.
 
@@ -67,6 +69,8 @@ Externe Heizmatte? Habe ich nicht vermisst, halte ich auch nicht für sinnvoll b
 
 ## Heizung
 
+### SF1200/SF2000
+
 Anbei eine Kurve, die zeigt, was das System macht, wenn die Frostgrenze unterschritten werden.
 
 * Panel 1 startet 08:20 mit fast 100W, Tendenz steigend,
@@ -79,3 +83,7 @@ Anbei eine Kurve, die zeigt, was das System macht, wenn die Frostgrenze untersch
 * Die Einspeisung startet, das Laden des Akkus startet wieder.
 
 ![Heizung](https://github.com/surfer1264/ZendureWiki/blob/main/Heizung.JPEG)
+
+### SF800/Hyper
+
+Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC Netz zugegriffen.
