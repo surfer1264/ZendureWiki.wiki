@@ -14,7 +14,7 @@ Die Antwort ist nicht einfach und so vielfältig wie die Welt. Kein PV-System da
 Das BMS schützt nicht effektiv gegen Tiefentladung. Besonders betroffen sind SF1200 und SF2000. 
 Akkus werden bei einem bestimmten Entladezustand nicht mehr erkannt. GameOver.
 
-Weniger betroffen sind die Systeme mit Hyper, SF800 etc. mit AC Ladefunktion. Der Hub greift bei einem bestimmten (tiefen) Ladezustand ein und lädt die Akkus bis zur unteren Entladegrenze auf. Dieses Notfallladen startet erst bei einer bestimmten tiefen Zellspannung ( SoC ca. 1%). 100igen Schutz gibt es hier auch nicht vor Tiefentladen.
+Weniger betroffen sind die Systeme mit Hyper, SF800 etc. mit AC Ladefunktion. Der Hub greift bei einem (tiefen) Ladezustand (1%) ein und lädt die Akkus bis zur unteren Entladegrenze auf. Dieses Notfallladen startet erst sehr spät( SoC ca. 1%). 100igen Schutz gibt es hier auch nicht vor Tiefentladen.
 
 ## Einflussfaktoren
 Was beeinflusst eine Antwort? 
@@ -41,7 +41,7 @@ die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum):
 
 Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur **Entladung stoppen**). Diese Funktion gibt es in den SF1200/2000.
 
-Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen die Entladegrenze hoch zu setzen. Wie am Beispiel gezeigt, man verschenkt defacto nichts in den Monaten der potentiellen Dunkelflauten.
+Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen, die Entladegrenze hochzusetzen. Wie am Beispiel gezeigt, verschenkt man defacto nichts in den Monaten der potentiellen Dunkelflauten.
 
 Eine Abschaltfunktion haben die neueren Generationen nicht. Die Entladegrenze stoppt NUR die Entladung. Der Hub braucht weiter Energie und holt diese aus dem Akku. Der SoC ist nach vielen Tagen “grauer Suppe” eine Nebelkerze. 15% können auch nur 5% sein.
 
@@ -74,7 +74,7 @@ Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine Thermobox 
 
 **Wichtig:** Die **AB1000** haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku). Die AB1000 daher im Winter reinholen oder gut schützen vor negativen Temperaturen.
 
-Einer externen Heizung stehe ich zwar nicht aufgeschlossen gegenüber aber der Vollständigkeit halber kann das das Überwintern der Akkus (auch der AB1000) in der Kälte ermöglichen.
+Einer externen Heizung stehe ich zwar nicht aufgeschlossen gegenüber, aber der Vollständigkeit halber kann das Überwintern der Akkus (auch der AB1000) in der Kälte ermöglichen.
 
 
 **Geeignet für:** unabhängig vom Hubtyp, hier gehts nur um die Akkus.
