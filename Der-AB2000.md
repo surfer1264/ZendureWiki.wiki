@@ -4,20 +4,16 @@
 
 Das wichtige vorweg: **Das BMS im AB1000/2000/2000S ermittelt nicht zuverlässig den State of Charge (SOC).**
 
-Das ist die [grösste Schwäche](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000#gr%C3%B6%C3%9Fte-schw%C3%A4che-des-ab2000).
-
 Warum das so ist, versuche ich in diesem Beitrag zu erläutern.
 
 Viele Hersteller setzen LiFePO4-Zellen ein. Die Grundprobleme sind identisch (also nicht Zendure-spezifisch!!). Die Kunst der Hersteller liegt darin, diese Problematik bestmöglich hinter guter Messtechnik und einem guten BMS zu verstecken. 
-
-Wenn man ein paar Dinge beachtet, dann sind die Zendure-Akkus super einsetzbar.
 
 [Allgemeines zu Akkutechnologien](https://www.lion-care.com/ueberblick-ueber-wichtige-akku-typen-und-technologien)
 
 ## Der Ladezustand (SoC)
 
-Üblicherweise wird der Ladezustand (SoC = State of Charge) von Akkus über die Batteriespannung ermittelt.
-Je höher die Nennspannung der Batterie, desto vollständiger ist die Batterie geladen und umgekehrt. Das funktioniert bei LiFePO4 so nicht.
+Üblicherweise wird der Ladezustand (SoC = State of Charge) von Akkus über die Batteriespannung (Zellspannung) ermittelt.
+Je höher die Nennspannung der Batterie, desto vollständiger ist die Batterie geladen und umgekehrt. Das funktioniert bei LiFePO4 so nicht ganz.
 
 **Fakt1:** LiFePo Akkus haben aber eine extrem flache Lade und Entladekurve.
 
