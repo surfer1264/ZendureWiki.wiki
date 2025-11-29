@@ -23,7 +23,7 @@ Die Kurve kann stundenlang (je nach Belastung) auf dem gleichen Spannungslevel v
 
 Das folgende Bild (mein Akku) zeigt das eindrücklich. Akkuspannung konstant, SoC fällt. Die Akkuspannung taugt nicht zur SoC Bestimmung.
 
-<img width="834" alt="image" src="https://github.com/user-attachments/assets/6459690f-f9e1-4f7b-9491-17c4ed965361" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/6459690f-f9e1-4f7b-9491-17c4ed965361" />
 
 
 **Fakt2:** LiFePO-Zellen sind temperaturfühlig. Die Zellspannungen sind bei unterschiedlichen Temperaturen und gleichem Ladezustand eben nicht gleich. Den SoC nur aus der Spannung abzuleiten, reicht also auch hier nicht. Bei tiefen Temperaturen kann es zu stärkeren Spannungsabfällen kommen. 
