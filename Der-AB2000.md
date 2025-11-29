@@ -57,7 +57,7 @@ Der Ladezustand einer Batterie wird beeinflusst von:
 
 **Mit ziemlicher Sicherheit wird der SoC über das Messen der Lade- und Entladeströme ermittelt**. Hierfür braucht es **gute (teure?) Messtechnik** im Akku. Beispiel: 10 Ah rein entsprechen einer Beladung von 25% (beim AB2000).
 
-## Der AB2000
+## Die Zendure Akkus
 * Der AB2000 ist ein Akku mit (2 Lagen von) 15 klassischen 3,2V LiFePO4-Zellen (15*3,2V = 48V).
 * Er hat eine Kapazität von 40Ah. (der AB1000 mit 20Ah)
 * Der Zellabgleich wird über einen **passiven Balancer** beim Ladevorgang hergestellt, Wichtig ist, dass der Zellabgleich nur erreicht wird **beim Aufladen** auf 100%.
