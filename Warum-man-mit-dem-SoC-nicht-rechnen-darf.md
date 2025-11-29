@@ -30,6 +30,9 @@ ABER
 
 Das zeigt nochmal eindrücklich, **kleine Lade- und Entladeleistungen** werden nicht erfasst....und deshalb ist und bleibt der SoC einfach ungenau.
 
+- Wichtig: Der hier gezeigt Effekt ist unkritisch. Den gegenteiligen  Effekt gibt es aber auch. Der Ladezustand nimmt ab ohne das sich der SoC verändert. Betroffen hier insbesondere die AC-fähigen Hub-Systeme. Ein Grund: die Hubs schalten bei Erreichen der unteren Entladegrenze der Akkus nicht ab, sondern versorgen sich weiter über den Akku. Diese geringen Entladeströme werde nicht registriert. Der SoC reflektiert das (leider) nicht.
+
+
 Damit irgendwas ausrechnen zu wollen ...verbietet sich
 
 <img width="1434" alt="image" src="https://github.com/user-attachments/assets/e258eb2c-3b98-441e-937a-82dc2aa817a0" />
