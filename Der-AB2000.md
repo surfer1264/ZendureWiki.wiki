@@ -74,6 +74,15 @@ Der SoC wird messtechnisch/ rechnerisch ermittelt. **Dies leider nicht sehr gena
 Insbesondere werden kleine Lade-/Entladeströme offensichtlich nicht erfasst (und gehen damit nicht in die SoC Bewertung ein)
 Zellspannungen werden nur an den oberen und unteren Ladepunkten bzw. Entladepunkten in die Bewertung des SoC einbezogen.
 
+#### Auswirkungen
+
+Wenn kleine Ladeströme nicht erfasst werden, ist der Ladezustand des Akkus besser als sein SoC (unkritisch)
+Wenn kleine Entladeströme nicht erfasst werden, ist der Ladezustand schlechter als sein SoC (gefährlich)
+
+Besonders die AC-fähigen Hubs (Hyper, SF800...) sind von den negativen Wirkungen betroffen.
+Die Hubs schalten z.B. nachts bei Erreichen der Entladegrenze nicht ab, werden aber weiterhin von den Akkus versorgt. Diese geringen Entladeströme werden aber nicht registriert. Der SoC verharrt auf einem Wert, obwohl der Ladezustand der Akkus kontinuierlich abnimmt. 
+
+
 **Fakt:** Das bedeutet insbesondere nach langen Dunkelphasen oder sehr unterschiedlichen Lastphasen (Laden und Entladen) **verliert der SoC extrem an Genauigkeit**. Ein Problem, das verstärkt im Winter zu Tage tritt.
 
 Wir wirkt sich das ganze aus? 
