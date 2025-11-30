@@ -3,6 +3,14 @@
 ![Screenshot 2025-11-30 163709](https://github.com/user-attachments/assets/fab5fe45-954d-4cd5-86b3-37dfa80abc11)
 
 
+Das obige Bild zeigt die typischen Phasen eines LifePO4 Akkus
+- das Laden startet gegen 07:30 und die Zellspannungen erreiche sehr schnell die 3,3V (SoC erst bei 20%)
+- ab 3,4V geht's schnell in Richtung 100%, wenn die Ladeleistung hoch bleibt
+- bei ca. 3,55V sind die 100% erreicht
+- da Bypass hier "Automatisch ein", wird der Akku "abgeklemmt" von der Ladespannung und beruhigt sich in Richtung 3,3V (ohne jegliche Lade-/Entladeleistung)
+- Wenn der Akku entladen wird bewegt sich die Spannungskurve im Bereich von 3,3V bis 3,1V in Abhängigkeit von der Entladeleistung ziemliche linear nach unten und stoppe bei der unteren Entladegrenze (hier 13%). Die Spannung erholt sich nach dem Standby auf 3,15V. 
+
+
 Die Kalibrierung erfolgt bei der maximalen Ladespannung. Diese liegt bei ca. 3,55V bis 3,6V einer Zelle. Folgendes Bild zeigt eine typische Ladekurve.
 
 Der passive Balancer versucht alle Zellen auf dieses Niveau zu bringen. Dieser Schritt ist gegen 13:00 erreicht. Das gelingt nicht perfekt wie man an der Differenz der beiden Kurven _maxVol_ und _minVol_ erkennt. 
