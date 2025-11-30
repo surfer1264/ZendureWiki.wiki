@@ -39,6 +39,8 @@ Auf Grund der Unzuverlässigkeit des SoC überwache ich die minimale Zellspannun
 
 Hierzu gibt es verschiedene Methoden:
 
+[MQTT Explorer](https://github.com/surfer1264/Zendure-Stuff/wiki/MQTT-Explorer-an-Zendure-anbinden)
+
 [Shelly Script](https://github.com/surfer1264/Zendure-Stuff/wiki/Shelly-Script-Akkudaten-auslesen)
 
 [Home Assistent](https://github.com/surfer1264/Zendure-Stuff/wiki/AB2000-Überwachung-mit-HA-und-NodeRed)
