@@ -135,6 +135,6 @@ Aus diesem Verhalten heraus ergeben sich Empfehlungen, insbesondere für die kal
 All diese Empfehlungen verhindern nicht, dass der SoC ungenau ist und bleibt. Es verbleibt viel Unsicherheit. 
 Wer hierfür Zeit hat, sollte sich die Zellspannungen organisieren, die standardmäßig von Zendure nicht in der App mitgeliefert werden. Nur die untere Zellspannung gibt den ehrlichen Blick auf den Gesundheitszustand des Akkus wieder.
 
-- Überwachung mit [MQTT Explorer](https://github.com/surfer1264/Zendure-Stuff/wiki/MQTT-Explorer-an-Zendure-anbinden)
-- Überwachung über ein [Shelly Device](https://github.com/surfer1264/Zendure-Stuff/wiki/Shelly-Script-Akkudaten-auslesen)
-- Überwachung mit [HomeAssistent](https://github.com/surfer1264/Zendure-Stuff)
+- der schnellste Weg: Überwachung mit [MQTT Explorer](https://github.com/surfer1264/Zendure-Stuff/wiki/MQTT-Explorer-an-Zendure-anbinden)
+- eine wenig mehr Komfort: Überwachung über ein [Shelly Device](https://github.com/surfer1264/Zendure-Stuff/wiki/Shelly-Script-Akkudaten-auslesen) mit Signalisierung
+- der Luxusweg: Überwachung mit [HomeAssistent](https://github.com/surfer1264/Zendure-Stuff)
