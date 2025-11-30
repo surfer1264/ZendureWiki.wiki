@@ -137,4 +137,4 @@ Wer hierfür Zeit hat, sollte sich die Zellspannungen organisieren, die standard
 
 - der schnellste Weg: Überwachung mit [MQTT Explorer](https://github.com/surfer1264/Zendure-Stuff/wiki/MQTT-Explorer-an-Zendure-anbinden)
 - eine wenig mehr Komfort: Überwachung über ein [Shelly Device](https://github.com/surfer1264/Zendure-Stuff/wiki/Shelly-Script-Akkudaten-auslesen) mit Signalisierung
-- der Luxusweg: Überwachung mit [HomeAssistent](https://github.com/surfer1264/Zendure-Stuff)
+- der Luxusweg: Überwachung mit [HomeAssistent](https://github.com/surfer1264/Zendure-Stuff/wiki/AB2000-Überwachung-mit-HA-und-NodeRed)
