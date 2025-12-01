@@ -68,12 +68,14 @@ Leider ist dieser Weg mit einigen manuellen Aufwänden verbunden, das Runter- un
 
 
 
-# Automatik?
+# Automatisches Kalibrieren
 In Zusammenarbeit mit einem SF1200 oder SF2000 gibt es keine automatische Prozedur zur Kalibrierung des Akkus. Die Hubs stoßen das nicht an und der Akku von allein schon mal gleich gar nicht.
 
 Der Grund ist ganz einfach. Das schnelle Laden auf 100% kann im Winter nicht sichergestellt werden. In der genannten Kombi braucht es immer Sonne, also PV Leistung, die es im Winter im Zweifel über Wochen nicht gibt. 
 
 Im Zusammenspiel mit dem Hyper und AC Laden sieht das anders aus. Der Ladezyklus kann per AC Laden sichergestellt werden. So schützt der Hyper auch vor Tiefentladen. Bei Unterschreiten eines definierten Ladezustandes startet der Hyper AC Laden und bringt den Akku auf den Level der Entladegrenze. Ein Pluspunkt, wenn das so funktioniert. Nach Erfahrung vieler User greift der Hyper erst sehr spät ein (1%). Das muss man aushalten.
+
+Befinden ganz neuen Generationen SF8000Pro und 2400AC wird wohl regelmäßig kalibriert. Nachbaelchen Regeln ist etwas unklar. Es passiert einfach. 
 
 # Manuelles Kalibrieren?
 
