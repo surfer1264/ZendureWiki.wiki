@@ -39,7 +39,7 @@ Schaut Euch hier die Details an: [Laden auf 100% im Detail](https://github.com/s
 
 User schreiben: "Mein AB2000 meldet einen SoC von 50%, müsste also ca. 1,0kwh laden, lädt aber schon 1,5kwH und ist immer noch nicht voll. Was soll ich tun?" Meine Antwort: Warten!
 
-Ich hatte den gegenteiligen Effekt: Der Akku meldete 50% und schaltete nach 0,5kwH Ladung in den Bypass.
+Den gegenteiligen Effekt gibt es auch: Der Akku meldete 50% und schaltete nach 0,5kwH Ladung in den Bypass.
 
 # Alternative: Laden mit wenig Stress
 
