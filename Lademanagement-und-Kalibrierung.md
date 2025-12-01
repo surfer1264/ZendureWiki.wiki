@@ -26,7 +26,7 @@ Das Laden auf 100% bringt einfach Sicherheit. Im Winter kann das lange dauern. M
 * Hauseinspeisung stoppen.
 * Jegliche Energiemodi deaktivieren. 
 * Die Entladegrenze sollte auf 50% gehen.
-* Manche nutzen ein externes Ladegerät (gibt es bei Zendure, ich halte davon nix)
+* Manche nutzen ein externes Ladegerät (gibt es bei Zendure)
 * Hyper Nutzer können AC Laden einsetzen.
 
 **Übrigens** das Laden auf 100% kann auch mal (gefühlt) lange dauern. Da der SoC nicht korrekt berechnet wird (ich wiederhole mich hier), kann die Anzeige schon mal bei 99% stehen (obwohl sie real nicht bei 99% ist) und dann lädt der Akku und lädt und lädt. **_Akku voll_** wird durch die erreichte Ladespannung von knapp unter 3,6 V bestimmt. Der passiver Balancer orchestriert den Zellabgleich.
