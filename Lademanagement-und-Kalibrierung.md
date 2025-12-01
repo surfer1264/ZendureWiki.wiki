@@ -75,7 +75,7 @@ Der Grund ist ganz einfach. Das schnelle Laden auf 100% kann im Winter nicht sic
 
 Im Zusammenspiel mit dem Hyper und AC Laden sieht das anders aus. Der Ladezyklus kann per AC Laden sichergestellt werden. So schützt der Hyper auch vor Tiefentladen. Bei Unterschreiten eines definierten Ladezustandes startet der Hyper AC Laden und bringt den Akku auf den Level der Entladegrenze. Ein Pluspunkt, wenn das so funktioniert. Nach Erfahrung vieler User greift der Hyper erst sehr spät ein (1%). Das muss man aushalten.
 
-Befinden ganz neuen Generationen SF8000Pro und 2400AC wird wohl regelmäßig kalibriert. Nachbaelchen Regeln ist etwas unklar. Es passiert einfach. 
+Bei den ganz neuen Generationen SF8000Pro und 2400AC wird wohl regelmäßig kalibriert. Nachbaelchen Regeln ist etwas unklar. Es passiert einfach. 
 
 # Manuelles Kalibrieren?
 
