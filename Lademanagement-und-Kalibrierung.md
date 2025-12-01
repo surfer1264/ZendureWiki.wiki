@@ -79,6 +79,6 @@ Bei den ganz neuen Generationen SF8000Pro und 2400AC wird wohl regelmäßig kali
 
 # Manuelles Kalibrieren?
 
-Zendure schlägt vor den Zyklus 100-0-100 zu machen. Wie das genau gehen soll? (Soll ich daneben sitzen?). Unterstützt wird das ja nicht wirklich vom System (SF1200 und SF2000). Das Anfahren der 0% erschließt sich mir noch nicht und habe ich bei meinen beiden Akkus auch noch nicht gemacht.
+Zendure schlägt vor den Zyklus 100-0-100 zu machen. Wie das genau gehen soll? Unterstützt wird das ja nicht wirklich vom System (SF1200 und SF2000). Das Anfahren der 0% erschließt sich noch nicht und habe ich bei meinen beiden Akkus auch noch nicht gemacht.
 
-Das Anfahren von 100% erscheint einfach. Hauseinspeisung stoppen und warten bis die 100 erreicht sind.
+Das Anfahren von 100% erscheint einfach. Hauseinspeisung stoppen und warten bis die 💯 erreicht sind.
