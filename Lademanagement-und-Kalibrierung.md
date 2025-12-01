@@ -1,5 +1,11 @@
 # Eine typische Ladekurve
 
+Im Bild zu sehen (24h Raster)
+- oben Zellspannung
+- Mitte SoC
+- unten Ladeleistung und Status
+
+
 ![Screenshot 2025-11-30 163709](https://github.com/user-attachments/assets/fab5fe45-954d-4cd5-86b3-37dfa80abc11)
 
 
