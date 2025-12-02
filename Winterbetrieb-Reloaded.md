@@ -41,7 +41,7 @@ die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum):
 
 Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur **Entladung stoppen**). Diese Funktion gibt es in den SF1200/2000.
 
-Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen, die Entladegrenze hochzusetzen. Wie am Beispiel gezeigt, verschenkt man defacto nichts in den Monaten der potentiellen Dunkelflauten.
+**Achtung**: Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen, die Entladegrenze hochzusetzen. Wie am Beispiel gezeigt, verschenkt man defacto nichts in den Monaten der potentiellen Dunkelflauten.
 
 Eine Abschaltfunktion haben die neueren Generationen nicht. Die Entladegrenze stoppt NUR die Entladung. Der Hub braucht weiter Energie und holt diese aus dem Akku. Der SoC ist nach vielen Tagen “grauer Suppe” eine Nebelkerze. 15% können auch nur 5% sein.
 
