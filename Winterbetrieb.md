@@ -1,7 +1,7 @@
 
 ## Was macht der Akku bei Minusgraden?
 
-Ein Aufladen der AB2000/2000S/2000X/1000S bei negativen Temperaturen erfolgt erst, nachdem die interne Erwärmungsfunktion den Akku auf ca. 8 Grad gebracht hat.
+Ein Aufladen der AB2000/2000S/2000X/1000S bei negativen Temperaturen (im Akku) erfolgt erst, nachdem die interne Erwärmungsfunktion den Akku auf ca. 8 Grad gebracht hat.
 
 Bei den AC-fähigen Geräten wird die Akkuheizung über die PV-Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC-Netz zugegriffen.
 
