@@ -3,13 +3,13 @@
 
 Ein Aufladen der AB2000/2000S/2000X/1000S bei negativen Temperaturen (im Akku) erfolgt erst, nachdem die interne Erwärmungsfunktion den Akku auf ca. 8 Grad gebracht hat.
 
-Bei den AC-fähigen Geräten wird die Akkuheizung über die PV-Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC-Netz zugegriffen.
-
 **Achtung:** Die AB1000 haben keine Heizungsfunktion.
 
 Die [Selbsterwärmungsfunktion](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb#heizung) bringt das Innere des Akkus in den Plusbereich. 
 
 Dies erfolgt bei Hubs ohne AC-Ladefähigkeit nur mit PV Leistung. Bei Hubs mit Ladefähigkeit wird die Heizung von AC versorgt. **Der Ladevorgang selbst startet nur im Plusbereich des Akkus**. Die Erwärmungsfunktion bringt das Innere auf +8 Grad. Erst danach startet die Ladefunktion. Erwärmen und Laden erfolgt nicht parallel.
+
+Bei den AC-fähigen Geräten wird die Akkuheizung über die PV-Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC-Netz zugegriffen.
 
 **Zusammengefasst für die Hubs OHNE AC-Fähigkeit: Keine PV Leistung => keine Erwärmung. Keine Plusgrade (im Akku) => keine Ladung.**
 Die Hubs mit AC-Ladefähigkeit haben da mehr Möglichkeiten.
