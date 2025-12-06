@@ -7,9 +7,12 @@ Bei den AC-fähigen Geräten wird die Akkuheizung über die PV-Leistung bedient,
 
 **Achtung:** Die AB1000 haben keine Heizungsfunktion.
 
-Die [Selbsterwärmungsfunktion](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb#heizung) bringt das Innere des Akkus in den Plusbereich. Dies erfolgt nur mit PV Leistung in Kombination mit SF1200 und SF2000. **Der Ladevorgang startet nur im Plusbereich**. Die Erwärmungsfunktion bringt das Innere auf +8 Grad. Erst danach startet die Ladefunktion. Erwärmen und Laden erfolgt nicht parallel.
+Die [Selbsterwärmungsfunktion](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb#heizung) bringt das Innere des Akkus in den Plusbereich. 
 
-**Zusammengefasst: Keine PV Leistung => keine Erwärmung. Keine Plusgrade (im Akku) => keine Ladung.**
+Dies erfolgt bei Hubs ohne AC-Ladefähigkeit nur mit PV Leistung. Bei Hubs mit Ladefähigkeit wird die Heizung von AC versorgt. **Der Ladevorgang selbst startet nur im Plusbereich des Akkus**. Die Erwärmungsfunktion bringt das Innere auf +8 Grad. Erst danach startet die Ladefunktion. Erwärmen und Laden erfolgt nicht parallel.
+
+**Zusammengefasst für die Hubs OHNE AC-Fähigkeit: Keine PV Leistung => keine Erwärmung. Keine Plusgrade (im Akku) => keine Ladung.**
+Die Hubs mit AC-Ladefähigkeit haben da mehr Möglichkeiten.
 
 Die Betriebsbereiche sind wie folgt definiert: 
 
