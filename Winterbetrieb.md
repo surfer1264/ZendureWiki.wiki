@@ -93,4 +93,4 @@ Anbei eine Kurve, die zeigt, was das System macht, wenn die Frostgrenze untersch
 
 Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC Netz zugegriffen.
 
-Siehe hier: https://forum.zendure.com/d/20744/6
+Siehe hier: https://forum.zendure.com/d/20744
