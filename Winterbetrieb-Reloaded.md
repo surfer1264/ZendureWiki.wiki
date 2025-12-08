@@ -82,7 +82,7 @@ Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine Thermobox 
 
 **Wichtig:** Die **AB1000** haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku). Die AB1000 daher im Winter reinholen oder gut schützen vor negativen Temperaturen.
 
-Einer externen Heizung stehe ich zwar nicht aufgeschlossen gegenüber, aber der Vollständigkeit halber kann das Überwintern der Akkus (auch der AB1000) in der Kälte ermöglichen.
+Externe Heizung: Der Vollständigkeit halber kann das ein Überwintern der Akkus (auch der AB1000) in der Kälte ermöglichen.
 
 
 **Geeignet für:** unabhängig vom Hubtyp, hier gehts nur um die Akkus.
