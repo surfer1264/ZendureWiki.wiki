@@ -83,6 +83,7 @@ Einer externen Heizung stehe ich zwar nicht aufgeschlossen gegenüber, aber der 
 - iobroker: [Felli](https://forum.zendure.com/u/889c67f66244210bdf51315bf268e53c) fragen
 - Home Assistent: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/Das-Node-Red-Projekt) fragen
 - MQTT-Scripte im Shelly: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/Shelly-Script-Akkudaten-auslesen) fragen
+- MQTT-Explorer: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/MQTT-Explorer-an-Zendure-anbinden)
 
 bietet die Möglichkeit die **Zellspannungen** der Akkus zu sehen. Man hat einfach mehr Kontrolle.
 
