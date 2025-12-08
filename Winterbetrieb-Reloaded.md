@@ -16,6 +16,8 @@ Akkus werden bei einem bestimmten Entladezustand nicht mehr erkannt. GameOver.
 
 Weniger betroffen sind die Systeme mit Hyper, SF800 etc. mit AC Ladefunktion. Der Hub greift bei einem (tiefen) Ladezustand (1%) ein und lädt die Akkus bis zur unteren Entladegrenze auf. Dieses Notfallladen startet erst sehr spät( SoC ca. 1%). 100igen Schutz gibt es hier auch nicht vor Tiefentladen.
 
+Hyper und SF800 fallen mit hohem Eigenverbrauch auf. Bei wenig PV Leistung und natürlich insbesondere nachts, schlägt der negative SoC Fehler verstärkt zu.
+
 ## Einflussfaktoren
 Was beeinflusst eine Antwort? 
 
