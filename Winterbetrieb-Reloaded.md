@@ -100,6 +100,15 @@ Für Interessierte habe ich hier ein [Linkliste](https://github.com/surfer1264/Z
 
 **Geeignet für:** alle Interessierten an Automatisierungsframeworks
 
+### Bewertung der Zellspannungen
+
+Bewertung
+
+- Zellspannung 3,55...3,60 V => 100%, Kalibrierung
+- Zellspannung 3,35...3,55 V => NICHT VOLL, LADEN, LADEN, LADEN
+- Zellspannung 3,10...3,35 V => Betriebsbereich Laden/Entladen
+- Zellspannung 2,70...3,10 V => ENTLADEN; kurz vor Leer bis GANZ Leer,
+- Zellspannungen darunter => Wollen wir auf keinen Fall haben
 
 ## Einblick in die Akkumaterie
 
