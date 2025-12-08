@@ -25,7 +25,7 @@ Weniger betroffen sind die Systeme mit Hyper, SF800 etc. mit AC Ladefunktion. De
 Hyper und SF800 fallen mit hohem Eigenverbrauch auf. Bei wenig PV Leistung und natürlich insbesondere nachts, schlägt der negative SoC Fehler verstärkt zu.
 
 ## Einflussfaktoren
-Was beeinflusst eine Antwort? 
+Was beeinflusst das Akkuverhalten?
 
 - Werden die Akkus drinnen frostfrei betrieben? oder überwintern die Akkus draußen?
 - Werden die Akkus von einer übergeordneten großen PV Anlage regelmäßig versorgt? oder sind die Akkus Teil eines kleinen/einfachen BKWs.
