@@ -87,11 +87,14 @@ Externe Heizung: Der Vollständigkeit halber kann das ein Überwintern der Akkus
 
 **Geeignet für:** unabhängig vom Hubtyp, hier gehts nur um die Akkus.
 
-#### externe Überwachung
-- iobroker: [Felli](https://forum.zendure.com/u/889c67f66244210bdf51315bf268e53c) fragen
-- Home Assistent: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/Das-Node-Red-Projekt) fragen
-- MQTT-Scripte im Shelly: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/Shelly-Script-Akkudaten-auslesen) fragen
-- MQTT-Explorer: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/MQTT-Explorer-an-Zendure-anbinden)
+### Externe Überwachung
+
+Sehr zu empfehlen
+
+- iobroker: [Felli](https://forum.zendure.com/u/889c67f66244210bdf51315bf268e53c) fragen (Aufwand)
+- Home Assistent: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/Das-Node-Red-Projekt) fragen (Aufwand)
+- MQTT-Scripte im Shelly: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/Shelly-Script-Akkudaten-auslesen) fragen (leicht machbar)
+- MQTT-Explorer: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/MQTT-Explorer-an-Zendure-anbinden) (leicht machbar)
 
 bietet die Möglichkeit die **Zellspannungen** der Akkus zu sehen. Man hat einfach mehr Kontrolle.
 
