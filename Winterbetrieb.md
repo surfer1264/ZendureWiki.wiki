@@ -48,6 +48,8 @@ Hierzu gibt es verschiedene Methoden:
 
 [Home Assistent](https://github.com/surfer1264/Zendure-Stuff/wiki/AB2000-Überwachung-mit-HA-und-NodeRed)
 
+iobroker (Windowspaket), Zendure Integration
+
 Der wirkliche Mehrwert dieser Überwachung ist, dass man seinen Akku wirklich kennenlernt. Wie verhält sich der Akku in dem Umfeld bei den entsprechenden Betriebs- und Lastbedingungen. **Diese machen wirklich den Unterschied.** Das macht es kompliziert.
 
 
