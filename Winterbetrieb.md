@@ -13,9 +13,10 @@ Bei SF1200 und SF2000 erfolgt das Heizen NUR mit PV Leistung.
 
 ### SF800/Hyper
 
-Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC Netz zugegriffen.
+Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC Netz zugegriffen. Dies ist zumindest beim SF800, SF800 PLUS und SF800 PRO so. Der SF2400AC heizt grundsätzlich über AC. Beim Hyper hat mit einem SW-Update in 2025 das Heizen auch Einzug gehalten.
 
-Siehe Austaushc hierzu im Forum: https://forum.zendure.com/d/20744
+
+Siehe Austausch hierzu im Forum: https://forum.zendure.com/d/20744
 
 
 **Zusammengefasst für Hubs ohne AC: Keine PV Leistung => keine Erwärmung. Keine Plusgrade (im Akku) => keine Ladung.**
