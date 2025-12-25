@@ -1,18 +1,24 @@
 
+Berlin heute morgen: -9 Grad  
+  
 ## Was macht der Akku bei Minusgraden?
 
-Ein Aufladen der AB2000/2000S/2000X/1000S bei negativen Temperaturen (im Akku) erfolgt erst, nachdem die interne Erwärmungsfunktion den Akku auf ca. 8 Grad gebracht hat.
+Ein Aufladen der AB2000/2000S/1000S bei negativen Temperaturen erfolgt erst nach dem die interne Erwärmungsfunktion den Akku auf ca. 8 Grad gebracht hat. 
 
-**Achtung:** Die AB1000 haben keine Heizungsfunktion.
+Die **Selbsterwärmungsfunktion** (siehe unten) bringt das Innere des Akkus in den Plusbereich auf ca. +8 Grad. Erst danach startet die Ladefunktion. Erwärmen und Laden erfolgt **NIE** parallel. 
 
-Die [Selbsterwärmungsfunktion](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb#heizung) bringt das Innere des Akkus in den Plusbereich auf ca. +8 Grad. Erst danach startet die Ladefunktion. Erwärmen und Laden erfolgt nicht parallel. 
+### SF1200/2000
 
-Bei SF1200 und SF2000 erfolgt dies nur mit PV Leistung.
+Bei SF1200 und SF2000 erfolgt das Heizen NUR mit PV Leistung.
 
-Bei den AC-fähigen Geräten wird die Akkuheizung über die PV-Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC-Netz zugegriffen.
+### SF800/Hyper
 
-**Zusammengefasst für die Hubs OHNE AC-Fähigkeit: Keine PV Leistung => keine Erwärmung. Keine Plusgrade (im Akku) => keine Ladung.**
-Die Hubs mit AC-Ladefähigkeit haben da mehr Möglichkeiten.
+Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC Netz zugegriffen.
+
+Siehe Austaushc hierzu im Forum: https://forum.zendure.com/d/20744
+
+
+**Zusammengefasst für Hubs ohne AC: Keine PV Leistung => keine Erwärmung. Keine Plusgrade (im Akku) => keine Ladung.**
 
 Die Betriebsbereiche sind wie folgt definiert: 
 
@@ -20,25 +26,19 @@ Die Betriebsbereiche sind wie folgt definiert:
 * Entladetemperatur `-20℃~60℃`
 * Automatische Selbsterhitzungsfunktion `-20℃~0℃`
 
-Die Heizung wird **nicht** mit Akkuenergie betrieben, sondern nur mit Energie von den Panels ( oder von AC).
+Die Heizung wird **nicht** mit Akkuenergie betrieben, sondern nur mit Energie von den Panels (oder mit AC).
 
 
 ## Wie betreibt man den Akku im Winter?
 
 **Wiederholung**: Das BMS ermittelt nicht zuverlässig den State of Charge (SOC)! [Grundlagenwissen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000)
 
-**Damit funktioniert auch die eingestellte Entladegrenze nicht immer korrekt.** Ein schneller Spannungsabfall führt offensichtlich im BMS zu einer Neubewertung des SoC, der eben mal schnell von 30% auf Null fallen kann, wie oft geschrieben wird von Usern.
+Einen umfangreichen Artikel dazu findet Ihr hier in [Winterbetrieb Reloaded](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb-Reloaded)
 
-**Was kann man tun?**
-
-**Ein Tipp vorweg:** 
-Überflüssige Akkukapazität abbauen (vorher auf 100% Laden, auf 80% Entladen und ab in den warmen Keller), Warum sollten 3 oder 4 AB2000 im Winter draußen stehen, wenn sie nie voll werden. Aber der eine, der stehen bleibt, wird eben bestmöglich bedient.
-
-siehe hier [Winterbetrieb Reloaded](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb-Reloaded#maßnahmen)
 
 ## Überwachung
 
-Auf Grund der Unzuverlässigkeit des SoC überwache ich die minimale Zellspannung.
+Auf Grund der Unzuverlässigkeit des SoC ist die Überwachung der Zellspannung fast Pflicht.
 
 Hierzu gibt es verschiedene Methoden:
 
@@ -57,13 +57,10 @@ Der wirkliche Mehrwert dieser Überwachung ist, dass man seinen Akku wirklich ke
 
 **Bild** zeigt die Temperaturkurve meines Akkus (eingepackt in einer Thermobox) im Vergleich zur Außentemperatur (ein Netatmo-Sensor). Differenz fast bei 15 Grad (im Betrieb des Akkus).
 
-Externe Heizmatte? Habe ich nicht vermisst, halte ich auch nicht für sinnvoll bei den AB2000/2000S/1000S. Die können das ohne fremde Hilfe.
 
 ![Bild4](https://github.com/surfer1264/ZendureWiki/blob/main/Bild4_HA.jpeg)
 
 ## Heizung
-
-### SF1200/SF2000
 
 Anbei eine Kurve, die zeigt, was das System macht, wenn die Frostgrenze unterschritten werden.
 
@@ -78,8 +75,4 @@ Anbei eine Kurve, die zeigt, was das System macht, wenn die Frostgrenze untersch
 
 ![Heizung](https://github.com/surfer1264/ZendureWiki/blob/main/Heizung.JPEG)
 
-### SF800/Hyper
 
-Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC Netz zugegriffen.
-
-Siehe hier: https://forum.zendure.com/d/20744
