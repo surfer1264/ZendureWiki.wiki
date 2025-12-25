@@ -64,8 +64,7 @@ Der wirkliche Mehrwert dieser Überwachung ist, dass man seinen Akku wirklich ke
 
 **Bild** zeigt die Temperaturkurve eines Akkus (eingepackt in einer Thermobox) im Vergleich zur Außentemperatur (ein Netatmo-Sensor). Differenz fast bei 15 Grad (im Betrieb des Akkus).
 
-
-<img width="1012" height="577" alt="image" src="https://github.com/user-attachments/assets/0e734d67-68d2-41e7-af82-417fab8f7083" />
+<img width="1012" height="580" alt="image" src="https://github.com/user-attachments/assets/e260d491-e070-44b6-8d7e-718af115f3ad" />
 
 ## Heizung
 
