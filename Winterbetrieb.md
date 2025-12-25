@@ -42,6 +42,10 @@ Die Heizung wird **nicht** mit Akkuenergie betrieben, sondern nur mit Energie vo
 
 Einen umfangreichen Artikel dazu findet Ihr hier in [Winterbetrieb Reloaded](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb-Reloaded)
 
+### Entladegrenze
+
+**Achtung**: Die Entladegrenze.... stoppt nur die Einspeisung ins Hausnetz, stoppt aber nicht die Entladung des Akkus, denn der Hub (jeder Hub) braucht Energie und die holt der aus dem Akku!!!
+
 
 ## Überwachung
 
