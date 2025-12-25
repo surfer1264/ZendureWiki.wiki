@@ -20,6 +20,10 @@ Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient
 
 Siehe Austausch hierzu im Forum: https://forum.zendure.com/d/20744
 
+### AB1000
+
+Wichtig: Die AB1000 haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku). Die AB1000 daher im Winter reinholen oder gut schützen vor negativen Temperature
+
 
 **Zusammengefasst für Hubs ohne AC: Keine PV Leistung => keine Erwärmung. Keine Plusgrade (im Akku) => keine Ladung.**
 
@@ -75,6 +79,9 @@ Anbei eine Kurve, die zeigt, was das System macht, wenn die Frostgrenze untersch
 * Nach 20 Minuten sind 8 Grad im Akku erreicht , d.h. ca. 23Wh wurden aufgewendet.
 * 09:10 nimmt das System seine Arbeit wieder auf. Heizen beendet.
 * Die Einspeisung startet, das Laden des Akkus startet wieder.
+* Erzeugen eure Solarpanels mehr als 72W, bleibt die übrige Leistung ungenutzt. Die Bypass Funktion des SolarFlow ist im Heizbetrieb nicht aktiv. Bei voller Heizleistung dauert es rund 50 Minuten, bis der Akku von -20°C bis auf 8°C vorgewärmt ist und die Ladung beginnen kann.
+Quelle: https://www.smartzone.de/zendure-ab2000-akku-test/
+
 
 ![Heizung](https://github.com/surfer1264/ZendureWiki/blob/main/Heizung.JPEG)
 
