@@ -5,9 +5,9 @@ Ein Aufladen der AB2000/2000S/2000X/1000S bei negativen Temperaturen (im Akku) e
 
 **Achtung:** Die AB1000 haben keine Heizungsfunktion.
 
-Die [Selbsterwärmungsfunktion](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb#heizung) bringt das Innere des Akkus in den Plusbereich. 
+Die [Selbsterwärmungsfunktion](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb#heizung) bringt das Innere des Akkus in den Plusbereich auf ca. +8 Grad. Erst danach startet die Ladefunktion. Erwärmen und Laden erfolgt nicht parallel. 
 
-Dies erfolgt bei Hubs ohne AC-Ladefähigkeit nur mit PV Leistung. Bei Hubs mit Ladefähigkeit wird die Heizung von AC versorgt. **Der Ladevorgang selbst startet nur im Plusbereich des Akkus**. Die Erwärmungsfunktion bringt das Innere auf +8 Grad. Erst danach startet die Ladefunktion. Erwärmen und Laden erfolgt nicht parallel.
+Bei SF1200 und SF2000 erfolgt dies nur mit PV Leistung.
 
 Bei den AC-fähigen Geräten wird die Akkuheizung über die PV-Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC-Netz zugegriffen.
 
@@ -52,19 +52,6 @@ Hierzu gibt es verschiedene Methoden:
 
 Der wirkliche Mehrwert dieser Überwachung ist, dass man seinen Akku wirklich kennenlernt. Wie verhält sich der Akku in dem Umfeld bei den entsprechenden Betriebs- und Lastbedingungen. **Diese machen wirklich den Unterschied.** Das macht es kompliziert.
 
-
-Folgendes Bild gibt den Status des Akkus im Januar 2025 wieder. Zwei Werte werden hier angezeigt.
-Der SoC Level in % (linke Skala) und die minimale Zellspannung in Volt (rechte Skala) täglich eine Stunde nach Sonnenaufgang.
-Falls der Akku an einem Tag auf 100% geladen werden konnte, werden stattdessen diese Werte angezeigt.
-
-Aus der Kurve lässt sich ableiten:
-
-* Wie oft der Akku die 100% ereicht hat (3 mal)
-* welche Entladegrenze aktiv war (anfangs 40%, später 35%)
-* wie die Zellspannung sich am Morgen verhält (mein System ist nachts immer AUS, wenn Entladegrenze erreicht, was im Winter fast täglich der Fall ist.) Die untere Zellspannung lag keinen Tag unter 3,2V. Das ist Komfortzone! Genau da will ich den Akku haben. 
-
-
-![Akkustatus](https://github.com/surfer1264/ZendureWiki/blob/main/akkustatus.jpg)
 
 ## Thermobox und Temperatur
 
