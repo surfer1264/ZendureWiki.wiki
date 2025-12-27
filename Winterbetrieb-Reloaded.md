@@ -64,13 +64,13 @@ Der PV-Ertrag zw. guten und schlechten Monaten kann sich um den Faktor 10 unters
 **Geeignet für:** vor allem für die nicht AC-fähigen Hubtypen SF1200 und SF2000
 
 ### AC-Laden
-Mit **AC-Laden** kann man das Laden auf 100% sicher regelmäßig (1x pro Woche) erzwingen. Die Kalibrierung hilft den SoC genauer zu halten und schützt vor Überraschungen. (Auch hier: die Entladegrenze würde ich hochsetzen, trotzdem.)
+Mit **AC-Laden** kann man das Laden **auf 100%** sicher regelmäßig (1x pro Woche) erzwingen. Die Kalibrierung hilft den SoC genauer zu halten und schützt vor Überraschungen. (Auch hier: die Entladegrenze würde ich hochsetzen, trotzdem.)
 
 **Geeignet für:** alle mit AC-Ladefähigkeit (also nicht SF1200 und SF2000)
 
 ### Manuelles Kalibrieren
-- Hauseinspeisung stoppen und solange laden bis die 100% erreicht sind
-- Ladekabel verwenden (Zendure bietet eins an), dass man statt Panels an den Hub anschließt und damit den Akku auf 100% bringt.
+- Hauseinspeisung stoppen und solange laden bis **die 100%** erreicht sind
+- Ladekabel verwenden (Zendure bietet eins an), dass man statt Panels an den Hub anschließt und damit den Akku **auf 100%** bringt.
 
 **Geeignet für:** SF1200 und SF2000
 
