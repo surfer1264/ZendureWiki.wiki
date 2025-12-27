@@ -1,9 +1,3 @@
-## Disclaimer
-- es gibt Leute, die setzen auf perfekte Herstellerdokumentation und Garantie, weil sie glauben ein “Ich muss mich nicht kümmern Produkt” (besonders Akkus) gekauft zu haben, dann NICHT WEITERLESEN
-- es gibt Leute, die haben Interesse an lang anhaltendem Betrieb und setzen auf Erfahrung der Community und nicht auf GARANTIE, DANN UNBEDINGT WEITERLESEN.
-
-Das Thema der ggf. unvollständigen, oberflächlichen Doku des Herstellers soll hier nicht diskutiert werden.
-
 ## die Winterfrage
 "Was mache ich mit meinen Akkus im Winter?" ist die immer wiederkehrende wichtige Frage jedes Jahr.
 
