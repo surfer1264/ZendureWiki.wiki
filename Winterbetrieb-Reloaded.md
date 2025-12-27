@@ -41,9 +41,10 @@ Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von 
 
 **Achtung:** Eine Abschaltfunktion haben die neueren Generationen (Hyper, SF800 & Co.) nicht (mehr). Die Entladegrenze **stoppt NUR die Entladung**. Der **Hub braucht aber weiter Energie** und holt diese aus dem Akku. Der Soc verliert weiter. (siehe Bilder oben)
 
-die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum):
+Daher die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum):
 - das schafft Reserve nach unten (weit weg von Tiefentladung)
 - erhöht die Chance an "guten" Tagen die 100% zu erreichen (Kalibrierung)
+
 
 **Beispiel**: Dezember 2024 war grauenhaft. Meine beiden 370Wp-Panels haben im Tagesdurchschnitt 300Wh geliefert. Die Akkus waren 2-mal bei 100%. Ich hätte für mein Akkupaket die Entladegrenze auf 80% setzen können...und sie wären nicht voll geworden.
 
