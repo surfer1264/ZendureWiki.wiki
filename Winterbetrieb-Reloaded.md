@@ -81,8 +81,10 @@ Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine Thermobox 
 
 Externe Heizung: Der Vollständigkeit halber kann das ein Überwintern der Akkus (auch der AB1000) in der Kälte ermöglichen.
 
-
 **Geeignet für:** unabhängig vom Hubtyp, hier gehts nur um die Akkus.
+
+<img width="300" alt="1763818941145" src="https://github.com/user-attachments/assets/0d6098fa-da22-46a9-8bac-e2cad73b6e08" />
+<img width="300" alt="1766671376-641936-image" src="https://github.com/user-attachments/assets/d533d283-c663-48a3-be74-b2d6cc5f27d9" />
 
 ### Externe Überwachung
 
