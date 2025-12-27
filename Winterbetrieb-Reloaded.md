@@ -44,7 +44,7 @@ die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum):
 
 **Beispiel**: Dezember 2024 war grauenhaft. Meine beiden 370Wp-Panels haben im Tagesdurchschnitt 300Wh geliefert. Die Akkus waren 2-mal bei 100%. Ich hätte für mein Akkupaket die Entladegrenze auf 80% setzen können...und sie wären nicht voll geworden.
 
-Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur **Entladung stoppen**). Diese Funktion gibt es in den SF1200/2000.
+Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur **Entladung stoppen**). Diese Funktion gibt es **nur** in den SF1200/2000.
 
 Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen, die Entladegrenze hochzusetzen. Wie am Beispiel gezeigt, verschenkt man defacto nichts in den Monaten der potentiellen Dunkelflauten.
 
