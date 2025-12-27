@@ -24,8 +24,8 @@ Weniger betroffen sind die Systeme mit Hyper, SF800 etc. mit AC Ladefunktion. De
 
 Hyper und SF800 fallen mit hohem Eigenverbrauch auf. Bei wenig PV Leistung und natürlich insbesondere nachts schlägt der negative SoC Fehler verstärkt zu. Die zwei folgenden Bilder zeigen das eindrucksvoll, 3V Zellspannung ist als (fast) LEER zu betrachten, trotzdem zeigt der SoC ca. 25% an. Erst im Bereich von 2,7V bis 2,8V greift der Tiefentladeschutz beim Hyper (gut so). 
 
-<img width="481" height="325" alt="1766832092-761097-bildschirmfoto-vom-2025-12-27-11-27-28" src="https://github.com/user-attachments/assets/d6ecb986-688f-4ba1-97d0-f9fd12197bc0" />
-<img width="481" height="325" alt="1766832157-571712-bildschirmfoto-vom-2025-12-27-11-27-14" src="https://github.com/user-attachments/assets/8fb734eb-7de6-4574-8b0f-28f3d39ccd1f" />
+<img width="400" alt="1766832092-761097-bildschirmfoto-vom-2025-12-27-11-27-28" src="https://github.com/user-attachments/assets/d6ecb986-688f-4ba1-97d0-f9fd12197bc0" />
+<img width="400" alt="1766832157-571712-bildschirmfoto-vom-2025-12-27-11-27-14" src="https://github.com/user-attachments/assets/8fb734eb-7de6-4574-8b0f-28f3d39ccd1f" />
 
 ## Einflussfaktoren
 Was beeinflusst das Akkuverhalten?
