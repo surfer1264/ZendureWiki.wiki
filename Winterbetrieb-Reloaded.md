@@ -75,11 +75,11 @@ Mit **AC-Laden** kann man das Laden auf 100% sicher regelmäßig (1x pro Woche) 
 ### Thermobox oder Selbstbaulösung oder externe Heizung
 Akkus können nur geladen werden, wenn die Zelltemperatur im PLUS Bereich liegen. Sind die Zelltemperaturen negativ, startet die Heizung im Akku (bei SF1200/2000 NUR mit PV-Leistung, bei Hyper und SF800 und wird auch AC zum Heizen benutzt) und bringt die Akkutemperatur auf ca. 8Grad.
 
-Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine Thermobox verlagern (manche nehmen einen alten Kühlschrank oder bauen selbst). Bis zu 15 Grad Unterschied kann das ausmachen und die Akkus rutschen eher selten in den Negativ-Bereich, sie sind dann einfach schneller ladebereit, denn das Laden beginnt erst bei Plustemperaturen (im Akku).
+Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine **Thermobox** verlagern (manche nehmen einen alten Kühlschrank oder bauen selbst). Bis zu 15 Grad Unterschied kann das ausmachen und die Akkus rutschen eher selten in den Negativ-Bereich, sie sind dann einfach schneller ladebereit, denn das Laden beginnt erst bei Plustemperaturen (im Akku).
 
 **Wichtig:** Die **AB1000** haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku). Die AB1000 daher im Winter reinholen oder gut schützen vor negativen Temperaturen.
 
-Externe Heizung: Der Vollständigkeit halber kann das ein Überwintern der Akkus (auch der AB1000) in der Kälte ermöglichen.
+**Externe Heizung**: Der Vollständigkeit halber kann das ein Überwintern der Akkus (auch der AB1000) in der Kälte ermöglichen.
 
 **Geeignet für:** unabhängig vom Hubtyp, hier gehts nur um die Akkus.
 
