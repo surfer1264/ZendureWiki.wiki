@@ -38,6 +38,9 @@ Was beeinflusst das Akkuverhalten?
 Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von den Einflussfaktoren und Hubtypen.
 
 ### Entladegrenze
+
+**Achtung:** Eine Abschaltfunktion haben die neueren Generationen (Hyper, SF800 & Co.) nicht (mehr). Die Entladegrenze **stoppt NUR die Entladung**. Der **Hub braucht aber weiter Energie** und holt diese aus dem Akku. Der Soc verliert weiter. (siehe Bilder oben)
+
 die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum):
 - das schafft Reserve nach unten (weit weg von Tiefentladung)
 - erhöht die Chance an "guten" Tagen die 100% zu erreichen (Kalibrierung)
@@ -47,8 +50,6 @@ die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum):
 Den Hub Nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur **Entladung stoppen**). Diese Funktion gibt es **nur** in den SF1200/2000.
 
 Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen, die Entladegrenze hochzusetzen. Wie am Beispiel gezeigt, verschenkt man defacto nichts in den Monaten der potentiellen Dunkelflauten.
-
-**Achtung:** Eine Abschaltfunktion haben die neueren Generationen (Hyper, SF800 & Co.) nicht (mehr). Die Entladegrenze **stoppt NUR die Entladung**. Der **Hub braucht aber weiter Energie** und holt diese aus dem Akku. Der Soc verliert weiter. (siehe Bilder oben)
 
 **Geeignet für:** alle Hubtypen 
 
