@@ -99,7 +99,7 @@ Sehr zu empfehlen
 bietet die Möglichkeit die **Zellspannungen** der Akkus zu sehen. Man hat einfach mehr Kontrolle.
 
 Die **Zellspannungen** sind ein besseres **Überwachungsinstrument** als der State of Charge (SoC).
-Zellspannungen sprechen die Wahrheit über den Zustand des Akkus. Werte unterhalb von 3,1V sollten eher vermieden werden.
+**Nur die Zellspannungen sprechen die Wahrheit über den Zustand des Akkus**. Werte unterhalb von 3,1V sollten eher vermieden werden.
 
 Wer sich in dem Heimautomatisierungsumfeld bewegt, kann scriptgesteuert 
 - die Entladung der Akkus stoppen
