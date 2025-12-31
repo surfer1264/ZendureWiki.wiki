@@ -37,6 +37,10 @@ Was beeinflusst das Akkuverhalten?
 
 Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von den Einflussfaktoren und Hubtypen.
 
+### Empfehlungen des Herstellers
+
+https://forum.zendure.com/d/21233
+
 ### Entladegrenze
 
 **Achtung:** Eine Abschaltfunktion haben die neueren Generationen (Hyper, SF800 & Co.) nicht (mehr). Die Entladegrenze **stoppt NUR die Entladung**. Der **Hub braucht aber weiter Energie** und holt diese aus dem Akku. Der Soc verliert weiter. (siehe Bilder oben)
