@@ -14,7 +14,7 @@ Kleine Lade- und Entladeströme werde nicht erfasst.
 - Wenn kleine Ladeströme nicht erfasst werden, ist der Ladezustand des Akkus besser als sein SoC (**unkritisch**)
 - Wenn kleine Entladeströme nicht erfasst werden, ist der Ladezustand schlechter als sein SoC (**gefährlich**)
 
-**Tiefentladung**.
+**🟥 Tiefentladung**.
 Das BMS schützt nicht effektiv gegen Tiefentladung. Besonders betroffen sind SF1200 und SF2000. 
 Akkus werden bei einem bestimmten Entladezustand nicht mehr erkannt. GameOver.
 
