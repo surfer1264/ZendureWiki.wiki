@@ -35,7 +35,7 @@ Was beeinflusst das Akkuverhalten?
 - Kann ich meine Akkus mit anderen Mitteln (ioBroker, HomeAssistent etc.) überwachen oder muss ich mich auf die Zendure App und den SoC Level verlassen?
 - Betriebsmodus (kont. Laden tagsüber und Entladen nachts 🆚 mehrfache kurze Lade- und Entladezyklen auch tagsüber)
 
-**Wichtig:** Der State of Charge (SoC, Ladezustand) der Akkus ist keine zuverlässige Größe (siehe oben). 25% können auch nur 5% sein nach mehreren Tagen Dunkelflaute. Gerade die Akkus an Systemen ohne AC-Lademöglichkeit sind absturzgefährdet (Tiefentladung).
+**🟥 Wichtig** Der State of Charge (SoC, Ladezustand) der Akkus ist keine zuverlässige Größe (siehe oben). 25% können auch nur 5% sein nach mehreren Tagen Dunkelflaute. Gerade die Akkus an Systemen ohne AC-Lademöglichkeit sind absturzgefährdet (Tiefentladung).
 
 ## Maßnahmen
 
@@ -47,7 +47,7 @@ https://forum.zendure.com/d/21233
 
 ### Entladegrenze
 
-**Achtung:** Eine Abschaltfunktion haben die neueren Generationen (Hyper, SF800 & Co.) nicht (mehr). Die Entladegrenze **stoppt NUR die Entladung**. Der **Hub braucht aber weiter Energie** und holt diese aus dem Akku. Der Soc verliert weiter. (siehe Bilder oben)
+**🟥 Wichtig** Eine Abschaltfunktion haben die neueren Generationen (Hyper, SF800 & Co.) nicht (mehr). Die Entladegrenze **stoppt NUR die Entladung**. Der **Hub braucht aber weiter Energie** und holt diese aus dem Akku. Der Soc verliert weiter. (siehe Bilder oben)
 
 Daher die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum):
 - das schafft Reserve nach unten (weit weg von Tiefentladung)
@@ -65,7 +65,7 @@ Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die A
 ### Abbauen/Einlagern
 Der PV-Ertrag zw. guten und schlechten Monaten kann sich um den Faktor 10 unterscheiden. Die großen Akkupacks voll zu bekommen ist dann unwahrscheinlich. Wenn auch das Hochsetzen der unteren Entladegrenze keine vollen Akkus bringt, dann kann das Einlagern/ Abbauen eine gute Idee sein. Hier müsst Ihr einfach mal in Eure vergangenen Statistiken schauen und ein wenig rechnen. Wieviel Akku ergibt noch Sinn?
 
-**Wichtig:** erst Akkus auf 100% bringen, leicht Entladen auf 80% (andere Quellen sagen 60%), erst dann Einlagern (Trocken und frostfrei Lagern). In diesem Modus sollten sie drei Monate gut verweilen können (Mitte November bis Mitte Februar). Der Februar kann manchmal schon ein Top-Monat sein (in 2025 war er es) für einen erneuten Anschluss. Im Schnitt geht man von 5% Verlust pro Monat aus während der Einlagerung sagen User.
+**🟥 Wichtig** erst Akkus auf 100% bringen, leicht Entladen auf 80% (andere Quellen sagen 60%), erst dann Einlagern (Trocken und frostfrei Lagern). In diesem Modus sollten sie drei Monate gut verweilen können (Mitte November bis Mitte Februar). Der Februar kann manchmal schon ein Top-Monat sein (in 2025 war er es) für einen erneuten Anschluss. Im Schnitt geht man von 5% Verlust pro Monat aus während der Einlagerung sagen User.
 
 **Beispiel**: Von 4 Akkus zwei einzulagern und bei den verbleibenden die Entladegrenze auf 50% zu setzen, kann eine gute Winterstrategie sein.
 
@@ -87,7 +87,7 @@ Akkus können nur geladen werden, wenn die Zelltemperatur im PLUS Bereich liegen
 
 Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine **Thermobox** verlagern (manche nehmen einen alten Kühlschrank oder bauen selbst). Bis zu 15 Grad Unterschied kann das ausmachen und die Akkus rutschen eher selten in den Negativ-Bereich, sie sind dann einfach schneller ladebereit, denn das Laden beginnt erst bei Plustemperaturen (im Akku).
 
-**Wichtig:** Die **AB1000** haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku). Die AB1000 daher im Winter reinholen oder gut schützen vor negativen Temperaturen.
+**🟥 Wichtig** Die **AB1000** haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku). Die AB1000 daher im Winter reinholen oder gut schützen vor negativen Temperaturen.
 
 **Externe Heizung**: Der Vollständigkeit halber kann das ein Überwintern der Akkus (auch der AB1000) in der Kälte ermöglichen.
 
@@ -145,6 +145,9 @@ Setzt Euch damit frühzeitig auseinander und trefft Eure Entscheidungen.
 
 
 
+🟥 Wichtig  
+🟨 Hinweis  
+🟩 OK
 
 
 
