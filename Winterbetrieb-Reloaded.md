@@ -43,7 +43,7 @@ Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von 
 
 ### Empfehlungen des Herstellers
 
-https://forum.zendure.com/d/21233
+🟨 https://forum.zendure.com/d/21233 (Januar 2026)
 
 ### Entladegrenze
 
