@@ -5,7 +5,7 @@ https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000
 ## die Winterfrage
 "Was mache ich mit meinen Akkus im Winter?" ist die immer wiederkehrende wichtige Frage jedes Jahr.
 
-Die Antwort ist nicht einfach und so vielfältig wie die Welt. Kein PV-System da draußen ist gleich und daher sind die Empfehlungen auch sehr unterschiedlich.
+Kein PV-System da draußen ist gleich und daher sind die Empfehlungen auch sehr unterschiedlich.
 
 ## Gefahr
 
