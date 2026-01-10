@@ -1,3 +1,7 @@
+## Zendure Akku Grundlagen
+
+https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000
+
 ## die Winterfrage
 "Was mache ich mit meinen Akkus im Winter?" ist die immer wiederkehrende wichtige Frage jedes Jahr.
 
