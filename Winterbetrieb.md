@@ -17,7 +17,7 @@ Bei SF1200 und SF2000 erfolgt das Heizen NUR mit PV Leistung.
 
 ### SF800/Hyper & Co
 
-Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC Netz zugegriffen. Dies ist zumindest beim SF800, SF800 PLUS und SF800 PRO so. Der SF2400AC heizt grundsätzlich über AC. Beim Hyper hat mit einem SW-Update in 2025 das Heizen mit AC auch Einzug gehalten.
+Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient, wenn tatsächlich genügend Leistung vorhanden ist. Ansonsten wird vorwiegend auf das AC Netz zugegriffen. Dies ist zumindest beim Hyper, SF800, SF800 PLUS und SF800 PRO so. Der SF2400AC heizt grundsätzlich nur über AC. Beim Hyper hat mit einem SW-Update in 2025 das Heizen mit AC auch Einzug gehalten.
 
 
 Siehe Austausch hierzu im Forum: https://forum.zendure.com/d/20744
