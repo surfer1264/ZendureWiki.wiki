@@ -5,7 +5,7 @@ Berlin heute morgen: -9 Grad
 
 Ein Aufladen der AB2000/2000S/1000S bei negativen Temperaturen erfolgt erst nach dem die interne Erwärmungsfunktion den Akku auf ca. 8 Grad gebracht hat. 
 
-Die **Selbsterwärmungsfunktion** (siehe unten) bringt das Innere des Akkus in den Plusbereich auf ca. +8 Grad. Erst danach startet die Ladefunktion. Erwärmen und Laden erfolgt **NIE** parallel. 
+Die **Selbsterwärmungsfunktion** (siehe unten) bringt das Innere des Akkus in den Plusbereich auf ca. +8 Grad. Erst danach startet die Ladefunktion. Erwärmen und Laden/Entladen erfolgt **NIE** parallel. 
 
 Geheizt wird mit bis zu 70W pro Akku.
 
