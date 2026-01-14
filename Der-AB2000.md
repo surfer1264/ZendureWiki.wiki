@@ -33,7 +33,7 @@ Das folgende Bild (mein Akku) zeigt das eindrücklich. Akkuspannung konstant, So
 
 **Fakt3:** Der Spannungslevel ist Lastabhängig. Große Entnahmen, großer Spannungsabfall. Kleine Entnahmen, kleiner Spannungsabfall. Beides im folgenden Bild gut ablesbar. Nutzt man den CT-Modus mit wechselnden Lasten, würde man auch dieses JoJo des Spannungslevel sehen. Normales Verhalten.
 
-![Spannungsabfall](https://github.com/surfer1264/ZendureWiki/blob/main/Spannungsabfall.JPEG)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/014f936b-f2c2-4fbb-ab27-95aca365fa53" />
 
 **Fakt4:** Die Zellchemie
 
