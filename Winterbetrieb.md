@@ -22,6 +22,8 @@ Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient
 
 Siehe Austausch hierzu im Forum: https://forum.zendure.com/d/20744
 
+Siehe Herstellerbeschreibung im Forum: https://forum.zendure.com/d/21616 
+
 ### AB1000
 
 Wichtig: Die AB1000 haben keine Heizfunktion und verweigern das Laden bei negativen Temperaturen (im Akku). Die AB1000 daher im Winter reinholen oder gut schützen vor negativen Temperature
