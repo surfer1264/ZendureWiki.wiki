@@ -23,7 +23,7 @@ Die Kurve kann stundenlang (je nach Belastung) auf dem gleichen Spannungslevel v
 
 Das folgende Bild (mein Akku) zeigt das eindrücklich. Akkuspannung konstant, SoC fällt. Die Akkuspannung taugt nicht zur SoC Bestimmung.
 
-<img width="700" alt="image" src="https://github.com/user-attachments/assets/6459690f-f9e1-4f7b-9491-17c4ed965361" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/6459690f-f9e1-4f7b-9491-17c4ed965361" />
 
 
 **Fakt2:** LiFePO-Zellen sind temperaturfühlig. Die Zellspannungen sind bei unterschiedlichen Temperaturen und gleichem Ladezustand eben nicht gleich. Den SoC nur aus der Spannung abzuleiten, reicht also auch hier nicht. Bei tiefen Temperaturen kann es zu stärkeren Spannungsabfällen kommen. 
@@ -58,6 +58,9 @@ Der Ladezustand einer Batterie wird beeinflusst von:
 * Er hat eine Kapazität von 40Ah. (der AB1000 mit 20Ah)
 * Der Zellabgleich wird über einen **passiven Balancer** beim Ladevorgang hergestellt, Wichtig ist, dass der Zellabgleich nur erreicht wird **beim Aufladen** auf 100%.
 * Der Akku ist wintertauglich, hier geht es zum [Wintertest (externer Link)](https://www.smartzone.de/zendure-ab2000-akku-test/)
+
+<img width="600" height="442" alt="image" src="https://github.com/user-attachments/assets/9012f703-78b8-4ccd-ab5f-2fe3d13320d0" />
+
 
 Das BMS des Akkus ist durchschnittlich:
 * Es verhindert das Überladen. Die obere Zellspannung von 3,6 V ist so eine magische Grenze, einige User haben auch schon 3,65V (volMax) gesehen haben.
