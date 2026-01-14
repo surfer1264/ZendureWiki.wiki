@@ -28,7 +28,7 @@ Das folgende Bild (mein Akku) zeigt das eindrücklich. Akkuspannung konstant, So
 
 **Fakt2:** LiFePO-Zellen sind temperaturfühlig. Die Zellspannungen sind bei unterschiedlichen Temperaturen und gleichem Ladezustand eben nicht gleich. Den SoC nur aus der Spannung abzuleiten, reicht also auch hier nicht. Bei tiefen Temperaturen kann es zu stärkeren Spannungsabfällen kommen. 
 
-<img width="600" height="576" alt="image" src="https://github.com/user-attachments/assets/4f80362d-49cf-4d90-b927-29cdb73e1fb1" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/4f80362d-49cf-4d90-b927-29cdb73e1fb1" />
 
 
 **Fakt3:** Der Spannungslevel ist Lastabhängig. Große Entnahmen, großer Spannungsabfall. Kleine Entnahmen, kleiner Spannungsabfall. Beides im folgenden Bild gut ablesbar. Nutzt man den CT-Modus mit wechselnden Lasten, würde man auch dieses JoJo des Spannungslevel sehen. Normales Verhalten.
