@@ -22,7 +22,8 @@ Bei den AC fähigen Geräten wird die Akku Heizung über die PV Leistung bedient
 
 Siehe Austausch hierzu im Forum: https://forum.zendure.com/d/20744
 
-Siehe Herstellerbeschreibung im Forum: https://forum.zendure.com/d/21616 
+Der Hersteller beschreibt hier : [FAQ | Selbstheizfunktion der Batterie / Ladegerät-Fehler](https://forum.zendure.com/d/21616 )
+
 
 ### AB1000
 
