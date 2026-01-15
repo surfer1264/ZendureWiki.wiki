@@ -10,6 +10,8 @@ Viele Hersteller setzen LiFePO4-Zellen ein. Die Grundprobleme sind identisch (al
 
 [Allgemeines zu Akkutechnologien](https://www.lion-care.com/ueberblick-ueber-wichtige-akku-typen-und-technologien)
 
+[LifePO4 Good to know](https://www.redodopower.de/en/blogs/blogs/lifepo4-spannung-ladezustand-tabelle?srsltid=AfmBOoojBokaV-L6xHxy-LB78mQLPupqi0py84WydVZraGGTnfRYZ5Xo)
+
 ## Der Ladezustand (SoC)
 
 Üblicherweise wird der Ladezustand (SoC = State of Charge) von Akkus über die Batteriespannung (Zellspannung) ermittelt.
