@@ -60,7 +60,7 @@ Hierzu gibt es verschiedene Methoden:
  
 [Shelly Script](https://github.com/surfer1264/Zendure-Stuff/wiki/Shelly-Script-Akkudaten-auslesen) (easy)
 
-[App](https://forum.zendure.com/d/20291/73) (easy)
+[IoT MQTT Panel App einrichten](https://forum.zendure.com/d/20291/73) (easy)
  
 [Home Assistent](https://github.com/surfer1264/Zendure-Stuff/wiki/AB2000-Überwachung-mit-HA-und-NodeRed) (etwas Aufwand)
 
