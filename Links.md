@@ -8,6 +8,8 @@ Alle 5 Typen sind zueinander kompatibel.
 [AB2000](https://www.zendure.de/products/zendure-solarflow-ab2000-batterie?srsltid=AfmBOorCdgZ3LYEK1loGA_H1pJjoVNPuWtGbzT4kcrqRYLaVjKCERZ-3)
 
 
+Info zum AB3000L: https://forum.zendure.com/d/22258/6
+
 Im folgenden sind die Daten der Originaldatenblätter abgebildet:
 
 
