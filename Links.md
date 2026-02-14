@@ -2,7 +2,7 @@
 
 ---
 
-|Hub| Erscheinungsjahr|1000er, 2000er| 3000L | 3000X |AC Ausgangsleistung Hub (W) <br>netzgebunden|Akku integriert|
+|Hub| Erscheinungsjahr|AB1000er, 2000er| AB3000L | AB3000X |AC Ausgangsleistung Hub (W) <br>netzgebunden|Akku integriert|
 |---|---|---|---| ---| ---|---|
 |SF1200|2023|ja|(1)|nein| 1200 W|nein|
 |SF2000|2024|ja|(1)|nein| 1200 W|nein|
