@@ -2,6 +2,8 @@
 
 ---
 
+Zusammenfassung der **wesentlichen** Leistungsparameter und Kompatibilitäten im Vergleich:
+
 |Hub| Ersch.-<br> jahr|AB 1000er, 2000er| AB 3000L | AB 3000X |AC Ausgangsleistung Hub (W) <br>netzgebunden|Akku integriert|PV DC Eingang|DC PV Leistung<br>(3)|Offgrid|
 |---|---|---|---| ---| ---|---| ---| ---|---|
 |SF1200|2023|ja|(1)|nein| 1200 W|nein| 2 MPTT| 1000W|nein|
