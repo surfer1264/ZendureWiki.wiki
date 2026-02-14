@@ -7,7 +7,7 @@
 |SF1200|2023|ja|(1)|nein| 1200 W|nein|
 |SF2000|2024|ja|(1)|nein| 1200 W|nein|
 |Hyper 2000|2024|ja|(1)|nein| 1200 W|nein|
-|SF800/<br>800Pro|2025|ja|(1)|nein| 800 W|nein/<br>Pro: 1920Wh|
+|SF800/<br>SF800Pro|2025|ja|(1)|nein| 800 W|nein/<br>Pro: 1920Wh|
 |SF800Plus|2025|ja|(1)|nein| 800 W | 1920Wh|
 |SF2400AC|2025|nein|nein|ja| 2400 W|2400Wh|
 |SF1600AC+|2026|ja|(1)|nein| 800 W (Standard) / 1400 W (*Premium) / <br>1600W (*Premium)|1920Wh|
