@@ -4,7 +4,7 @@ AB1000, [AB2000](https://www.zendure.de/products/zendure-solarflow-ab2000-batter
 
 Alle 5 Typen sind zueinander kompatibel.
 
-**AB3000L
+**AB3000L**
 
 AB3000L Kompatibilitätshinweis
 Um optimale Leistung und langfristige Systemstabilität sicherzustellen, wird die Kompatibilität des AB3000L wie folgt eingestuft:
