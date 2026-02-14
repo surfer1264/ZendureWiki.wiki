@@ -14,7 +14,7 @@ Zusammenfassung der **wesentlichen** Leistungsparameter und Kompatibilitäten im
 |SF2400AC|2025|nein|nein|ja| 2400 W|2400Wh|kein||2400W|
 |SF1600AC+|2026|ja|(1)|nein| 800 W (Standard) / 1400 W (*Premium) / <br>1600W (*Premium)|1920Wh|kein|| 1400W, 1600W|
 |SF2400AC+|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|2400Wh|kein||2400W|
-|SF2400Pro|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|2400Wh|4 MPPT|3000 W|2400 W|
+|SF2400Pro|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|2400Wh|4 MPPT|3000 W|2400W|
 
 - (1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure)
 - (*Premium), anmeldepflichtig, von Fachkraft installieren lassen und freigeben, Der Elektriker muss die Fertigmeldung beim Netzbetreiber unterschreiben.
