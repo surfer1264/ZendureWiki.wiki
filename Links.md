@@ -3,11 +3,11 @@
 
 |Hub| Erscheinungsjahr|1000er, 2000er| 3000L | 3000X |
 |---|---|---|---| ---|
-|SF1200/2000|2023/2024|ja|nein|nein|
-|Hyper|2024|ja|nein|nein|
-|SF800/800Pro|2025|ja|nein|nein|
+|SF1200/2000|2023/2024|ja|(1)|nein|
+|Hyper|2024|ja|(1)|nein|
+|SF800/800Pro|2025|ja|(1)|nein|
 |SF2400AC|2025|nein|nein|ja|
-|SF1600AC+|2026|ja|nein|nein|
+|SF1600AC+|2026|ja|(1)|nein|
 |SF2400AC+|2026|(1)|ja|nein|
 |SF2400Pro|2026|(1)|ja|nein|
 
