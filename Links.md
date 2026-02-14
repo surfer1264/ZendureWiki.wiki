@@ -2,8 +2,8 @@
 
 ---
 
-|Hub| Erscheinungs-<br> jahr|AB 1000er, 2000er| AB 3000L | AB 3000X |AC Ausgangsleistung Hub (W) <br>netzgebunden|Akku integriert|PV DC Eingang|
-|---|---|---|---| ---| ---|---| ---|
+|Hub| Erscheinungs-<br> jahr|AB 1000er, 2000er| AB 3000L | AB 3000X |AC Ausgangsleistung Hub (W) <br>netzgebunden|Akku integriert|PV DC Eingang|DC PV Leistung|
+|---|---|---|---| ---| ---|---| ---| ---|
 |SF1200|2023|ja|(1)|nein| 1200 W|nein| 2 MPTT|
 |SF2000|2024|ja|(1)|nein| 1200 W|nein| 2 MPTT|
 |Hyper 2000|2024|ja|(1)|nein| 1200 W|nein| 2 MPTT|
