@@ -2,17 +2,17 @@
 
 ---
 
-|Hub| Erscheinungsjahr|1000er, 2000er| 3000L | 3000X |AC Ausgangsleistung Hub (W) <br>netzgebunden|
-|---|---|---|---| ---| ---|
-|SF1200|2023|ja|(1)|nein| 1200 W|
-|SF2000|2024|ja|(1)|nein| 1200 W|
-|Hyper 2000|2024|ja|(1)|nein| 1200 W|
-|SF800/800Pro|2025|ja|(1)|nein| 800 W |
-|SF800Plus|2025|ja|(1)|nein| 800 W |
-|SF2400AC|2025|nein|nein|ja| 2400 W|
-|SF1600AC+|2026|ja|(1)|nein| 800 W (Standard) / 1400 W (*Premium) / <br>1600W (*Premium)|
-|SF2400AC+|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|
-|SF2400Pro|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|
+|Hub| Erscheinungsjahr|1000er, 2000er| 3000L | 3000X |AC Ausgangsleistung Hub (W) <br>netzgebunden|Akku integriert|
+|---|---|---|---| ---| ---|---|
+|SF1200|2023|ja|(1)|nein| 1200 W|nein|
+|SF2000|2024|ja|(1)|nein| 1200 W|nein|
+|Hyper 2000|2024|ja|(1)|nein| 1200 W|nein|
+|SF800/800Pro|2025|ja|(1)|nein| 800 W|nein/Pro: 1920Wh|
+|SF800Plus|2025|ja|(1)|nein| 800 W | 1920Wh|
+|SF2400AC|2025|nein|nein|ja| 2400 W|2400Wh|
+|SF1600AC+|2026|ja|(1)|nein| 800 W (Standard) / 1400 W (*Premium) / <br>1600W (*Premium)|1920Wh|
+|SF2400AC+|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|2400Wh|
+|SF2400Pro|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|2400Wh|
 
 - (1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure)
 - (*Premium), anmeldepflichtig, von Fachkraft installieren lassen und freigeben, Der Elektriker muss die Fertigmeldung beim Netzbetreiber unterschreiben.
