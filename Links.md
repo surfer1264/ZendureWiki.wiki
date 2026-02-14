@@ -12,7 +12,7 @@
 |SF2400AC+|2026|(1)|ja|nein|
 |SF2400Pro|2026|(1)|ja|nein|
 
-(1) funktional ja, von Zendure nicht empfohlen. 
+(1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen)
 
 
 
