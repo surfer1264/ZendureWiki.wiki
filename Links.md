@@ -4,15 +4,15 @@
 
 |Hub| Erscheinungs-<br> jahr|AB 1000er, 2000er| AB 3000L | AB 3000X |AC Ausgangsleistung Hub (W) <br>netzgebunden|Akku integriert|PV DC Eingang|DC PV Leistung|
 |---|---|---|---| ---| ---|---| ---| ---|
-|SF1200|2023|ja|(1)|nein| 1200 W|nein| 2 MPTT| 2*500W|
+|SF1200|2023|ja|(1)|nein| 1200 W|nein| 2 MPTT| 1000W|
 |SF2000|2024|ja|(1)|nein| 1200 W|nein| 2 MPTT| 
 |Hyper 2000|2024|ja|(1)|nein| 1200 W|nein| 2 MPTT|
 |SF800/<br>SF800Pro|2025|ja|(1)|nein| 800 W|nein/<br>Pro: 1920Wh|2 MPTT<br>4 MPTT|
 |SF800Plus|2025|ja|(1)|nein| 800 W | 1920Wh|2 MPTT|
-|SF2400AC|2025|nein|nein|ja| 2400 W|2400Wh|kein|
-|SF1600AC+|2026|ja|(1)|nein| 800 W (Standard) / 1400 W (*Premium) / <br>1600W (*Premium)|1920Wh|kein|
-|SF2400AC+|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|2400Wh|kein|
-|SF2400Pro|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|2400Wh|4 MPPT|
+|SF2400AC|2025|nein|nein|ja| 2400 W|2400Wh|kein||
+|SF1600AC+|2026|ja|(1)|nein| 800 W (Standard) / 1400 W (*Premium) / <br>1600W (*Premium)|1920Wh|kein||
+|SF2400AC+|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|2400Wh|kein||
+|SF2400Pro|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|2400Wh|4 MPPT|3000 W|
 
 - (1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure)
 - (*Premium), anmeldepflichtig, von Fachkraft installieren lassen und freigeben, Der Elektriker muss die Fertigmeldung beim Netzbetreiber unterschreiben.
