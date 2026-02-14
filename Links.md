@@ -46,6 +46,7 @@ Funktional grundsätzlich betriebsfähig, jedoch können aufgrund unterschiedlic
 * Hyper 2000
 * AB1000 Serie
 * AB2000 Serie
+
 Hinweis: Bei Verwendung nicht empfohlener Kombinationen sollten räumliche und Umgebungsbedingungen vorab sorgfältig geprüft werden. Der Umfang des Kundendienstes kann bei daraus resultierenden Problemen eingeschränkt sein.
 
 **Nicht unterstützt**
