@@ -1,14 +1,40 @@
 [Garantiebedingungen Zendure](https://www.zendure.de/pages/garantiebestimmungen?srsltid=AfmBOoqKKWFiZIfOpLyOEKR8VADArMpDb98_xKAHUJ2FbpV98rO_qftt)
 
-AB1000, AB2000, [AB2000X, AB2000S und AB1000S](https://www.zendure.de/products/zendure-solarflow-batterie-ab2000s-ab1000s?variant=53008995909981)
+AB1000, [AB2000](https://www.zendure.de/products/zendure-solarflow-ab2000-batterie?srsltid=AfmBOorCdgZ3LYEK1loGA_H1pJjoVNPuWtGbzT4kcrqRYLaVjKCERZ-3), [AB2000X, AB2000S und AB1000S](https://www.zendure.de/products/zendure-solarflow-batterie-ab2000s-ab1000s?variant=53008995909981)
 
 Alle 5 Typen sind zueinander kompatibel.
 
+**AB3000L
 
-[AB2000](https://www.zendure.de/products/zendure-solarflow-ab2000-batterie?srsltid=AfmBOorCdgZ3LYEK1loGA_H1pJjoVNPuWtGbzT4kcrqRYLaVjKCERZ-3)
+AB3000L Kompatibilitätshinweis
+Um optimale Leistung und langfristige Systemstabilität sicherzustellen, wird die Kompatibilität des AB3000L wie folgt eingestuft:
+
+Voll kompatibel (Empfohlene Kombination)
+In Leistung, Abmessungen und Systemabstimmung vollständig validiert:
+* SolarFlow 2400 Pro
+* SolarFlow 2400 AC+
+* AB3000L
+
+Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen):
+
+Funktional grundsätzlich betriebsfähig, jedoch können aufgrund unterschiedlicher Maße keine vergleichbare Systemstabilität und Validierung gewährleistet werden. Daher nicht als offizielle Empfehlung vorgesehen:
+* SolarFlow 800 Serie
+* SolarFlow 1600 AC+
+* Ace 1500
+* Hub Serie
+* Hyper 2000
+* AB1000 Serie
+* AB2000 Serie
+Hinweis: Bei Verwendung nicht empfohlener Kombinationen sollten räumliche und Umgebungsbedingungen vorab sorgfältig geprüft werden. Der Umfang des Kundendienstes kann bei daraus resultierenden Problemen eingeschränkt sein.
+
+**Nicht unterstützt**
+
+Andere Modelle außerhalb dieser Liste werden nicht unterstützt.
+
+Quelle: [Info zum AB3000L](https://forum.zendure.com/d/22258/6)
 
 
-Info zum AB3000L: https://forum.zendure.com/d/22258/6
+## Datenblätter
 
 Im folgenden sind die Daten der Originaldatenblätter abgebildet:
 
