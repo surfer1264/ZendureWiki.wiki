@@ -14,15 +14,15 @@
 
 (1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen)
 
-|Akkutyp |Kapazität|Ladeleistung|Entladeleistung|Frosttaugkich|Bemerkung|
+|Akkutyp |Kapazität (Wh)|Ladeleistung|Entladeleistung|Frosttaugkich|Bemerkung|
 |---|---|---|---| ---| ---|
-|1000|
-|1000S|
-|2000|
-|2000S|
-|2000X|
-|3000L|
-|3000X|
+|1000|980|
+|1000S|1920|
+|2000|1920|
+|2000S|1920|
+|2000X|1920|
+|3000L|2880|
+|3000X|2880|
 
 ### Die 1000er/2000er Serie
 AB1000, [AB2000](https://www.zendure.de/products/zendure-solarflow-ab2000-batterie?srsltid=AfmBOorCdgZ3LYEK1loGA_H1pJjoVNPuWtGbzT4kcrqRYLaVjKCERZ-3), [AB2000X, AB2000S und AB1000S](https://www.zendure.de/products/zendure-solarflow-batterie-ab2000s-ab1000s?variant=53008995909981)
