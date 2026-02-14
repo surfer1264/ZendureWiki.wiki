@@ -14,7 +14,7 @@
 |SF2400Pro|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|
 
 - (1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure)
-- (*Premium), anmeldepflichgtig, von Fachkraft installieren lassen und freigeben, Der Elektriker muss die Fertigmeldung beim Netzbetreiber unterschreiben.
+- (*Premium), anmeldepflichtig, von Fachkraft installieren lassen und freigeben, Der Elektriker muss die Fertigmeldung beim Netzbetreiber unterschreiben.
 
 |Akkutyp |Kapazität (Wh)|Ladeleistung (W) |Entladeleistung (W)|Frosttauglich (<0 Grad)|Bemerkung|
 |---|---|---|---| ---| ---|
