@@ -1,6 +1,11 @@
 [Garantiebedingungen Zendure](https://www.zendure.de/pages/garantiebestimmungen?srsltid=AfmBOoqKKWFiZIfOpLyOEKR8VADArMpDb98_xKAHUJ2FbpV98rO_qftt)
 
 
+| Hub| 1000er, 2000er| 3000L | 3000X |
+|——-|——-|——-|———|
+
+
+
 ### Die 1000er/2000er Serie
 AB1000, [AB2000](https://www.zendure.de/products/zendure-solarflow-ab2000-batterie?srsltid=AfmBOorCdgZ3LYEK1loGA_H1pJjoVNPuWtGbzT4kcrqRYLaVjKCERZ-3), [AB2000X, AB2000S und AB1000S](https://www.zendure.de/products/zendure-solarflow-batterie-ab2000s-ab1000s?variant=53008995909981)
 
