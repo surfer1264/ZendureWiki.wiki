@@ -1,6 +1,6 @@
 [Garantiebedingungen Zendure](https://www.zendure.de/pages/garantiebestimmungen?srsltid=AfmBOoqKKWFiZIfOpLyOEKR8VADArMpDb98_xKAHUJ2FbpV98rO_qftt)
-——-
 
+---
 
 |Hub| Erscheinungsjahr|1000er, 2000er| 3000L | 3000X |
 |---|---|---|---| ---|
