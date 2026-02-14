@@ -12,7 +12,7 @@
 |SF2400AC+|2026|(1)|ja|nein|
 |SF2400Pro|2026|(1)|ja|nein|
 
-(1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen)
+(1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure)
 
 |Akkutyp |Kapazität (Wh)|Ladeleistung (W) |Entladeleistung (W)|Frosttauglich (<0 Grad)|Bemerkung|
 |---|---|---|---| ---| ---|
