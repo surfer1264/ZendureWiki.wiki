@@ -14,14 +14,14 @@
 
 (1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen)
 
-|Akkutyp |Kapazität (Wh)|Ladeleistung|Entladeleistung|Frosttaugkich|Bemerkung|
+|Akkutyp |Kapazität (Wh)|Ladeleistung (W) |Entladeleistung|Frosttauglich|Bemerkung|
 |---|---|---|---| ---| ---|
-|1000|980|
-|1000S|1920|
-|2000|1920|
-|2000S|1920|
-|2000X|1920|
-|3000L|2880|
+|1000|980| 800W Max|1200W Max| nein||
+|1000S|1920| 960W Max|1200W Max| ja, integrierte Heizung||
+|2000|1920| 1200W Max|1200W Max| ja, integrierte Heizung||
+|2000S|1920| 1200W Max|1200W Max| ja, integrierte Heizung||
+|2000X|1920| 1680W Max| 1680W Max| ja, integrierte Heizung||
+|3000L|2880| 
 |3000X|2880|
 
 ### Die 1000er/2000er Serie
