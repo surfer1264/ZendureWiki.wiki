@@ -11,7 +11,7 @@
 |SF2400AC|2025|nein|nein|ja|
 |SF1600AC+|2026|ja|(1)|nein|
 |SF2400AC+|2026|(1)|ja|nein|
-|SF2400Pro|2026|(1)|ja|nein|
+|SF2400Pro|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|
 
 (1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure)
 
