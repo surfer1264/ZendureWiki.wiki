@@ -4,9 +4,9 @@
 
 |Hub| Erscheinungsjahr|1000er, 2000er| 3000L | 3000X |AC Ausgangsleistung Hub (W) <br>netzgebunden|
 |---|---|---|---| ---| ---|
-|SF1200|2023|ja|(1)|nein|
-|SF2000|2024|ja|(1)|nein|
-|Hyper 2000|2024|ja|(1)|nein|
+|SF1200|2023|ja|(1)|nein| 1200 W|
+|SF2000|2024|ja|(1)|nein| 1200 W|
+|Hyper 2000|2024|ja|(1)|nein| 1200 W|
 |SF800/800Pro|2025|ja|(1)|nein| 800 W |
 |SF2400AC|2025|nein|nein|ja| 2400 W|
 |SF1600AC+|2026|ja|(1)|nein| 800 W (Standard) / 1400 W (*Premium) / <br>1600W (*Premium)|
