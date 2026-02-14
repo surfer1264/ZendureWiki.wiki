@@ -8,8 +8,8 @@ Zusammenfassung der **wesentlichen** Leistungsparameter und Kompatibilitäten im
 |---|---|---|---| ---| ---|---| ---| ---|---|
 |SF1200|2023|ja|(1)|nein| 1200 W|nein| 2 MPTT| 1000W|nein|
 |SF2000|2024|ja|(1)|nein| 1200 W|nein| 2 MPTT| 1800W|nein|
-|Hyper 2000|2024|ja|(1)|nein| 1200 W|nein| 2 MPTT|1800W|
-|SF800/<br>SF800Pro|2025|ja|(1)|nein| 800 W|nein/<br>Pro: 1920Wh|2 MPTT<br>4 MPTT| 1200W<br>2640W|
+|Hyper 2000|2024|ja|(1)|nein| 1200 W|nein| 2 MPTT|1800W|nein |
+|SF800/<br>SF800Pro|2025|ja|(1)|nein| 800 W|nein/<br>Pro: 1920Wh|2 MPTT<br>4 MPTT| 1200W<br>2640W|nein<br>ja|
 |SF800Plus|2025|ja|(1)|nein| 800 W | 1920Wh|2 MPTT|1500 W|
 |SF2400AC|2025|nein|nein|ja| 2400 W|2400Wh|kein||
 |SF1600AC+|2026|ja|(1)|nein| 800 W (Standard) / 1400 W (*Premium) / <br>1600W (*Premium)|1920Wh|kein||
