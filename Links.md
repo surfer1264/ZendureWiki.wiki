@@ -1,9 +1,17 @@
 [Garantiebedingungen Zendure](https://www.zendure.de/pages/garantiebestimmungen?srsltid=AfmBOoqKKWFiZIfOpLyOEKR8VADArMpDb98_xKAHUJ2FbpV98rO_qftt)
 
 
-|Hub| 1000er, 2000er| 3000L | 3000X |
+|Hub| Erscheinungsjahr|1000er, 2000er| 3000L | 3000X |
+|---|---|---|---| ---|
+|SF1200/2000|2023/2024|ja|nein|nein|
+|Hyper|2024|ja|nein|nein|
+|SF800/800Pro|2025|ja|nein|nein|
+|SF2400AC|2025|nein|nein|ja|
+|SF1600AC+|2026|ja|nein|nein|
+|SF2400AC+|2026|(1)|ja|nein|
+|SF2400Pro|2026|(1)|ja|nein|
 
-|——-|——-|——-|———|
+(1) funktional ja, von Zendure nicht empfohlen. 
 
 
 
