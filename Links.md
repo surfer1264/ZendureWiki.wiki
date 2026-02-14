@@ -7,6 +7,8 @@ AB1000, [AB2000](https://www.zendure.de/products/zendure-solarflow-ab2000-batter
 Alle 5 Typen sind zueinander kompatibel.
 
 ## AB3000X
+* Nur mit SF2400 AC kompatibel 
+* nicht mit anderen Akkus mischbar. 
 
 
 ## AB3000L
