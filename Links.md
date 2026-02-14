@@ -1,10 +1,15 @@
 [Garantiebedingungen Zendure](https://www.zendure.de/pages/garantiebestimmungen?srsltid=AfmBOoqKKWFiZIfOpLyOEKR8VADArMpDb98_xKAHUJ2FbpV98rO_qftt)
 
+
+### Die 1000er/2000er Serie
 AB1000, [AB2000](https://www.zendure.de/products/zendure-solarflow-ab2000-batterie?srsltid=AfmBOorCdgZ3LYEK1loGA_H1pJjoVNPuWtGbzT4kcrqRYLaVjKCERZ-3), [AB2000X, AB2000S und AB1000S](https://www.zendure.de/products/zendure-solarflow-batterie-ab2000s-ab1000s?variant=53008995909981)
 
 Alle 5 Typen sind zueinander kompatibel.
 
-**AB3000L**
+## AB3000X
+
+
+## AB3000L
 
 AB3000L Kompatibilitätshinweis
 Um optimale Leistung und langfristige Systemstabilität sicherzustellen, wird die Kompatibilität des AB3000L wie folgt eingestuft:
