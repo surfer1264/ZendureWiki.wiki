@@ -30,8 +30,8 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 |2000|2023|1920| 1200W Max|1200W Max| ja|
 |1000S|2024|1920| 960W Max|1200W Max| ja|
 |2000S|2024|1920| 1200W Max|1200W Max| ja|
-|3000X|2025| 2880| 2880W Max| 2880W Max| ja|nur SF2400AC|
-|2000X|2026|1920|| 1680W Max| 1680W Max| ja|
+|3000X|2025|2880| 2880W Max| 2880W Max| ja|nur SF2400AC|
+|2000X|2026|1920| 1680W Max| 1680W Max| ja|
 |3000L|2026| 2880| 1680W Max| 1680W Max| ja|
 
 - Im Verbund mehrerer Akkus sind am jeweiligen Hub auch höhere Entladeleistungen möglich.
