@@ -2,7 +2,7 @@
 
 ---
 
-Zusammenfassung der **wesentlichen** Leistungsparameter und Kompatibilitäten im Vergleich:
+Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Kompatibilitäten im Vergleich und ersetzt nicht die funktionale Sicht auf die Systeme:
 
 |Hub| Ersch.-<br> jahr|AB 1000er, 2000er| AB 3000L | AB 3000X |AC Ausgangsleistung Hub (W) <br>netzgebunden|Akku integriert|PV DC Eingang|DC PV Leistung<br>(3)|Offgrid|
 |---|---|---|---| ---| ---|---| ---| ---|---|
