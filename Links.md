@@ -24,7 +24,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 
 ---
 
-|Akkutyp |Kapazität (Wh)|Ladeleistung (W) |Entladeleistung (W)|Frosttauglich (<0 Grad)|
+|Akkutyp |Kapazität (Wh)|Ladeleistung (W) |Entladeleistung (W)|Frosttauglich <br>(<0 Grad)|
 |---|---|---|---| ---|
 |1000|980| 800W Max|1200W Max| nein|
 |1000S|1920| 960W Max|1200W Max| ja|
