@@ -24,15 +24,15 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 
 ---
 
-|Akkutyp |Kapazität (Wh)|Ladeleistung (W) |Entladeleistung (W)|Frosttauglich <br>(<0 Grad)|Bemerkung|
-|---|---|---|---| ---|---|
-|1000|980| 800W Max|1200W Max| nein|
-|1000S|1920| 960W Max|1200W Max| ja|
-|2000|1920| 1200W Max|1200W Max| ja|
-|2000S|1920| 1200W Max|1200W Max| ja|
-|2000X|1920| 1680W Max| 1680W Max| ja|
-|3000L|2880| 1680W Max| 1680W Max| ja|
-|3000X|2880| 2880W Max| 2880W Max| ja|nur SF2400AC|
+|Akkutyp |Veröffentlicht|Kapazität (Wh)|Ladeleistung (W) |Entladeleistung (W)|Frosttauglich <br>(<0 Grad)|Bemerkung|
+|---|---|---|---| ---|---|---|
+|1000|2023|980| 800W Max|1200W Max| nein|
+|1000S||1920| 960W Max|1200W Max| ja|
+|2000|2024|1920| 1200W Max|1200W Max| ja|
+|2000S||1920| 1200W Max|1200W Max| ja|
+|2000X||1920|| 1680W Max| 1680W Max| ja|
+|3000L|2026| 2880| 1680W Max| 1680W Max| ja|
+|3000X|2025| 2880| 2880W Max| 2880W Max| ja|nur SF2400AC|
 - Im Verbund mehrerer Akkus sind am jeweiligen Hub auch höhere Entladeleistungen möglich.
 ---
 
