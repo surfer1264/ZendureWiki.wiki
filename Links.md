@@ -22,9 +22,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 - (*3) angeschlossene Panelleistung kann größer sein
 - (*4) die Zahl gibt die Anzahl von Zusatzakkus an, zusätzlich zu dem bereits integrierten
 
-
-https://www.zendure.de/products/solarflow-800?variant=55083022745978
-
+---
 
 |Akkutyp |Kapazität (Wh)|Ladeleistung (W) |Entladeleistung (W)|Frosttauglich (<0 Grad)|Bemerkung|
 |---|---|---|---| ---| ---|
@@ -36,7 +34,7 @@ https://www.zendure.de/products/solarflow-800?variant=55083022745978
 |3000L|2880| 1680W Max| 1680W Max| ja, integrierte Heizung|Wifi fähig|
 |3000X|2880| 2880W Max| 2880W Max| ja, integrierte Heizung||
 - Im Verbund mehrerer Akkus sind am jeweiligen Hub auch höhere Entladeleistungen möglich.
-
+---
 
 Feature | SolarFlow 2400 AC | SolarFlow 2400 AC+ (Neu)
 -- | -- | --
@@ -48,7 +46,7 @@ Design / Form | Flach, eher für Regal/Boden | Kompakteres, teils vertikales "St
 Notstrom (Off-Grid) | Ja  | Ja
 Kühlung||das Kühlsystem deutlich verbessert durch Bauform
 
-
+---
 ## Die 1000er/2000er Serie
 AB1000, [AB2000](https://www.zendure.de/products/zendure-solarflow-ab2000-batterie?srsltid=AfmBOorCdgZ3LYEK1loGA_H1pJjoVNPuWtGbzT4kcrqRYLaVjKCERZ-3), [AB2000X, AB2000S und AB1000S](https://www.zendure.de/products/zendure-solarflow-batterie-ab2000s-ab1000s?variant=53008995909981)
 
