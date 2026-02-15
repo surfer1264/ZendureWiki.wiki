@@ -4,7 +4,7 @@
 
 Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Kompatibilitäten im Vergleich und ersetzt nicht die funktionale Sicht auf die Systeme:
 
-|Hub| Ersch.-<br> jahr|AB 1000er, 2000er| AB 3000L | AB 3000X |Anzahl Akkus oder Zusatz- Akkus|AC Ausgangs- <br>leistung Hub (W) <br>netzgebunden<br>Dauerlast|Akku integriert|PV DC Eingang|DC PV Leistung<br>(*3)|Offgrid|
+|Hub| Ersch.-<br> jahr|AB 1000er, 2000er| AB 3000L | AB 3000X |Anzahl Akkus oder Zusatz- Akkus|AC Ausgangs- <br>leistung Hub (W) <br>netzgebunden|Akku integriert|PV DC Eingang|DC PV Leistung<br>(*3)|Offgrid<br>Dauerlast|
 |---|---|---|---| ---| ---|---| ---| ---|---|---|
 |SF1200|2023|ja|(*1)|nein|4| 1200 W|nein| 2 MPTT| 1000W|nein|
 |SF2000|2024|ja|(*1)|nein|4| 1200 W|nein| 2 MPTT| 1800W|nein|
