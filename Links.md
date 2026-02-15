@@ -31,7 +31,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 |2000|1920| 1200W Max|1200W Max| ja, integrierte Heizung||
 |2000S|1920| 1200W Max|1200W Max| ja, integrierte Heizung||
 |2000X|1920| 1680W Max| 1680W Max| ja, integrierte Heizung||
-|3000L|2880| 1680W Max| 1680W Max| ja, integrierte Heizung|Wifi fähig|
+|3000L|2880| 1680W Max| 1680W Max| ja, integrierte Heizung||
 |3000X|2880| 2880W Max| 2880W Max| ja, integrierte Heizung||
 - Im Verbund mehrerer Akkus sind am jeweiligen Hub auch höhere Entladeleistungen möglich.
 ---
@@ -40,7 +40,7 @@ Feature | SolarFlow 2400 AC | SolarFlow 2400 AC+ (Neu)
 -- | -- | --
 PV-Eingänge | Keine | Keine
 Max. AC-Ladeleistung | Bis 2400W (teils Software-limitiert) | Stabilere 2400W (optimierte Kühlung)
-Konnektivität | WLAN / Bluetooth | Zusätzlicher RJ45 (Ethernet) für stabilere Daten
+Konnektivität | WLAN / Bluetooth | Zusätzlicher RJ45 (kein Ethernet)
 Batterie-Optionen | Fokus auf AB3000X | Optimiert für AB3000L (neue L-Serie)
 Design / Form | Flach, eher für Regal/Boden | Kompakteres, teils vertikales "Stack-Design"
 Notstrom (Off-Grid) | Ja  | Ja, Notstromfähig (*1)
