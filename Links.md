@@ -43,8 +43,10 @@ Max. AC-Ladeleistung | Bis 2400W (teils Software-limitiert) | Stabilere 2400W (o
 Konnektivität | WLAN / Bluetooth | Zusätzlicher RJ45 (Ethernet) für stabilere Daten
 Batterie-Optionen | Fokus auf AB3000X | Optimiert für AB3000L (neue L-Serie)
 Design / Form | Flach, eher für Regal/Boden | Kompakteres, teils vertikales "Stack-Design"
-Notstrom (Off-Grid) | Ja  | Ja
+Notstrom (Off-Grid) | Ja  | Ja, Notstromfähig (*1)
 Kühlung||das Kühlsystem deutlich verbessert durch Bauform
+
+(*1) Bei Netzausfall schaltet das System innerhalb von 15 ms auf Batteriebetrieb um und versorgt die Last mit bis zu 2400 W max. (Zitat Handbuch aus SF2400Pro, im Handbuch des SF2400AC steht dieser Satz nicht)
 
 ---
 ## Die 1000er/2000er Serie
