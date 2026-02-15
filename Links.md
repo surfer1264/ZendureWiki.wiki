@@ -8,7 +8,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 |---|---|---|---| ---| ---|---| ---| ---|---|---|
 |SF1200|2023|ja|<sup>(*1)|nein|4| 1200 W|nein| 2 MPTT| 1000W|nein|
 |SF2000|2024|ja|<sup>(*1)|nein|4| 1200 W|nein| 2 MPTT| 1800W|nein|
-|Hyper 2000|2024|ja|(*1)|nein|4| 1200 W|nein| 2 MPTT|1800W|nein |
+|Hyper 2000|2024|ja|<sup>(*1)|nein|4| 1200 W|nein| 2 MPTT|1800W|nein |
 |SF800|2025|ja|<sup>(*1)|nein|6| 800 W|nein|2 MPTT| 1200W|nein| 
 |SF800Pro|2025|ja|<sup>(*1)|nein|5 <sup>(*4)| 800 W|1920Wh|4 MPTT|2640W|1000W| 
 |SF800Plus|2025|ja|<sup>(*1)|nein|5 <sup>(*4)| 800 W | 1920Wh|2 MPTT|1500 W| nein|
