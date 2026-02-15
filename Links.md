@@ -17,7 +17,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 |SF2400Pro|2026|(1)|ja|nein| 800 W (Standard) / 2400 W (*Premium)|2400Wh|4 MPPT|3000 W|2400W|
 
 - (1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure)
-- (*Premium), anmeldepflichtig, von Fachkraft installieren lassen und freigeben, Der Elektriker muss die Fertigmeldung beim Netzbetreiber unterschreiben.
+- (*Premium), anmeldepflichtig, von Fachkraft installieren lassen und freigeben, Zendure schaltet die Leistung erst nach Bestätigung durch Fachkraft frei.
 - (3) angeschlossene Panelleistung kann größer sein
 
 |Akkutyp |Kapazität (Wh)|Ladeleistung (W) |Entladeleistung (W)|Frosttauglich (<0 Grad)|Bemerkung|
