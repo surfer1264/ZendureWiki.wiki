@@ -38,6 +38,17 @@ https://www.zendure.de/products/solarflow-800?variant=55083022745978
 - Im Verbund mehrerer Akkus sind am jeweiligen Hub auch höhere Entladeleistungen möglich.
 
 
+Feature | SolarFlow 2400 AC | SolarFlow 2400 AC+ (Neu)
+-- | -- | --
+PV-Eingänge | Keine | Keine
+Max. AC-Ladeleistung | Bis 2400W (teils Software-limitiert) | Stabilere 2400W (optimierte Kühlung)
+Konnektivität | WLAN / Bluetooth | Zusätzlicher RJ45 (Ethernet) für stabilere Daten
+Batterie-Optionen | Fokus auf AB3000X | Optimiert für AB3000L (neue L-Serie)
+Design / Form | Flach, eher für Regal/Boden | Kompakteres, teils vertikales "Stack-Design"
+Notstrom (Off-Grid) | Ja  | Ja, dedizierter 2400W Notstrom-Port, USV-fähig (<20ms)
+Kühlung||das Kühlsystem deutlich verbessert durch Bauform
+
+
 ## Die 1000er/2000er Serie
 AB1000, [AB2000](https://www.zendure.de/products/zendure-solarflow-ab2000-batterie?srsltid=AfmBOorCdgZ3LYEK1loGA_H1pJjoVNPuWtGbzT4kcrqRYLaVjKCERZ-3), [AB2000X, AB2000S und AB1000S](https://www.zendure.de/products/zendure-solarflow-batterie-ab2000s-ab1000s?variant=53008995909981)
 
