@@ -9,9 +9,9 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 |SF1200|2023|ja|(1)|nein|4| 1200 W|nein| 2 MPTT| 1000W|nein|
 |SF2000|2024|ja|(1)|nein|4| 1200 W|nein| 2 MPTT| 1800W|nein|
 |Hyper 2000|2024|ja|(1)|nein|4| 1200 W|nein| 2 MPTT|1800W|nein |
-|SF800|2025|ja|(1)|nein|?| 800 W|nein|2 MPTT| 1200W|nein| 
-|SF800Pro|2025|ja|(1)|nein|?| 800 W|1920Wh|4 MPTT|2640W|1000W| 
-|SF800Plus|2025|ja|(1)|nein|?| 800 W | 1920Wh|2 MPTT|1500 W| nein|
+|SF800|2025|ja|(1)|nein|6| 800 W|nein|2 MPTT| 1200W|nein| 
+|SF800Pro|2025|ja|(1)|nein|5| 800 W|1920Wh|4 MPTT|2640W|1000W| 
+|SF800Plus|2025|ja|(1)|nein|5| 800 W | 1920Wh|2 MPTT|1500 W| nein|
 |SF2400AC|2025|nein|nein|ja|0| 2400 W|2400Wh|kein||2400W|
 |SF1600AC+|2026|ja|(1)|nein|0| 800 W (Standard) / 1400 W (*Premium) / <br>1600W (*Premium)|1920Wh|kein|| 1400W, 1600W|
 |SF2400AC+|2026|(1)|ja|nein|0| 800 W (Standard) / 2400 W (*Premium)|2400Wh|kein||2400W|
@@ -20,6 +20,10 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 - (1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure)
 - (*Premium), anmeldepflichtig, von Fachkraft installieren lassen und freigeben, Zendure schaltet die Leistung erst nach Bestätigung durch Fachkraft frei.
 - (3) angeschlossene Panelleistung kann größer sein
+
+
+https://www.zendure.de/products/solarflow-800?variant=55083022745978
+
 
 |Akkutyp |Kapazität (Wh)|Ladeleistung (W) |Entladeleistung (W)|Frosttauglich (<0 Grad)|Bemerkung|
 |---|---|---|---| ---| ---|
