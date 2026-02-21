@@ -35,6 +35,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 |3000L|2026| 2880| 1680W Max| 1680W Max| ja|
 
 - Im Verbund mehrerer Akkus sind am jeweiligen Hub auch höhere Entladeleistungen möglich.
+- [Zendure Akkuserie, Datenblätter[(https://github.com/surfer1264/ZendureWiki/wiki/Zendure-Akkuserie)
 ---
 
 Feature | SolarFlow 2400 AC | SolarFlow 2400 AC+ (Neu)
