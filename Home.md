@@ -1,5 +1,7 @@
 Welcome to the Zendure-wiki!
 
+* [Zendure Universum & Datenblätter](https://github.com/surfer1264/ZendureWiki/wiki/Links)
+
 Auf dieser Seite teile ich mein [Wissen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000) rund um LifePO4 und das Verhalten der Zendure-Akkus (aus meinen und anderen Erfahrungen). Versteht das als Anregung zum Wissensaufbau und Nachdenken 🤔.
 
 * [Akku Grundlagenwissen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000)
@@ -11,6 +13,6 @@ Auf dieser Seite teile ich mein [Wissen](https://github.com/surfer1264/ZendureWi
 * [Winterbetrieb](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb)
 * [Winterbetrieb Reloaded](https://github.com/surfer1264/ZendureWiki/wiki/Winterbetrieb-Reloaded)
 * [Wintertest AB2000 (extern)](https://www.smartzone.de/zendure-ab2000-akku-test/)
-* [Zendure Universum & Datenblätter](https://github.com/surfer1264/ZendureWiki/wiki/Links)
+
 
 Wer mehr Wissen möchte zu meinem HomeAssistent-Projekt ist [hier](https://github.com/surfer1264/Zendure-Stuff) richtig.
