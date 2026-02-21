@@ -54,7 +54,7 @@ Kühlung||das Kühlsystem deutlich verbessert durch Bauform
 
 ## Links
 
-https://www.zendure.de/pages/download-center?srsltid=AfmBOoqOIOdBmOE4EQfv1CxSfPpFD-V4Ka3rdWPjNQV_MSnNRJ-SAqxA
+[DownloadCenter](https://www.zendure.de/pages/download-center?srsltid=AfmBOoqOIOdBmOE4EQfv1CxSfPpFD-V4Ka3rdWPjNQV_MSnNRJ-SAqxA)
 
 |Hub|Jahr|Link|
 |---|---|---|
