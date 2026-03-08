@@ -1,6 +1,7 @@
 [Garantiebedingungen Zendure](https://www.zendure.de/pages/garantiebestimmungen?srsltid=AfmBOoqKKWFiZIfOpLyOEKR8VADArMpDb98_xKAHUJ2FbpV98rO_qftt)
 
 [Zendure Download Center](https://www.zendure.de/pages/download-center)
+
 ---
 
 Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Kompatibilitäten im Vergleich und ersetzt nicht die funktionale Sicht auf die Systeme:
