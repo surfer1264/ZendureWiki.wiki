@@ -20,6 +20,17 @@ Das obige Bild zeigt die typischen Phasen eines LifePO4 Akkus
 
 Die Kalibrierung erfolgt bei der maximalen Ladespannung. Diese liegt bei ca. 3,55V bis 3,6V einer Zelle. 
 
+## Bewertung der Zellspannungen
+
+Bewertung
+
+- Zellspannung 3,50...3,60 V => 100%, Kalibrierung
+- Zellspannung 3,35...3,50 V => NICHT VOLL, LADEN, LADEN, LADEN
+- Zellspannung 3,10...3,35 V => Betriebsbereich Laden/Entladen
+- Zellspannung 2,70...3,10 V => ENTLADEN; kurz vor Leer bis GANZ Leer, (unter 3V vermeiden)
+- Zellspannungen darunter => Wollen wir auf keinen Fall haben
+
+
 # Laden auf 100%
 Das Laden auf 100% kalibriert den Akku. Das ist wie ein Reset.
 Das Laden auf 100% bringt einfach Sicherheit. Im Winter kann das lange dauern. Maßnahmen zum Beschleunigen sind dann: 
