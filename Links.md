@@ -12,9 +12,9 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 |SF800|2025|ja|<sup>(*1)|nein|6| 800 W|nein|2 MPTT| 1200W|nein| 
 |SF800Pro|2025|ja|<sup>(*1)|nein|5 <sup>(*4)| 800 W|1920Wh|4 MPTT|2640W|1000W| 
 |SF800Plus|2025|ja|<sup>(*1)|nein|5 <sup>(*4)| 800 W | 1920Wh|2 MPTT|1500 W| nein|
-|SF2400AC|2025|nein|nein|ja|?| 2400 W|2400Wh|kein||2400W|
-|SF1600AC+|2026|ja|<sup>(*1)|nein|?| 800 W (Standard) / 1400W/1600W <sup>(*Premium) |1920Wh|kein|| 1400W, 1600W|
-|SF2400AC+|2026| <sup>(*1)|ja|nein|?| 800 W (Standard) / <br>2400 W <sup>(*Premium)| 2400Wh|kein||2400W|
+|SF2400AC|2025|nein|nein|ja|6| 2400 W|2400Wh|kein||2400W|
+|SF1600AC+|2026|ja|<sup>(*1)|nein|5<sup>(*4)| 800 W (Standard) / 1400W/1600W <sup>(*Premium) |1920Wh|kein|| 1400W, 1600W|
+|SF2400AC+|2026| <sup>(*1)|ja|nein|5<sup>(*4)| 800 W (Standard) / <br>2400 W <sup>(*Premium)| 2400Wh|kein||2400W|
 |SF2400Pro|2026 |<sup>(*1)|ja|nein|5 <sup>(*4)| 800 W (Standard) / <br>2400 W <sup>(*Premium)| 2400Wh|4 MPPT|3000 W|2400W|
 
 - (*1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure)
