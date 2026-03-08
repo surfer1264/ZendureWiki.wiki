@@ -70,4 +70,4 @@ Kühlung||das Kühlsystem deutlich verbessert durch Bauform
 |SF2400AC|2025|
 |SF1600AC+|2026|
 |SF2400AC+|2026|
-|SF2400Pro|2026| https://cdn.shopify.com/s/files/1/0550/5312/3661/files/SolarFlow_2400_Pro_User_Manual_DE_20260122_removed_029d5a1d-2417-486e-a826-87e6bc05d85b.pdf?v=1770867413|
+|SF2400Pro|2026| [Link](https://cdn.shopify.com/s/files/1/0550/5312/3661/files/SolarFlow_2400_Pro_User_Manual_DE_20260122_removed_029d5a1d-2417-486e-a826-87e6bc05d85b.pdf?v=1770867413)|
