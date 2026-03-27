@@ -8,14 +8,14 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 
 |Hub| Ersch.-<br> jahr|AB 1000er, 2000er| AB 3000L | AB 3000X |Anzahl Akkus oder Zusatz- Akkus|AC Ausgangs- <br>leistung Hub (W) <br>netzgebunden|Akku integriert|PV DC Eingang|DC PV Leistung<br><sup>(*3)|Offgrid<br>Dauerlast|
 |---|---|---|---| ---| ---|---| ---| ---|---|---|
-|SF1200|2023|ja|<sup>(*1)|nein|4| 1200 W|nein| 2 MPTT| 1000W|nein|
-|SF2000|2024|ja|<sup>(*1)|nein|4| 1200 W|nein| 2 MPTT| 1800W|nein|
-|Hyper 2000|2024|ja|<sup>(*1)|nein|4| 1200 W|nein| 2 MPTT|1800W|nein |
-|SF800|2025|ja|<sup>(*1)|nein|6| 800 W|nein|2 MPTT| 1200W|nein| 
-|SF800Pro|2025|ja|<sup>(*1)|nein|5 <sup>(*4)| 800 W|1920Wh|4 MPTT|2640W|1000W| 
-|SF800Plus|2025|ja|<sup>(*1)|nein|5 <sup>(*4)| 800 W | 1920Wh|2 MPTT|1500 W| nein|
+|SF1200|2023|ja|nein|nein|4| 1200 W|nein| 2 MPTT| 1000W|nein|
+|SF2000|2024|ja|nein|nein|4| 1200 W|nein| 2 MPTT| 1800W|nein|
+|Hyper 2000|2024|ja|nein|nein|4| 1200 W|nein| 2 MPTT|1800W|nein |
+|SF800|2025|ja|nein|nein|6| 800 W|nein|2 MPTT| 1200W|nein| 
+|SF800Pro|2025|ja|nein|nein|5 <sup>(*4)| 800 W|1920Wh|4 MPTT|2640W|1000W| 
+|SF800Plus|2025|ja|nein|nein|5 <sup>(*4)| 800 W | 1920Wh|2 MPTT|1500 W| nein|
 |SF2400AC|2025|nein|nein|ja|6| 2400 W|nein|nein|n/a|2400W|
-|SF1600AC+|2026|ja|<sup>(*1)|nein|5<sup>(*4)| 800 W (Standard) / 1400W/1600W <sup>(*Premium) |1920Wh|nein|n/a| 1400W, 1600W|
+|SF1600AC+|2026|ja|nein|nein|5<sup>(*4)| 800 W (Standard) / 1400W/1600W <sup>(*Premium) |1920Wh|nein|n/a| 1400W, 1600W|
 |SF2400AC+|2026| <sup>(*1)|ja|nein|5<sup>(*4)| 800 W (Standard) / <br>2400 W <sup>(*Premium)| 2400Wh|nein|n/a|2400W|
 |SF2400Pro|2026 |<sup>(*1)|ja|nein|5<sup>(*4)| 800 W (Standard) / <br>2400 W <sup>(*Premium)| 2400Wh|4 MPPT|3000 W|2400W|
 
