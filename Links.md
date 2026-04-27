@@ -50,7 +50,7 @@ Batterie-Optionen | Fokus auf AB3000X | Optimiert für AB3000L (neue L-Serie)
 Design / Form | Flach, eher für Regal/Boden | Kompakteres, teils vertikales "Stack-Design"
 Notstrom (Off-Grid) | Ja  | Ja, Notstromfähig (*1)
 Kühlung||das Kühlsystem deutlich verbessert durch Bauform
-Akku|nicht ingeriert|integriert
+Akku|nicht integriert|integriert
 
 (*1) Bei Netzausfall schaltet das System innerhalb von 15 ms auf Batteriebetrieb um und versorgt die Last mit bis zu 2400 W max. (Zitat Handbuch aus SF2400Pro, im Handbuch des SF2400AC steht dieser Satz nicht)
 
