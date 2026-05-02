@@ -45,11 +45,11 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 Feature | SolarFlow 2400 AC | SolarFlow 2400 AC+ (Neu)
 -- | -- | --
 PV-Eingänge | Keine | Keine
-Max. AC-Ladeleistung | Bis 2400W (teils Software-limitiert) | Stabilere 2400W (optimierte Kühlung)
+Max. AC-Ladeleistung | Bis 2400W | Bis 2400W
 Konnektivität | WLAN / Bluetooth | Zusätzlicher RJ45 (kein Ethernet)
-Batterie-Optionen | Fokus auf AB3000X | Optimiert für AB3000L (neue L-Serie)
+Batterie-Optionen | Fokus auf AB3000X (nutzt sonst kein anderer Hub) | Optimiert für AB3000L (neue L-Serie), AB3000X nicht nutzbar
 Design / Form | Flach, eher für Regal/Boden | Kompakteres, teils vertikales "Stack-Design"
-Notstrom (Off-Grid) | Ja  | Ja, Notstromfähig (*1)
+Off-Grid | Ja  | Ja, Notstromfähig (*1)
 Kühlung||das Kühlsystem deutlich verbessert durch Bauform
 Akku|nicht integriert|integriert
 
