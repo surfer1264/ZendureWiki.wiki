@@ -3,6 +3,9 @@
 [Zendure Download Center](https://www.zendure.de/pages/download-center)
 
 ---
+**Achtung:** Dies ist eine private Zusammenstellung, ich kann daher keine Garantie für Vollständigkeit und Richtigkeit übernehmen. Redaktionelle Änderungen der Quelldaten und Erkenntnisse spiegeln sich hier nicht zeitnah wieder.
+
+Stand: 1.5.2026
 
 Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Kompatibilitäten im Vergleich und ersetzt nicht die funktionale Sicht auf die Systeme:
 
@@ -38,7 +41,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 
 - Im Verbund mehrerer Akkus sind am jeweiligen Hub auch höhere Entladeleistungen möglich.
 - :bangbang: die **AB3000X** sind mit **KEINEM** der anderen Akkuserien kompatibel
-- :bangbang: die **AB3000L** sind zwar technisch mit den alten Hubserien kompatibel, fallen aber mit begrenzender Ladeleistung auf, und sollten nur mit den 2026er Hubgenerationen betrieben werden
+- :bangbang: die **AB3000L** sind zwar technisch mit den alten Hubserien kompatibel, fallen aber mit begrenzender Ladeleistung auf (ein Firmwareproblem??), und sollten daher nur mit den 2026er Hubgenerationen betrieben werden
 - [Zendure Akkuserie, Datenblätter](https://github.com/surfer1264/ZendureWiki/wiki/Zendure-Akkuserie)
 ---
 
