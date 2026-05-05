@@ -66,7 +66,7 @@ Akku|nicht integriert|integriert
 
 |Hub|Jahr|Link|
 |---|---|---|
-|SF1200|2023| [Link]
+|SF1200|2023| [Link](https://cdn.shopify.com/s/files/1/0550/5312/3661/files/SolarFlow20230525_V8.pdf?v=1685080216)
 |SF2000|2024| [Link]
 |Hyper 2000|2024| [Link]
 |SF800|2025| [Link]
