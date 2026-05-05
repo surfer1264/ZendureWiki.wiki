@@ -66,13 +66,13 @@ Akku|nicht integriert|integriert
 
 |Hub|Jahr|Link|
 |---|---|---|
-|SF1200|2023|
-|SF2000|2024|
-|Hyper 2000|2024|
-|SF800|2025|
-|SF800Pro|2025|
-|SF800Plus|2025|
-|SF2400AC|2025|
-|SF1600AC+|2026|
-|SF2400AC+|2026|
+|SF1200|2023| [Link]
+|SF2000|2024| [Link]
+|Hyper 2000|2024| [Link]
+|SF800|2025| [Link]
+|SF800Pro|2025| [Link]
+|SF800Plus|2025| [Link]
+|SF2400AC|2025| [Link]
+|SF1600AC+|2026| [Link]
+|SF2400AC+|2026| [Link](https://cdn.shopify.com/s/files/1/0550/5312/3661/files/SolarFlow_2400_AC_Plus__User_Manual_DE_20260122_removed_ebfc4821-8a16-4a24-81ef-c948da34491a.pdf?v=1770867412)
 |SF2400Pro|2026| [Link](https://cdn.shopify.com/s/files/1/0550/5312/3661/files/SolarFlow_2400_Pro_User_Manual_DE_20260122_removed_029d5a1d-2417-486e-a826-87e6bc05d85b.pdf?v=1770867413)|
