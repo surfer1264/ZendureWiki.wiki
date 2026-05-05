@@ -18,7 +18,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 |SF800Pro|2025|ja|nein|nein|5 <sup>(*4)| 800 W|1920Wh|4 MPTT|2640W|1000W| 
 |SF800Plus|2025|ja|nein|nein|5 <sup>(*4)| 800 W | 1920Wh|2 MPTT|1500 W| nein|
 |SF2400AC|2025|nein|nein|ja|6| 2400 W|nein|nein|n/a|2400W|
-|SF1600AC+|2026|ja|nein|nein|5<sup>(*4)| 800 W (Standard) / 1400W/1600W <sup>(*Premium) |1920Wh|nein|n/a| 1400W, 1600W|
+|SF1600AC+|2026|ja|nein|ja|5<sup>(*4)| 800 W (Standard) / 1400W/1600W <sup>(*Premium) |1920Wh|nein|n/a| 1400W, 1600W|
 |SF2400AC+|2026| <sup>(*1)|ja|nein|5<sup>(*4)| 800 W (Standard) / <br>2400 W <sup>(*Premium)| 2400Wh|nein|n/a|2400W|
 |SF2400Pro|2026 |<sup>(*1)|ja|nein|5<sup>(*4)| 800 W (Standard) / <br>2400 W <sup>(*Premium)| 2400Wh|4 MPPT|3000 W|2400W|
 
@@ -41,7 +41,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 
 - Im Verbund mehrerer Akkus sind am jeweiligen Hub auch höhere Entladeleistungen möglich.
 - :bangbang: die **AB3000X** sind mit **KEINEM** der anderen Akkuserien kompatibel
-- :bangbang: die **AB3000L** sind zwar technisch mit den alten Hubserien kompatibel, fallen aber mit begrenzender Ladeleistung auf (ein Firmwareproblem??), und sollten daher nur mit den 2026er Hubgenerationen betrieben werden
+- :bangbang: die **AB3000L** sind zwar technisch mit den alten Hubserien kompatibel, fallen aber mit begrenzender Ladeleistung auf (ein Firmwareproblem??), und sollten daher nur mit den 2026er Hubgenerationen betrieben werden, siehe [Quelle](https://forum.zendure.com/d/22258/6)
 - [Zendure Akkuserie, Datenblätter](https://github.com/surfer1264/ZendureWiki/wiki/Zendure-Akkuserie)
 ---
 
