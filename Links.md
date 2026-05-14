@@ -41,7 +41,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 
 - Im Verbund mehrerer Akkus sind am jeweiligen Hub auch höhere Entladeleistungen möglich.
 - :bangbang: die **AB3000X** sind mit **KEINEM** der anderen Akkuserien kompatibel
-- :bangbang: die **AB3000L** sind zwar technisch mit den alten Hubserien kompatibel (Stecker), fallen aber mit begrenzender Ladeleistung auf (ein Firmwareproblem??), und sollten daher nur mit den 2026er Hubgenerationen betrieben werden, siehe [Quelle](https://forum.zendure.com/d/22258/6), Ich habe daher bei den alten Hubs, ein klares NEIN gesetzt. Beim SF1600AC+ ist mir das noch etwas unklar, der scheint ja klar auf die alten Akkus getrimmt zu sein (Größe)
+- :bangbang: die **AB3000L** sind zwar technisch mit den alten Hubserien kompatibel (Stecker), fallen aber mit begrenzender Ladeleistung auf (ein Firmwareproblem??), und sollten daher nur mit den 2026er Hubgenerationen betrieben werden, siehe [Quelle](https://forum.zendure.com/d/22258/6), Ich habe daher bei den alten Hubs, ein klares NEIN gesetzt. Beim SF1600AC+ ist mir das noch etwas unklar, der scheint aber auch klar auf die alten Akkus getrimmt zu sein (Größe), Vorsicht also.
 - [Zendure Akkuserie, Datenblätter](https://github.com/surfer1264/ZendureWiki/wiki/Zendure-Akkuserie), 
 ---
 
