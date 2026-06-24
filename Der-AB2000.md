@@ -2,7 +2,7 @@
 
 ## WICHTIG
 
-Das wichtige vorweg: **Das BMS im AB1000/2000/2000S ermittelt nicht zuverlässig den State of Charge (SOC).**
+Das wichtige vorweg: **Das BMS im ABxxxxx ermittelt nicht zuverlässig den State of Charge (SOC).**
 
 Akkus brauchen eine sehr regelmäßige Kalibrierung auf 100%, daher ist die obere Ladegrenze auf 100% zu stellen.
 
