@@ -22,7 +22,7 @@ Dies ist nur eine Zusammenfassung der **wesentlichen** Leistungsparameter und Ko
 |SF2400AC+|2026| <sup>(*1)|ja|nein|5<sup>(*4)| 800 W (Standard) / <br>2400 W <sup>(*Premium)| 2400Wh|nein|n/a|2400W|
 |SF2400Pro|2026 |<sup>(*1)|ja|nein|5<sup>(*4)| 800 W (Standard) / <br>2400 W <sup>(*Premium)| 2400Wh|4 MPPT|3000 W|2400W|
 
-- (*1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure)
+- (*1) Funktional kompatibel, jedoch abweichende Abmessungen (Nicht empfohlen von Zendure), und eingeschränkte Ladeleistung 
 - (*Premium), anmeldepflichtig, Zitat Handbuch SF2400Pro: "Der Wechselrichter ist standardmäßig auf 800 W AC-Ausgangsleistung begrenzt. Wenn Sie diesen Wert erhöhen möchten, muss ein zugelassener Elektriker die Installation prüfen und die Einhaltung der geltenden Sicherheitsanforderungen bestätigen. Nach der Prüfung können Sie die Erhöhung auf 2400 W in der Zendure App beantragen."
 - (*3) angeschlossene Panelleistung kann größer sein
 - (*4) die Zahl gibt die Anzahl von Zusatzakkus an, zusätzlich zu dem bereits integrierten
