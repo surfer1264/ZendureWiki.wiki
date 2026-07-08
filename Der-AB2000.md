@@ -61,6 +61,10 @@ Der Ladezustand einer Batterie wird beeinflusst von:
 ## Die Zendure Akkus
 * Der AB2000 ist ein Akku mit (2 Lagen von) 15 klassischen 3,2V LiFePO4-Zellen (15*3,2V = 48V).
 * Er hat eine Kapazität von 40Ah. (der AB1000 mit 20Ah)
+
+  - AB2000/AB2000S/AB2000X: 20 Ah-Zellen in 15S2P-Konfiguration
+  - AB2000L (neu): 40 Ah-Zellen in 15S-Konfiguration
+
 * Der Zellabgleich wird über einen **passiven Balancer** beim Ladevorgang hergestellt, Wichtig ist, dass der Zellabgleich nur erreicht wird **beim Aufladen** auf 100%.
 * Der Akku ist wintertauglich, hier geht es zum [Wintertest (externer Link)](https://www.smartzone.de/zendure-ab2000-akku-test/)
 
