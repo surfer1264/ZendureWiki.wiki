@@ -9,7 +9,7 @@ Kein PV-System da draußen ist gleich und daher sind die Empfehlungen auch sehr 
 
 ## Gefahr
 
-Kleine Lade- und Entladeströme werden von der Messtechnik in den Akkus nicht erfasst.
+Kleine Lade- und Entladeströme werden von der Messtechnik in den Akkus nicht erfasst. Das BMS bewertet den SoC, es ist kein Messwert. Die Bewertung des SoC ist nicht zuverlässig!
 
 - Wenn kleine Ladeströme nicht erfasst werden, ist der Ladezustand des Akkus besser als sein SoC (**unkritisch**)
 - Wenn kleine Entladeströme nicht erfasst werden, ist der Ladezustand schlechter als sein SoC (**gefährlich**)
@@ -18,7 +18,7 @@ Kleine Lade- und Entladeströme werden von der Messtechnik in den Akkus nicht er
 Das BMS schützt dann nicht effektiv gegen Tiefentladung. Besonders betroffen sind SF1200 und SF2000, da sie keine AC-Lademöglichkeit haben. 
 Akkus werden bei einem bestimmten Entladezustand nicht mehr erkannt. GameOver. 
 
-**Weniger (hoffentlich gar nicht betroffen** sind die Systeme mit Hyper, SF800. SF2400x etc. mit AC Ladefunktion. Der Hub greift bei einem (tiefen) Ladezustand (1%) ein und lädt die Akkus bis zur unteren Entladegrenze auf. Dieses **Notfallladen** startet erst sehr spät( SoC ca. 1%, minVol ca. 2,7 V). 
+**Weniger (hoffentlich gar nicht) betroffen** sind die Systeme mit Hyper, SF800. SF2400x etc. mit AC-Ladefunktion. Der Hub greift bei einem (tiefen) Ladezustand (1%) ein und lädt die Akkus bis zur unteren Entladegrenze auf. Dieses **Notfallladen** startet erst sehr spät( SoC ca. 1%, minVol ca. 2,7 V). 
 
 Alle Solarflows haben einen Eigenverbrauch, der aus dem Akku bedient wird.
 
@@ -139,9 +139,16 @@ https://github.com/surfer1264/ZendureWiki/wiki
 ## Eure Verantwortung
 
 Am Ende ist es Eure Verantwortung für einen guten Winterbetrieb zu sorgen. Ihr könnt diese Verantwortung nirgendwo hin schieben.
-
 Setzt Euch damit frühzeitig auseinander und trefft Eure Entscheidungen.
 
+## Meine eigenen Maßnahmen
+
+- Shelly-Multi-Device-Controller [Hier](https://surfer1264.github.io/Zendure-Stuff/szscs/) läuft bei mir
+- Watchdog: meldet Unterspannung
+- minSoc der Akkus: 40%
+- Ladehysterese: 20% (nur mit Shelly-Multi-Device-Controller: Die Akkus müssen mind. um 20% geladen werden, bevor sie in die Entladung einbezogen werden
+- Ich baue Akkukapazitäten ab, die nie voll werden
+- die verbleibenden Akkukapazitäten ziehen in eine Thermoboxumgebung um.
 
 
 
