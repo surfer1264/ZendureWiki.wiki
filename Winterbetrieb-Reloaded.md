@@ -9,18 +9,20 @@ Kein PV-System da draußen ist gleich und daher sind die Empfehlungen auch sehr 
 
 ## Gefahr
 
-Kleine Lade- und Entladeströme werde nicht erfasst.
+Kleine Lade- und Entladeströme werden von der Messtechnik in den Akkus nicht erfasst.
 
 - Wenn kleine Ladeströme nicht erfasst werden, ist der Ladezustand des Akkus besser als sein SoC (**unkritisch**)
 - Wenn kleine Entladeströme nicht erfasst werden, ist der Ladezustand schlechter als sein SoC (**gefährlich**)
 
 **🟥 Tiefentladung**.
-Das BMS schützt nicht effektiv gegen Tiefentladung. Besonders betroffen sind SF1200 und SF2000. 
-Akkus werden bei einem bestimmten Entladezustand nicht mehr erkannt. GameOver.
+Das BMS schützt dann nicht effektiv gegen Tiefentladung. Besonders betroffen sind SF1200 und SF2000, da sie keine AC-Lademöglichkeit haben. 
+Akkus werden bei einem bestimmten Entladezustand nicht mehr erkannt. GameOver. 
 
-Weniger betroffen sind die Systeme mit Hyper, SF800 etc. mit AC Ladefunktion. Der Hub greift bei einem (tiefen) Ladezustand (1%) ein und lädt die Akkus bis zur unteren Entladegrenze auf. Dieses Notfallladen startet erst sehr spät( SoC ca. 1%, minVol ca. 2,7 V). 100igen Schutz gibt es hier auch nicht vor Tiefentladen.
+**Weniger (hoffentlich gar nicht betroffen** sind die Systeme mit Hyper, SF800. SF2400x etc. mit AC Ladefunktion. Der Hub greift bei einem (tiefen) Ladezustand (1%) ein und lädt die Akkus bis zur unteren Entladegrenze auf. Dieses **Notfallladen** startet erst sehr spät( SoC ca. 1%, minVol ca. 2,7 V). 
 
-**Hyper** und **SF800x** fallen mit hohem Eigenverbrauch auf. Bei wenig PV Leistung und natürlich insbesondere an langen dunklen Wintertagen schlägt der negative SoC Fehler verstärkt zu. Die zwei folgenden Bilder eines Hyper-Users zeigen das eindrucksvoll, 3V Zellspannung ist als (fast) LEER zu betrachten, trotzdem zeigt der SoC die ganze Zeit ca. 25% an. Erst im Bereich von 2,7V bis 2,8V greift der Tiefentladeschutz beim Hyper (gut so) und wird der SoC auf 0% vom BMS korrigiert. Ohne die AC-Ladefähigkeit (hier des Hypers) wären die Akkus vermutlich in kürzester Zeit hinüber.
+Alle Solarflows haben einen Eigenverbrauch, der aus dem Akku bedient wird.
+
+Bei wenig PV Leistung und natürlich insbesondere an langen dunklen Wintertagen schlägt der negative SoC Fehler verstärkt zu. Die zwei folgenden Bilder eines Hyper-Users zeigen das eindrucksvoll, 3V Zellspannung ist als (fast) LEER zu betrachten, trotzdem zeigt der SoC die ganze Zeit ca. 25% an. Erst im Bereich von 2,7V bis 2,8V greift der Tiefentladeschutz beim Hyper (gut so) und wird der SoC auf 0% vom BMS korrigiert. Ohne die AC-Ladefähigkeit (hier des Hypers) wären die Akkus vermutlich in kürzester Zeit hinüber.
 
 <img width="400" alt="1766832092-761097-bildschirmfoto-vom-2025-12-27-11-27-28" src="https://github.com/user-attachments/assets/d6ecb986-688f-4ba1-97d0-f9fd12197bc0" />
 <img width="400" alt="1766832157-571712-bildschirmfoto-vom-2025-12-27-11-27-14" src="https://github.com/user-attachments/assets/8fb734eb-7de6-4574-8b0f-28f3d39ccd1f" />
@@ -30,12 +32,14 @@ Was beeinflusst das Akkuverhalten?
 
 - Werden die Akkus drinnen frostfrei betrieben? oder überwintern die Akkus draußen?
 - Werden die Akkus von einer übergeordneten großen PV Anlage regelmäßig versorgt? oder sind die Akkus Teil eines kleinen/einfachen BKWs.
-- Gibt es AC-Lademöglichkeit (Hyper, SF800.....) oder nicht (SF1200/2000)?
+- Gibt es AC-Lademöglichkeit (Hyper, SF800, SF2400x .....) oder nicht (SF1200/2000)?
 - Ist genug PV Leistung vorhanden, um die Akkus im Winter voll zu bekommen oder nicht? 
 - Kann ich meine Akkus mit anderen Mitteln (ioBroker, HomeAssistent etc.) überwachen oder muss ich mich auf die Zendure App und den SoC Level verlassen?
 - Betriebsmodus (kont. Laden tagsüber und Entladen nachts 🆚 mehrfache kurze Lade- und Entladezyklen auch tagsüber)
 
 **🟥 Wichtig** Der State of Charge (SoC, Ladezustand) der Akkus ist keine zuverlässige Größe (siehe oben). 25% können auch nur 5% sein nach mehreren Tagen Dunkelflaute. Gerade die Akkus an Systemen ohne AC-Lademöglichkeit sind absturzgefährdet (Tiefentladung).
+
+**🟥 Wichtig** Der Betriebsmodus spielt im Winter eine große Rolle. Wenn die PV Leistung dauerhaft unter den Haushaltsanforderungen liegt, dann zwingt man die Akkus in den Betrieb an der unteren Ladegrenze. Das sollte man vermeiden.
 
 ## Maßnahmen
 
@@ -54,11 +58,9 @@ Daher die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum):
 - erhöht die Chance an "guten" Tagen die 100% zu erreichen (Kalibrierung)
 
 
-**Beispiel**: Dezember 2024 war grauenhaft. Meine beiden 370Wp-Panels haben im Tagesdurchschnitt 300Wh geliefert. Die Akkus waren 2-mal bei 100%. Ich hätte für mein Akkupaket die Entladegrenze auf 80% setzen können...und sie wären nicht voll geworden.
-
 Den SF1200/SF2000 nachts bei Erreichen der Entladegrenze **Abschalten** lassen (und nicht nur **Entladung stoppen**). Diese Funktion gibt es **nur** in den SF1200/2000.
 
-Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen, die Entladegrenze hochzusetzen. Wie am Beispiel gezeigt, verschenkt man defacto nichts in den Monaten der potentiellen Dunkelflauten.
+Die Hubs der neuen Generation haben **AC-Ladefunktionen**. Diese schützen die Akkus vor einer Tiefentladung. Diese Funktion greift aber erst sehr spät ein (1% Ladestand bei den Hypers, letzter Rettungsanker). Ich würde daher auch bei diesen Hubs immer empfehlen, die Entladegrenze hochzusetzen. Man verschenkt nix, aber erhöht die Chance auf 100%.
 
 **Geeignet für:** alle Hubtypen 
 
@@ -83,7 +85,7 @@ Mit **AC-Laden** kann man das Laden **auf 100%** **sicher regelmäßig (1x pro W
 **Geeignet für:** SF1200 und SF2000
 
 ### Thermobox oder Selbstbaulösung oder externe Heizung
-Akkus können nur geladen werden, wenn die Zelltemperatur im PLUS Bereich liegen. Sind die Zelltemperaturen negativ, startet die Heizung im Akku (bei SF1200/2000 NUR mit PV-Leistung, bei Hyper und SF800 und wird auch AC zum Heizen benutzt) und bringt die Akkutemperatur auf ca. 8Grad.
+Akkus können nur geladen werden, wenn die Zelltemperatur im PLUS Bereich liegen. Sind die Zelltemperaturen negativ, startet die Heizung im Akku (bei SF1200/2000 NUR mit PV-Leistung, bei Hyper und SF800 und Co. wird auch AC zum Heizen benutzt) und bringt die Akkutemperatur auf ca. 8Grad.
 
 Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine **Thermobox** verlagern (manche nehmen einen alten Kühlschrank oder bauen selbst). Bis zu 15 Grad Unterschied kann das ausmachen und die Akkus rutschen eher selten in den Negativ-Bereich, sie sind dann einfach schneller ladebereit, denn das Laden beginnt erst bei Plustemperaturen (im Akku).
 
@@ -101,8 +103,7 @@ Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine **Thermobo
 Sehr zu empfehlen
 
 - Home Assistent: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/Das-Node-Red-Projekt) (Aufwand)
-- MQTT-Scripte im Shelly: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/Shelly-Script-Akkudaten-auslesen) (leicht machbar)
-- MQTT-Explorer: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/MQTT-Explorer-an-Zendure-anbinden) (leicht machbar)
+- Shelly-Multi-Device-Controller [Hier](https://surfer1264.github.io/Zendure-Stuff/szscs/)
 
 bietet die Möglichkeit die **Zellspannungen** der Akkus zu sehen. Man hat einfach mehr Kontrolle.
 
