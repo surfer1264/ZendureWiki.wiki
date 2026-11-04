@@ -1,6 +1,4 @@
-## Zendure Akku Grundlagen
-
-[Grundlagen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000)
+#Winter-Energiecheck 
 
 ## die Winterfrage
 "Was mache ich mit meinen Akkus im Winter?" ist die immer wiederkehrende wichtige Frage jedes Jahr.
@@ -136,6 +134,10 @@ Wer etwas tiefer in die Details der Akkus einsteigen will, kann das hier in mein
 
 https://github.com/surfer1264/ZendureWiki/wiki
 
+## Zendure Akku Grundlagen
+
+[Grundlagen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000)
+
 ## Eure Verantwortung
 
 Am Ende ist es Eure Verantwortung für einen guten Winterbetrieb zu sorgen. Ihr könnt diese Verantwortung nirgendwo hin schieben.
@@ -143,12 +145,12 @@ Setzt Euch damit frühzeitig auseinander und trefft Eure Entscheidungen.
 
 ## Meine eigenen Maßnahmen
 
-- Shelly-Multi-Device-Controller [Hier](https://surfer1264.github.io/Zendure-Stuff/szscs/) läuft bei mir
-- Watchdog: meldet Unterspannung
-- minSoc der Akkus: 40%
-- Ladehysterese: 20% (nur mit Shelly-Multi-Device-Controller: Die Akkus müssen mind. um 20% geladen werden, bevor sie in die Entladung einbezogen werden
-- Ich baue Akkukapazitäten ab, die nie voll werden
-- die verbleibenden Akkukapazitäten ziehen in eine Thermoboxumgebung um.
+- 🟩 Shelly-Multi-Device-Controller [Hier](https://surfer1264.github.io/Zendure-Stuff/szscs/) läuft bei mir
+- 🟩 Watchdog: meldet Unterspannung
+- 🟩 minSoc der Akkus: 40%
+- 🟩 Ladehysterese: 20% (nur mit Shelly-Multi-Device-Controller: Die Akkus müssen mind. um 20% geladen werden, bevor sie in die Entladung einbezogen werden
+- 🟩 Ich baue Akkukapazitäten ab, die nie voll werden
+- 🟩 die verbleibenden Akkukapazitäten ziehen in eine Thermoboxumgebung um.
 
 
 
