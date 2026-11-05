@@ -1,11 +1,22 @@
 #Winter-Energiecheck 
 
+Den Artikel habe ich bereits letztes Jahr 2025 veröffentlicht. Mit leichten Anpassungen haue ich den noch mal raus.
+
+FÜR ALLE NEULINGE, die Ihren ersten Winter mit den ZendureSystemen erleben.
+
+Was findet Ihr Hier?
+
+1) Abschnitt1: Gefahren
+2) Abschnitt2: Maßnahmen
+
+
+
 ## die Winterfrage
 "Was mache ich mit meinen Akkus im Winter?" ist die immer wiederkehrende wichtige Frage jedes Jahr.
 
 Kein PV-System da draußen ist gleich und daher sind die Empfehlungen auch sehr unterschiedlich.
 
-## Gefahr
+## 1. Gefahr
 
 Kleine Lade- und Entladeströme werden von der Messtechnik in den Akkus nicht erfasst. Das BMS bewertet den SoC, es ist kein Messwert. Der SoC als Bewertungsgrösse im Winter kein zuverlässiges Instrument.
 
@@ -25,7 +36,7 @@ Bei wenig PV Leistung und natürlich insbesondere an langen dunklen Wintertagen 
 <img width="400" alt="1766832092-761097-bildschirmfoto-vom-2025-12-27-11-27-28" src="https://github.com/user-attachments/assets/d6ecb986-688f-4ba1-97d0-f9fd12197bc0" />
 <img width="400" alt="1766832157-571712-bildschirmfoto-vom-2025-12-27-11-27-14" src="https://github.com/user-attachments/assets/8fb734eb-7de6-4574-8b0f-28f3d39ccd1f" />
 
-## Einflussfaktoren
+### Einflussfaktoren
 Was beeinflusst das Akkuverhalten?
 
 - Werden die Akkus drinnen frostfrei betrieben? oder überwintern die Akkus draußen?
@@ -39,7 +50,7 @@ Was beeinflusst das Akkuverhalten?
 
 **🟥 Wichtig** Der Betriebsmodus spielt im Winter eine große Rolle. Wenn die PV Leistung dauerhaft unter den Haushaltsanforderungen liegt, dann zwingt man die Akkus in den Betrieb an der unteren Ladegrenze. Das sollte man vermeiden.
 
-## Maßnahmen
+## 2. Maßnahmen
 
 Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von den Einflussfaktoren und Hubtypen und euren Möglichkeiten der Überwachung.
 
@@ -120,6 +131,10 @@ Für Interessierte habe ich hier ein [Linkliste](https://github.com/surfer1264/Z
 
 **Geeignet für:** alle Interessierten an Automatisierungsframeworks
 
+## 3. Einblick in die Akkumaterie
+
+Wer etwas tiefer in die Details der Akkus einsteigen will, kann das hier in meinem [Wiki](https://github.com/surfer1264/ZendureWiki/wiki) tun.
+
 ### Bewertung der Zellspannungen
 
 Bewertung
@@ -130,12 +145,8 @@ Bewertung
 - Zellspannung 2,70...3,10 V => ENTLADEN; kurz vor Leer bis GANZ Leer, (unter 3V vermeiden)
 - Zellspannungen darunter => Wollen wir auf keinen Fall haben
 
-## Einblick in die Akkumaterie
 
-Wer etwas tiefer in die Details der Akkus einsteigen will, kann das hier in meinem [Wiki](https://github.com/surfer1264/ZendureWiki/wiki) tun.
-
-
-## Meine eigenen Maßnahmen
+## 4. Meine eigenen Maßnahmen
 
 - 🟩 Shelly-Multi-Device-Controller [Hier](https://surfer1264.github.io/Zendure-Stuff/szscs/) läuft bei mir
 - 🟩 Watchdog: meldet Unterspannung
@@ -145,7 +156,7 @@ Wer etwas tiefer in die Details der Akkus einsteigen will, kann das hier in mein
 - 🟩 die verbleibenden Akkukapazitäten ziehen in eine Thermoboxumgebung um.
 
 
-
+----
 
 🟥 Wichtig  
 🟨 Hinweis  
