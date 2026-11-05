@@ -74,6 +74,8 @@ Der PV-Ertrag zw. guten und schlechten Monaten kann sich um den Faktor 10 unters
 ### AC-Laden
 Mit **AC-Laden** kann man das Laden **auf 100%** **sicher regelmäßig (1x pro Woche)** erzwingen. Die Kalibrierung hilft den SoC genauer zu halten und schützt vor Überraschungen. Auch hier: die Entladegrenze würde ich hochsetzen, trotzdem (auch um Zeit zu gewinnen).
 
+Tipp: Mit Hone Assistent & Co lässt sich das automatisieren.
+
 **Geeignet für:** alle mit AC-Ladefähigkeit (also nicht SF1200 und SF2000)
 
 ### Manuelles Kalibrieren
