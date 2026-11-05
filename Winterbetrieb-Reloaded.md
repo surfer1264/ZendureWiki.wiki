@@ -41,11 +41,11 @@ Bei wenig PV Leistung und natürlich insbesondere an langen dunklen Wintertagen 
 ### Einflussfaktoren
 Was beeinflusst das Akkuverhalten?
 
-- Werden die Akkus drinnen frostfrei betrieben? oder überwintern die Akkus draußen?
-- Werden die Akkus von einer übergeordneten großen PV Anlage regelmäßig versorgt? oder sind die Akkus Teil eines kleinen/einfachen BKWs.
-- Gibt es AC-Lademöglichkeit (Hyper, SF800, SF2400x .....) oder nicht (SF1200/2000)?
-- Ist genug PV Leistung vorhanden, um die Akkus im Winter voll zu bekommen oder nicht? 
-- Kann ich meine Akkus mit anderen Mitteln (ioBroker, HomeAssistent etc.) überwachen oder muss ich mich auf die Zendure App und den SoC Level verlassen?
+- Werden die Akkus drinnen frostfrei betrieben? 🆚 überwintern die Akkus draußen?
+- Werden die Akkus von einer übergeordneten großen PV Anlage regelmäßig versorgt? 🆚 sind die Akkus Teil eines kleinen/einfachen BKWs.
+- Gibt es AC-Lademöglichkeit (Hyper, SF800, SF2400x .....) 🆚 oder eben nicht (SF1200/2000)?
+- Ist genug PV Leistung vorhanden, um die Akkus im Winter voll zu bekommen 🆚 muss ich mich um Kalibrierung kümmern ? 
+- Kann ich meine Akkus mit anderen Mitteln (ioBroker, HomeAssistent etc.) überwachen 🆚 muss ich mich auf die Zendure App und den SoC Level verlassen?
 - Betriebsmodus (kont. Laden tagsüber und Entladen nachts 🆚 mehrfache kurze Lade- und Entladezyklen auch tagsüber)
 
 **🟥 Wichtig** Der State of Charge (SoC, Ladezustand) der Akkus ist keine zuverlässige Größe (siehe oben). 25% können auch nur 5% sein nach mehreren Tagen Dunkelflaute. Gerade die Akkus an Systemen ohne AC-Lademöglichkeit sind absturzgefährdet (Tiefentladung).
