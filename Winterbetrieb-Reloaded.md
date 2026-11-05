@@ -2,7 +2,7 @@
 
 Den Artikel habe ich bereits letztes Jahr 2025 veröffentlicht. Mit leichten Anpassungen haue ich den noch mal raus.
 
-FÜR ALLE NEULINGE, die Ihren ersten Winter mit den ZendureSystemen erleben.
+**FÜR ALLE NEULINGE, die Ihren ersten Winter mit den ZendureSystemen erleben.**
 
 Was findet Ihr Hier?
 
