@@ -31,7 +31,7 @@ Akkus werden bei einem bestimmten Entladezustand nicht mehr erkannt. GameOver.
 
 **Weniger (hoffentlich gar nicht) betroffen** sind die Systeme mit Hyper, SF800. SF2400x etc. mit AC-Ladefunktion. Der Hub greift bei einem (tiefen) Ladezustand (1%) ein und lädt die Akkus bis zur unteren Entladegrenze auf. Dieses **Notfallladen** startet erst sehr spät( SoC ca. 1%, minVol ca. 2,7 V). 
 
-Alle Solarflows haben einen Eigenverbrauch, der aus dem Akku bedient wird.
+Alle Solarflows haben einen Eigenverbrauch, **der aus dem Akku bedient wird.**
 
 Bei wenig PV Leistung und natürlich insbesondere an langen dunklen Wintertagen schlägt der negative SoC Fehler verstärkt zu. Die zwei folgenden Bilder eines Hyper-Users zeigen das eindrucksvoll, 3V Zellspannung ist als (fast) LEER zu betrachten, trotzdem zeigt der SoC die ganze Zeit ca. 25% an. Erst im Bereich von 2,7V bis 2,8V greift der Tiefentladeschutz beim Hyper (gut so) und wird der SoC auf 0% vom BMS korrigiert. Ohne die AC-Ladefähigkeit (hier des Hypers) wären die Akkus vermutlich in kürzester Zeit hinüber.
 
