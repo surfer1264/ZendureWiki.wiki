@@ -134,12 +134,6 @@ Bewertung
 
 Wer etwas tiefer in die Details der Akkus einsteigen will, kann das hier in meinem [Wiki](https://github.com/surfer1264/ZendureWiki/wiki) tun.
 
-https://github.com/surfer1264/ZendureWiki/wiki
-
-## Zendure Akku Grundlagen
-
-[Grundlagen](https://github.com/surfer1264/ZendureWiki/wiki/Der-AB2000)
-
 ## Eure Verantwortung
 
 Am Ende ist es Eure Verantwortung für einen guten Winterbetrieb zu sorgen. Ihr könnt diese Verantwortung nirgendwo hin schieben.
