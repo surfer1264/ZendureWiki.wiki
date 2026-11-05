@@ -41,7 +41,7 @@ Was beeinflusst das Akkuverhalten?
 
 ## Maßnahmen
 
-Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von den Einflussfaktoren und Hubtypen.
+Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von den Einflussfaktoren und Hubtypen und euren Möglichkeiten der Überwachung.
 
 ### Empfehlungen des Herstellers
 
@@ -49,7 +49,7 @@ Alle Maßnahmen KANN man machen, MUSS man aber nicht machen, sind abhängig von 
 
 ### Entladegrenze
 
-**🟥 Wichtig** Eine Abschaltfunktion haben die neueren Generationen (Hyper, SF800 & Co.) nicht (mehr). Die Entladegrenze **stoppt NUR die Entladung**. Der **Hub braucht aber weiter Energie** und holt diese aus dem Akku. Der Soc verliert weiter. (siehe Bilder oben)
+**🟥 Wichtig** Eine Abschaltfunktion haben die neueren Generationen (Hyper, SF800 & Co.) nicht (mehr). Die Entladegrenze **stoppt NUR die Entladung**. Der **Hub braucht aber weiter Energie** und holt diese aus dem Akku. Der Soc verliert weiter. (siehe Bilder oben). Das System kann also unter die eingestellte Ladegrenze absinken.
 
 Daher die Entladegrenze hochsetzen (z.B.: auf 50%, 30% Minimum):
 - das schafft Reserve nach unten (weit weg von Tiefentladung)
