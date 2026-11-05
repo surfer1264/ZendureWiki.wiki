@@ -6,10 +6,12 @@ FÜR ALLE NEULINGE, die Ihren ersten Winter mit den ZendureSystemen erleben.
 
 Was findet Ihr Hier?
 
-1) Abschnitt1: Gefahren
-2) Abschnitt2: Maßnahmen
+1) Gefahren
+2) (mögliche) Maßnahmen
+3) Akkumaterie
+4) meine Maßnahmen
 
-
+----
 
 ## die Winterfrage
 "Was mache ich mit meinen Akkus im Winter?" ist die immer wiederkehrende wichtige Frage jedes Jahr.
