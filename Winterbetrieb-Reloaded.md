@@ -13,7 +13,7 @@ Kleine Lade- und Entladeströme werden von der Messtechnik in den Akkus nicht er
 - Wenn kleine Entladeströme nicht erfasst werden, ist der Ladezustand schlechter als sein SoC (**gefährlich**)
 
 **🟥 Tiefentladung**.
-Das BMS schützt dann nicht effektiv gegen Tiefentladung. Besonders betroffen sind SF1200 und SF2000, da sie keine AC-Lademöglichkeit haben. 
+Besonders betroffen sind SF1200 und SF2000, da sie keine AC-Lademöglichkeit haben. 
 Akkus werden bei einem bestimmten Entladezustand nicht mehr erkannt. GameOver. 
 
 **Weniger (hoffentlich gar nicht) betroffen** sind die Systeme mit Hyper, SF800. SF2400x etc. mit AC-Ladefunktion. Der Hub greift bei einem (tiefen) Ladezustand (1%) ein und lädt die Akkus bis zur unteren Entladegrenze auf. Dieses **Notfallladen** startet erst sehr spät( SoC ca. 1%, minVol ca. 2,7 V). 
