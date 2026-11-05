@@ -23,7 +23,7 @@ Kein PV-System da draußen ist gleich und daher sind die Empfehlungen auch sehr 
 Kleine Lade- und Entladeströme werden von der Messtechnik in den Akkus nicht erfasst. Das BMS bewertet den SoC nur, er ist kein Messwert. Der SoC als Bewertungsgröße ist im Winter daher kein zuverlässiges Instrument.
 
 - Wenn kleine Ladeströme nicht erfasst werden, ist der Ladezustand des Akkus besser als sein SoC (**unkritisch**)
-- Wenn kleine Entladeströme nicht erfasst werden, ist der Ladezustand schlechter als sein SoC (**gefährlich**)
+- Wenn kleine Entladeströme nicht erfasst werden, ist der Ladezustand schlechter als sein SoC (**ggf. kritisch**)
 
 **🟥 Tiefentladung**.
 Besonders betroffen sind SF1200 und SF2000, da sie keine AC-Lademöglichkeit haben. 
