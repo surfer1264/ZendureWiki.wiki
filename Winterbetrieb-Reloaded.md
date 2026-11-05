@@ -115,8 +115,8 @@ Wer seine Akkus draußen angeschlossen lässt, kann die Akkus in eine **Thermobo
 
 Sehr zu empfehlen
 
-- Home Assistent: [Hier](https://github.com/surfer1264/Zendure-Stuff/wiki/Das-Node-Red-Projekt) (Aufwand)
-- Shelly-Multi-Device-Controller [Hier](https://surfer1264.github.io/Zendure-Stuff/szscs/)
+- Home Assistent
+- Shelly-Multi-Device-Controller [Hier](https://surfer1264.github.io/Zendure-Stuff/szscs/) mit WatchDog
 
 bietet die Möglichkeit die **Zellspannungen** der Akkus zu sehen. Man hat einfach mehr Kontrolle.
 
