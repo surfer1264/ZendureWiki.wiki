@@ -20,7 +20,7 @@ Kein PV-System da draußen ist gleich und daher sind die Empfehlungen auch sehr 
 
 ## 1. Gefahr
 
-Kleine Lade- und Entladeströme werden von der Messtechnik in den Akkus nicht erfasst. Das BMS bewertet den SoC, es ist kein Messwert. Der SoC als Bewertungsgrösse im Winter kein zuverlässiges Instrument.
+Kleine Lade- und Entladeströme werden von der Messtechnik in den Akkus nicht erfasst. Das BMS bewertet den SoC nur, er ist kein Messwert. Der SoC als Bewertungsgröße ist im Winter daher kein zuverlässiges Instrument.
 
 - Wenn kleine Ladeströme nicht erfasst werden, ist der Ladezustand des Akkus besser als sein SoC (**unkritisch**)
 - Wenn kleine Entladeströme nicht erfasst werden, ist der Ladezustand schlechter als sein SoC (**gefährlich**)
